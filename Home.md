@@ -44,13 +44,6 @@ Gemix adapta este lenguaje a los tiempos actuales sin perder la compatibilidad. 
   * [Modulos](modulos.md)
 * [Extensiones](extensiones.md)
 
-## ![](imagenes/iconos/48/gemix.png) GEMIX STUDIO
-
-[Ir al foro](http://www.gemixstudio.com/forums)
-
-[Iconos animados por Freepik - Flaticon](https://www.flaticon.es/iconos-animados "Ir a Freepik - Flaticon")
-
-[Iconos animados por Icons8](https://icons8.com/ "Ir a Icons8")
 
 
 
