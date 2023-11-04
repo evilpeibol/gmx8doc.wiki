@@ -4,10 +4,10 @@
 
 Gemix Studio soporta archivos de distinta índole para la creación de videojuegos:
 
-* **Imágenes:** ![](imagenes/iconos/16/imagen-flaticon.png) Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga.
+* **Imágenes:** Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga.
 * **Paletas de color:** Pal.
 * **Documentos de código fuente:** Prg.
-* **Audio digital:**  Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid.
+* **Audio digital:** Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid.
 * **Fuentes tipográficas:** Fnt.
 * **Bases de datos:** Sql.
 
@@ -89,26 +89,25 @@ Truevision TGA es un formato de fichero digital para imágenes rasterizadas o de
 
 TARGA es un acrónimo de Truevision Advanced Raster Graphics Adapter; TGA es un acrónimo de Truevision Graphics Adapter.
 
-El formato TGA fue definido originalmente por Truevision Inc. en 1984. Algunas mejoras como la incorporación de miniaturas (también llamadas thumbnails), el canal alfa, los valores de gamma y los metadatos en forma de texto fueron añadidos en 1989. 
-	
+El formato TGA fue definido originalmente por Truevision Inc. en 1984. Algunas mejoras como la incorporación de miniaturas (también llamadas thumbnails), el canal alfa, los valores de gamma y los metadatos en forma de texto fueron añadidos en 1989.
+
 Admite las siguientes características:
 
 * Imágenes de mapa de bits no comprimidas.
 * Imágenes RGB no comprimidas.
 * Imágenes de mapa de bits comprimidas con RLE (Run-length encoding).
-* Imágenes RGB comprimidas con RLE (tipos 1, 2, 9 y 10 según definición del Electronic Photography and Imaging Center de AT&T ).
+* Imágenes RGB comprimidas con RLE (tipos 1, 2, 9 y 10 según definición del Electronic Photography and Imaging Center de AT&T).
 * Máscaras.
-	
+  
 El tipo de archivo que se genera depende del número de colores exportado. Por ejemplo, los archivos TARGA (TGA) en color de 24 bits se exportan como imágenes de mapa de bits RGB comprimidas con RLE.
-	
+
 Puede importar desde archivos TGA en escala de grises de 8 bits hasta archivos en color RGB de 24 bits.
-	
+
 Las máscaras no se guardan en los archivos en blanco y negro de 1 bit ni en los archivos con paleta de 8 bits.
-	
-Se admite la compresión RLE y el tamaño de imagen máximo es de 64.535 × 64.535 píxeles. 
 
+Se admite la compresión RLE y el tamaño de imagen máximo es de 64.535 × 64.535 píxeles.
 
-# Paletas de color
+# Paletas de color ![](imagenes/iconos/16/pal-flaticon.png)
 
 Cantidad de colores que podrá mostrar una imagen.
 
@@ -128,7 +127,7 @@ Cantidad de colores que podrá mostrar una imagen.
 
 ![](imagenes/entorno/16bit-paleta.png)
 
-## PAL ![](imagenes/iconos/32/paleta-color.png)
+## PAL ![](imagenes/iconos/16/pal-flaticon.png)
 
 Un archivo PAL define qué colores van a ser elegidos para mostrar en pantalla, con un máximo de 256 colores.
 
@@ -136,10 +135,9 @@ Un archivo PAL define qué colores van a ser elegidos para mostrar en pantalla, 
 
 Contienen la paleta de colores de las imágenes rasterizadas. Una paleta suele comprender una tabla de búsqueda de colores utilizada para referenciar una gama de colores en un espacio de color determinado de una imagen. En lugar de describir cada color en un espacio de color, se asigna a cada color un índice (referencia), reduciendo así la cantidad de datos necesarios para reproducir ese espacio de color cuando se muestra la imagen.
 
->**Ejemplo:** paleta de colores utilizada por el videojuego Doom:
->
->![](imagenes/entorno/formato-pal.png)
+**Ejemplo:** paleta de colores utilizada por el videojuego Doom:
 
+![](imagenes/entorno/formato-pal.png)
 
 # Código fuente
 
@@ -167,14 +165,13 @@ PROGRAM ejemplo;
     END
 ```
 
-
 Se puede generar un videojuego con Gemix Studio utilizando un único archivo PRG, donde estará escrito el código fuente al completo.
 
 También existe la posibilidad de separar el código en distintos archivos: Para ello, en el archivo PRG principal, se deberá  indicar que estos archivos van a ser incluidos; con esta acción, se unirán todos los archivos en uno solo al ser compilados para generar un videojuego.
 
 # Fuentes de tipográficas
 
-## FNT ![](imagenes/iconos/32/fnt.png)
+## FNT ![](imagenes/iconos/16/fnt-flaticon.png)
 
 Contiene archivos de imágenes que componen la estructura de un tipo de fuente, empleada para texto.
 
@@ -187,16 +184,14 @@ Puede encontrarlo en interior del paquete:
 
 [Gemix Studio Tools BETA 7.5 Win32](http://www.gemixstudio.com/space/gemixstudiobetas/final/GemixStudioBetaTools7.5_WIN32.zip)
 
-# Sistema de audio
+# Sistema de audio ![](imagenes/iconos/16/audio-flaticon.png)
 
 Dentro del apartado de archivos de audio que el lenguaje soporta, hay que diferenciar entre
 los archivos destinados a reproducción de música y los encargados a reproducir  efectos de
 sonido, como puede ser el que se escucha cuando un personaje está realizando un salto,
 o el producido por un enemigo al ser golpeado.
 
-# Reproducción de música
-
-## Música procedente de CD ![](imagenes/iconos/16/cd-flaticon.png)
+## Música procedente de CD ![](imagenes/iconos/16/musica-flaticon.png)
 
 El lenguaje de Gemix Studio, soporta manejo de pistas de audio procedente de unidades
 antiguas de Compac Disc. Esto se debe a que Div Games Studio ofrecía esta peculiaridad,
@@ -210,20 +205,20 @@ música:
 
 **Wav, Mp2, Mp3, Ogg, Mod, S3m, Xm, It, Mid**
 
-**Sonidos**
+## Sonidos ![](imagenes/iconos/16/audio-flaticon.png)
 
 PCM, WAV, MP2, MP3, OGG ![](imagenes/iconos/16/a.png)
 
 Estos son los tipos de archivo que se pueden utilizar como sonidos.
 
-# Bases de datos
+# Bases de datos ![](imagenes/iconos/16/sql-flaticon.png)
 
 Recopilación de datos sistemática y almacenada electrónicamente. Puede contener
 cualquier tipo de datos, incluidos palabras, números, imágenes, vídeos y archivos.
 
 Gemix utiliza el sistema SQLite para gestión de bases de datos.
 
-## SQLite ![](imagenes/iconos/16/sql.png)
+## SQLite ![](imagenes/iconos/16/sql-flaticon.png)
 
 SQLite es un sistema de gestión de bases de datos relacional compatible con ACID, contenida en una relativamente pequeña (~275 kiB)​ biblioteca escrita en C. SQLite es un proyecto de dominio público​ creado por D. Richard Hipp.
 
