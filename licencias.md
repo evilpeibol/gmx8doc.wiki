@@ -100,7 +100,7 @@ Gemix Studio (C) Skygem Software. Todos los derechos reservados.
 >* **Número de personas en el equipo de desarrollo por producto:** ilimitadas.
 
 >## Licencia comercial del sistema de audio.
->![](imagenes/logos/fmod.svg)
+>![](imagenes/logos/fmod_logo.png)
 >
 >Gemix Studio utiliza como librería oficial para audio **FMOD Ex**.
 Esta librería requiere pagar una licencia separada a dicha plataforma si se intentan distribuir programas que utilizan dicha librería para audio.
