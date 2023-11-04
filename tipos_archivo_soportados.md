@@ -11,11 +11,11 @@ Gemix Studio soporta archivos de distinta índole para la creación de videojueg
 * **Fuentes tipográficas:** Fnt.
 * **Bases de datos:** Sql.
 
-# Imágenes soportadas ![](imagenes/iconos/16/imagen-flaticon.png)
+# Imágenes soportadas ![](imagenes/iconos/32/imagen-flaticon.png)
 
 Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga
 
-## MAP ![](imagenes/iconos/16/map_editor.png)
+## MAP ![](imagenes/iconos/32/map_editor.png)
 
 Formato de imágen creado para Div Games Studio. Gemix Studio es compatible con archivos
 map creados con Div Games Studio, aunque ha generado sus propias implementaciones
@@ -25,14 +25,14 @@ de profundidad en la paleta de colores.
 Div Games Studio no está capacitado para trabajar con imágenes con una profundiad de colores
 de más de 8 bit
 
-## FPG ![](imagenes/iconos/16/fpg_editor.png)
+## FPG ![](imagenes/iconos/32/fpg_editor.png)
 
 Conjunto de imágenes empaquetadas en un único archivo. Se necesita FPG editor para poder trabajar
 con el formato Fpg. Este editor se puede encontrar en el interior del paquete:
 Gemix Studio Tools BETA 7.5 Win32,
 [Descargar](http://www.gemixstudio.com/space/gemixstudiobetas/final/GemixStudioBetaTools7.5_WIN32.zip)
 
-## BMP ![](imagenes/iconos/16/map_editor.png)
+## BMP ![](imagenes/iconos/32/imagen-flaticon.png)
 
 Formato de imagen rasterizada de mapa de bits, del ingles bit map (Bmp). Creado por para el sistema
 Microsoft Windows en 1986, soporta diferentes paletas de colores, que van desde los 8 bit hasta
@@ -40,7 +40,7 @@ los 24 bit. La ventaja de este formato de imágen es que no hay pérdida de cali
 compresión, como contrapartida se obtienen imágenes de un mayor tamaño que en otros tipos
 de formato. Otro factor a tener en cuenta es que no permite guardar transparencias en las imágenes.
 
-## JPEG (JPG) ![](imagenes/iconos/16/map_editor.png)
+## JPEG (JPG) ![](imagenes/iconos/32/imagen-flaticon.png)
 
 Formato de imagen rasterizada, creada por Joint Photographic Experts Group (JPEG) en 1992.
 En español: Grupo mixto de expertos en fotografía.
@@ -65,11 +65,11 @@ Jpeg permite la lectura y escritura de metadatos Exif, que puede albergar en su 
 y hora de creación de la imágen, información del copyright, geoetiquetas, datos de la cámara
 procedentes de la cámara que realizó la imágen, una vista previa en miniatura...
 
-## PCX ![](imagenes/iconos/16/map_editor.png)
+## PCX ![](imagenes/iconos/32/imagen-flaticon.png)
 
 El formato Pcx (de PiCture eXchange) es un formato de imagen digital, creado en 1985 por ZSoft Corporation en Marietta, Georgia (Estados Unidos). Fue el formato nativo del programa PC Paintbrush, uno de los primeros programas de gráficos populares que funcionaban bajo DOS en los primeros PCs. Su popularidad también se debe a que era uno de los formatos utilizados por el Deluxe Paint, junto con el ILBM. Admite imágenes en blanco y negro, en escala de grises y en color de hasta 24 bits. Usa la forma simple de la codificación run-length (un tipo de compresión sin pérdidas), aunque también admite compresión RLE (Run Length Encoding), lo que lo hace útil para reducir el tamaño de los archivos de imagen.
 
-## PNG ![](imagenes/iconos/16/map_editor.png)
+## PNG ![](imagenes/iconos/32/imagen-flaticon.png)
 
 El formato PNG (siglas en inglés de Portable Network Graphics, Gráficos de Red Portátiles) es un formato gráfico de imagen rasterizada basado en un algoritmo de compresión sin pérdida para bitmaps no sujeto a patentes. Este formato fue desarrollado en buena parte para solventar las deficiencias del formato GIF y permite almacenar imágenes con una mayor profundidad de contraste y otros datos importantes.
 
@@ -84,7 +84,7 @@ Admiten transparencias en las imágenes. También una paleta de color que va des
 
 La diferencia entre la calidad de imágen entre Jpg y Png es notoria puesto que PNG ofrece una compresión sin pérdida de información y JPG no lo hace. Como resultado, el tamaño de los archivos PNG será mayor que los JPG.
 
-## TGA ![](imagenes/iconos/16/map_editor.png)
+## TGA ![](imagenes/iconos/32/imagen-flaticon.png)
 
 Truevision TGA es un formato de fichero digital para imágenes rasterizadas o de mapas de bits. Fue el formato nativo para las tarjetas TARGA de Truevision Inc., que fueron unas de las primeras tarjetas gráficas para ordenadores personales en soportar imágenes truecolor o en millones de colores, lo que significa que es muy útil para digitalizar imágenes teniendo en cuenta la importancia de los archivos. Los ficheros TGA tienen la extensión ".tga" en los sistemas DOS y Windows de PC, y ".tpic" en los viejos sistemas Macintosh (Mac OS X usa la extensión ".tga"). El formato puede almacenar datos de imágenes de 1 a 32 bits de profundidad de color. Opcionalmente se puede utilizar la compresión sin pérdidas RLE. Según la versión inglesa de este mismo artículo, también puede incluir un canal alfa de 8 bits para transparencia.
 
@@ -113,9 +113,9 @@ Se admite la compresión RLE y el tamaño de imagen máximo es de 64.535 × 64.5
 
 Cantidad de colores que podrá mostrar una imagen.
 
->**Ejemplo:** En 8 bit caben únicamente 256 colores para mostrar en pantalla.
+* **Ejemplo:** En 8 bit caben únicamente 256 colores para mostrar en pantalla.
 
-**Cantidad de colores por paleta de color:**
+## Cantidad de colores por paleta de color:
 
 * 8 bits, 2^8 = 256 colores.
 
@@ -125,9 +125,9 @@ Cantidad de colores que podrá mostrar una imagen.
 
 * 32 bits, 2^32 = 16.777.216 colores + 256 niveles de transparencia.
 
->**Ejemplo:** paleta de 16 bit:
->
->![](imagenes/entorno/16bit-paleta.png)
+**Ejemplo:** paleta de 16 bit:
+
+![](imagenes/entorno/16bit-paleta.png)
 
 ## PAL ![](imagenes/iconos/32/paleta-color.png)
 
@@ -144,11 +144,11 @@ Contienen la paleta de colores de las imágenes rasterizadas. Una paleta suele c
 
 # Código fuente
 
-## PRG ![](imagenes/iconos/32/codigo.png)
+## PRG ![](imagenes/iconos/32/gemix.png)
 
 Contiene código programado en Gemix Studio.
 
->**Ejemplo:** fragmento de código fuente en Gemix Studio.
+**Ejemplo:** fragmento de código fuente en Gemix Studio.
 
 ```
 PROGRAM ejemplo;
@@ -179,9 +179,9 @@ También existe la posibilidad de separar el código en distintos archivos: Para
 
 Contiene archivos de imágenes que componen la estructura de un tipo de fuente, empleada para texto.
 
->**Vista previa de una fuente tipográfica FNT:**
->
->![](imagenes/entorno/fnt-ejemplo.png)
+**Vista previa de una fuente tipográfica FNT:**
+
+![](imagenes/entorno/fnt-ejemplo.png)
 
 Se necesita GemixStudio.FntGenerator para trabajar con este tipo de archivos.
 Puede encontrarlo en interior del paquete:
