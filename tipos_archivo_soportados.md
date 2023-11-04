@@ -4,7 +4,7 @@
 
 Gemix Studio soporta archivos de distinta índole para la creación de videojuegos:
 
-* **Imágenes:** Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga.
+* **Imágenes:** ![](imagenes/iconos/16/imagen-flaticon.png) Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga.
 * **Paletas de color:** Pal.
 * **Documentos de código fuente:** Prg.
 * **Audio digital:**  Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid.
@@ -80,7 +80,6 @@ Png no soporta metadatos Exif, utilizados en cámaras digitales.
 Admiten transparencias en las imágenes. También una paleta de color que va desde los 8 bit hasta los 32 bit.
 
 ![](imagenes/entorno/formato-imagenes.png)
-
 
 La diferencia entre la calidad de imágen entre Jpg y Png es notoria puesto que PNG ofrece una compresión sin pérdida de información y JPG no lo hace. Como resultado, el tamaño de los archivos PNG será mayor que los JPG.
 
