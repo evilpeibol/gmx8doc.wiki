@@ -1,6 +1,4 @@
-![GEMIX STUDIO](/imagenes/logos/gemix_logo.png)
-
-**[INICIO](indice.md)** | **[SINTAXIS](sintaxis_programa.md)** | **[FUNCIONES](funciones_lenguaje.md)** | **[EXTENSIONES](extensiones.md)** | **[AGRADECIMIENTOS](agradecimientos.md)**
+![GEMIX STUDIO](imagenes/logos/gemix_logo.png)
 
 # Entorno de desarrollo
 
@@ -17,7 +15,7 @@ Un IDE, es un entorno integrado de desarrollo; en inglés _integrated developmen
 **GMXEdit** Usado para trabajar con archivos PRG, que contienen código fuente en el leguaje de programación Gemix Studio.
 
 NOTA:
-* GMXEdit se encuentra desactualizado para la versión 7.5 del compilador de Gemix, sin embargo puede descargar en el foro, otros ides, que cumplen la misma función.
+* GMXEdit se encuentra desactualizado para la versión 0.7.5 y 0.8  del compilador de Gemix, sin embargo puede descargar en el foro, otros ides, que cumplen la misma función.
 * Recuerde que debe estar registrado como usuario del [foro](http://www.gemixstudio.com) para poder descargar archivos del mismo.
 
 **Existen dos editores disponibles en el foro.** No son soportados de manera oficial, pero si están recomendados.
@@ -27,12 +25,19 @@ aunque puede emplear el que más le convenga.
 
 # IDES disponibles
 
-* GemixEditor
-* Notepad++,Gemix:ToolsB7.5,Core B7.5update3,Docs
+* **GemixEditor** ![](imagenes/iconos/16/gemix.png)
+  * ![](imagenes/iconos/16/windows-flaticon.png) Windows: 
+    * Para la versión del **compilador 0.7.5**, de [**acceso libre**](http://www.gemixstudio.com/forums/viewtopic.php?f=137&t=6681&hilit=gemixeditor).
+    * Para la versión del **compilador 0.8**, de **acceso privado**: [contactar con CicTec en el foro](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53).
+* **Notepad++ Gemix:ToolsB7.5,Core B7.5update3,Docs** ![](imagenes/iconos/16/notepad_plus_plus.png)
+  * ![](imagenes/iconos/16/windows-flaticon.png) Windows:
+    * Para la versión del compilador **0.7.5**, de [**acceso libre**](https://www.mediafire.com/file/3zcdc22efdibawe/GS-7.5u3%252BNotp%252BDocs%252BPhoton%252BHiper3D%252BLogo%252BFullTests%252BTools__SimulatorOne_Alicia.rar/file).
 
 ## [**GemixEditor**](http://www.gemixstudio.com/forums/download/file.php?id=6729)![](imagenes/iconos/32/gemix.png)
 
-Creado por [TYCO](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=56); [Enlace al foro](http://www.gemixstudio.com/forums/viewtopic.php?f=137&t=6681&hilit=gemixeditor), donde se cuelgan sus novedades y actualizaciones. La versión de GMXEdit, en el momento de realizar este documento, es la 1.20.220.
+Creado por [TYCO](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=56).
+
+[Enlace al foro](http://www.gemixstudio.com/forums/viewtopic.php?f=137&t=6681&hilit=gemixeditor), donde se cuelgan sus novedades y actualizaciones. La versión de GMXEdit, en el momento de realizar este documento, es la 1.20.220.
 
 ![](imagenes/entorno/GemixEditor.png)
 
@@ -64,7 +69,10 @@ donde se encuentra la descarga.
 ## [**Notepad++**](http://www.gemixstudio.com/forums/download/file.php?id=6729)![](imagenes/iconos/32/notepad_plus_plus.png)
 
 Este programa ha sido creado por [Don Ho](https://notepad-plus-plus.org/author/).
-Aunque no ha sido diseñado específicamente para este lenguaje de programación, ha sido adaptado para que sea lo más compatible posible con el mismo. En este compendio se ha incluido: Notepad++, el compilador, y, un conjunto de herramientas -en parte diseñadas por la propia comunidad de Gemix. Este paquete ha sido denominado: Notepad++,Gemix:ToolsB7.5,Core B7.5update3,Docs.
+
+Aunque no ha sido diseñado específicamente para este lenguaje de programación, ha sido adaptado para que sea lo más compatible posible con el mismo. En este compendio se ha incluido: Notepad++, el compilador, y, un conjunto de herramientas -en parte diseñadas por la propia comunidad de Gemix. Este paquete ha sido denominado: **Notepad++,Gemix:ToolsB7.5,Core B7.5update3,Docs**.
+
+## [Notepad++ Gemix:ToolsB7.5,Core B7.5update3,Docs](https://www.mediafire.com/file/3zcdc22efdibawe/GS-7.5u3%252BNotp%252BDocs%252BPhoton%252BHiper3D%252BLogo%252BFullTests%252BTools__SimulatorOne_Alicia.rar/file)
 
 Creado por
 [SimulatorOne](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=1040).
@@ -127,6 +135,8 @@ No son editores de imágen, como pueden ser Gimp o Paint.Net, más bien son conv
 
 ## FPG editor ![](imagenes/iconos/32/fpg_editor.png)
 
+Creado por: [CicTec](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53).
+
 Programa usado para trabajar con archivos FPG; que contienen colecciones de imágenes en su interior. Este formato fue creado para Div Games Studio, y permite agrupar una larga lista ordenada de imágenes en su interior. 
 
 ![](imagenes/entorno/fpgeditor1.png)
@@ -141,6 +151,8 @@ Gemix Studio Tools BETA 7.5 Win32,
 
 ## MAP editor ![](imagenes/iconos/32/map_editor.png)
 
+Creado por: [CicTec](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53).
+
 Programa usado para trabajar con archivos MAP; de tipo imagen. Este formato fue creado para Div Games Studio.
 
 ![](imagenes/entorno/MapEditor.png)
@@ -150,18 +162,11 @@ El programa se puede encontrar en el interior del paquete: Gemix Studio Tools BE
 
 ## GemixStudio.FntGenerator
 
+Creado por: [GINO](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=54).
+
 Programa usado para crear archivos FNT. Este formato fue creado para Div Games Studio, y permite asignarle una imagen a un carácter de texto.
 
 ![](imagenes/entorno/FontEditor.png)
 
 El programa se puede encontrar en el interior del paquete: Gemix Studio Tools BETA 7.5 Win32,
 [Descargar](http://www.gemixstudio.com/space/gemixstudiobetas/final/GemixStudioBetaTools7.5_WIN32.zip)
-
-
-## ![](iconos/48/gemix.png)GEMIX 7.5 / BETA
-
-[Solo para usuarios del foro](http://www.gemixstudio.com/forums/ "Ir al foro")
-
-[Iconos animados por Freepik - Flaticon](https://www.flaticon.es/iconos-animados "Ir a Freepik - Flaticon")
-
-[Iconos animados por Icons8](https://icons8.com/ "Ir a Icons8")

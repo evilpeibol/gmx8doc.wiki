@@ -1,5 +1,10 @@
 ![GEMIX LOGO](imagenes/logos/gemix_logo.png)
 
+---
+![](imagenes/iconos/24/gemix.png) **Gemix Studio v0.7.5**. Aún no están disponibles las licencias para Gemix Studio v0.8.
+
+---
+
 # LICENCIAS
 
 Gemix Studio (C) Skygem Software. Todos los derechos reservados.
@@ -34,7 +39,7 @@ Gemix Studio (C) Skygem Software. Todos los derechos reservados.
 >
 >Este tipo de licencia se aplica a los programas gratuitos.
 >
->* **Plataformas:** Windows, Linux, Mac OS X, iOS (siempre que esté disponible una versión para dicha plataforma).
+>* **Plataformas:** ![](imagenes/iconos/16/windows-flaticon.png) Windows, ![](imagenes/iconos/16/linux-flaticon.png) Linux, ![](imagenes/iconos/16/macosx-flaticon.png) MacOS x, ![](imagenes/iconos/16/ios-flaticon.png) iOS (siempre que esté disponible una versión para dicha plataforma).
 >* **Precio:** Gratis.
 >
 
@@ -51,7 +56,7 @@ Gemix Studio (C) Skygem Software. Todos los derechos reservados.
 >>
 >>Es posible bajar el paquete con los logos **[aquí](http://www.gemixstudio.com/forums/download/file.php?id=114)**.
 >
->**Plataformas:** Windows, Linux, Mac OS X, iOS (siempre que esté disponible una versión para dicha plataforma).
+>**Plataformas:** ![](imagenes/iconos/16/windows-flaticon.png) Windows, ![](imagenes/iconos/16/linux-flaticon.png) Linux, ![](imagenes/iconos/16/macosx-flaticon.png) MacOS x, ![](imagenes/iconos/16/ios-flaticon.png) iOS (siempre que esté disponible una versión para dicha plataforma).
 >* **Precio:** Gratis.
 >* **Licencia:** por producto.
 >* **Entradas económicas:** ilimitadas.
@@ -64,19 +69,19 @@ Gemix Studio (C) Skygem Software. Todos los derechos reservados.
 >Menos de **5.000€ en Europa, o 5000$ fuera de Europa, y/o si la plataforma no permite publicidad retroalimentada**.
 >
 >---
->**Plataforma:** Windows y Linux.
+>**Plataforma:** ![](imagenes/iconos/16/windows-flaticon.png) Windows y ![](imagenes/iconos/16/linux-flaticon.png) Linux.
 >* **Precio:** 15€ en Europa, o 15$ fuera de Europa.
 >* **Licencia:** por producto.
 >* **Entradas económicas:** ilimitadas.
 >* **Numero de personas en el equipo de desarrollo por producto:** ilimitadas.
 >---
->**Plataforma:** Mac OS X.
+>**Plataforma:** ![](imagenes/iconos/16/macosx-flaticon.png) Mac OS X.
 >* **Precio:** 15€ en Europa, o 15$ fuera de Europa.
 >* **Licencia:** por producto.
 >* **Entradas económicas:** ilimitadas.
 >* **Número de personas en el equipo de desarrollo por producto:** ilimitado.
 >---
->**Plataforma:** iOS (iphone/ipad/ipod touch) -siempre que esté disponible una versión para dicha plataforma.
+>**Plataforma:** ![](imagenes/iconos/16/ios-flaticon.png) iOS (iphone/ipad/ipod touch) -siempre que esté disponible una versión para dicha plataforma.
 >* **Precio:** 20€ en Europa, o 20$ fuera de Europa.
 >* **Licencia:** por producto.
 >* **Entradas económicas:** ilimitadas.
@@ -87,7 +92,7 @@ Gemix Studio (C) Skygem Software. Todos los derechos reservados.
 >
 >Este tipo de licencia esta pensada para **_indie_ que utiliza un _publisher_ y/o empresas con ingresos mayores o iguales a 5000€ en Europa, o 5000$ fuera de Europa**.
 >
->**Plataformas:** Windows, Linux, Mac OS X, iOS (siempre que esté disponible una versión para dicha plataforma).
+>**Plataformas:** ![](imagenes/iconos/16/windows-flaticon.png) Windows, ![](imagenes/iconos/16/linux-flaticon.png) Linux, ![](imagenes/iconos/16/macosx-flaticon.png) MacOS x, ![](imagenes/iconos/16/ios-flaticon.png) iOS (siempre que esté disponible una versión para dicha plataforma).
 >
 >* **Precio:** 70€ en Europa, o 70$ fuera de Europa.
 >* **Licencia:** por producto.
@@ -95,6 +100,8 @@ Gemix Studio (C) Skygem Software. Todos los derechos reservados.
 >* **Número de personas en el equipo de desarrollo por producto:** ilimitadas.
 
 >## Licencia comercial del sistema de audio.
+>![](imagenes/logos/fmod.svg)
+>
 >Gemix Studio utiliza como librería oficial para audio **FMOD Ex**.
 Esta librería requiere pagar una licencia separada a dicha plataforma si se intentan distribuir programas que utilizan dicha librería para audio.
 >
@@ -102,7 +109,6 @@ Esta librería requiere pagar una licencia separada a dicha plataforma si se int
 >
 >---
 >**NOTA:** Si no se quiere utilizar la librería oficial *FMOD Ex* es posible utilizar un modulo externo libre para uso comercial. Puede descargarlo **[aquí](http://www.gemixstudio.com/forums/ucp.php?i=pm&mode=compose&u=53)**.
-
 
 >## Para obtener licencias comerciales, enviar una petición [aquí](http://www.gemixstudio.com/forums/ucp.php?i=pm&mode=compose&u=53), indicando:
 >
@@ -113,15 +119,5 @@ Esta librería requiere pagar una licencia separada a dicha plataforma si se int
 >
 >---
 
-
 >---
 >Gemix Studio (C) 2005-2012 Skygem Software. Todos los derechos reservados.
-
-
-## ![](imagenes/iconos/48/gemix.png)GEMIX 7.5 / BETA
-
-[Solo para usuarios del foro](http://www.gemixstudio.com/forums/ "Ir al foro")
-
-[Iconos animados por Freepik - Flaticon](https://www.flaticon.es/iconos-animados "Ir a Freepik - Flaticon")
-
-[Iconos animados por Icons8](https://icons8.com/ "Ir a Icons8")
