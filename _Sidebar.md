@@ -1,3 +1,0 @@
-#### [INICIO](indice)
-* [FUNCIONES](funciones)
-
