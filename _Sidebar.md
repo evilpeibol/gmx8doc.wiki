@@ -1,5 +1,8 @@
-# [![](imagenes/iconos/32/gemix.png) Inicio](home)
-## El lenguaje de Gemix Studio
+## ![](imagenes/iconos/32/gemix.png) Gemix Studio
+* [¿Qué es Gemix Studio?](home)
+* [El origen de Gemix Studio](home)
+  
+## ![](imagenes/iconos/32/idioma-flaticon.png) El lenguaje de Gemix Studio
 
 * [Entorno de desarrollo](entorno_desarrollo)
 * [Tipos de archivos soportados](tipos_archivo_soportados)
