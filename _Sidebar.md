@@ -10,8 +10,7 @@
   * [Funciones del lenguaje](funciones)
   * [Modulos](modulos)
 * [Extensiones](extensiones)
-<<<<<<< HEAD
-
+* [Definiciones](definiciones)
 ---
 
 ### [![](imagenes/iconos/16/gemix.png) Foro de Gemix Studio](http://www.gemixstudio.com/forums)
