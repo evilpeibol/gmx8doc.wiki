@@ -10,7 +10,8 @@
   * [Funciones del lenguaje](funciones)
   * [Modulos](modulos)
 * [Extensiones](extensiones)
-* [Definiciones](definiciones)
+
+### ![](imagenes/iconos/16/definicion-flaticon.png) [Definiciones](definiciones)
 ---
 
 ### [![](imagenes/iconos/16/gemix.png) Foro de Gemix Studio](http://www.gemixstudio.com/forums)
