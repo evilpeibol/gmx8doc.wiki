@@ -20,4 +20,4 @@
 
 ---
 
-Iconos animados por [Freepik - Flaticon](https://www.flaticon.es/iconos-animados "Ir a Freepik - Flaticon")
+Iconos por [Freepik - Flaticon](https://www.flaticon.es/iconos "Ir a Freepik - Flaticon")
