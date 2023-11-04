@@ -1,7 +1,5 @@
 ![Gemix Studio](imagenes/logos/gemix_logo.png)
 
-**[INICIO](indice.md)** | **[SINTAXIS](sintaxis.md)** | **[FUNCIONES](funciones.md)** | **[MODULOS](modulos.md)** | **[EXTENSIONES](extensiones.md)** | **[AGRADECIMIENTOS](agradecimientos.md)** | **[LICENCIA](licencia.md)**
-
 ![](imagenes/iconos/16/gemix.png) GEMIX STUDIO 0.8
 
 ![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN v.0.0.1.4
