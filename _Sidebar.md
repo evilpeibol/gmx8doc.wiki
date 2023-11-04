@@ -1,4 +1,4 @@
-# Inicio
+# [![](imagenes/iconos/32/gemix.png) Inicio](home.md)
 
 ## El lenguaje de Gemix Studio
 

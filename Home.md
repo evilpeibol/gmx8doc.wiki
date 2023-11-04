@@ -34,15 +34,15 @@ Gemix adapta este lenguaje a los tiempos actuales sin perder la compatibilidad. 
 
 # El lenguaje de Gemix Studio
 
-* [Entorno de desarrollo](general/entorno_desarrollo.md)
-* [Tipos de archivos soportados](general/tipos_archivo_soportados.md)
-* [Sintaxis de un programa](general/sintaxis.md)
-  * [Opciones de compilación](general/opciones_compilacion.md)
-  * [Tipos de variables](general/variables.md)
-  * [Sentencias](general/sentencias.md)
-  * [Funciones del lenguaje](general/funciones.md)
-  * [Modulos](modulos/modulos.md)
-* [Extensiones](extensiones/extensiones.md)
+* [Entorno de desarrollo](entorno_desarrollo.md)
+* [Tipos de archivos soportados](tipos_archivo_soportados.md)
+* [Sintaxis de un programa](sintaxis.md)
+  * [Opciones de compilación](opciones_compilacion.md)
+  * [Tipos de variables](variables.md)
+  * [Sentencias](sentencias.md)
+  * [Funciones del lenguaje](funciones.md)
+  * [Modulos](modulos.md)
+* [Extensiones](extensiones.md)
 
 ## ![](imagenes/iconos/48/gemix.png) GEMIX STUDIO
 

@@ -1,0 +1,66 @@
+						LICENCIAS
+
+
+--------------------------------------------------------------------------------------------------------------
+					ICONOS: Estáticos y animados
+--------------------------------------------------------------------------------------------------------------
+
+*
+
+Las imágenes que NO TENGAN ninguna terminación como esta: -nombre_cualquiera.png
+han sido creadas desde cero para esta documentación.
+
+---------------------------------------------------------------------------------------------------------------
+
+* Freepik - Flaticon
+
+
+	<a href="https://www.flaticon.es/iconos-animados">Iconos animados por Freepik - Flaticon</a>
+
+
+-Licencia:
+
+
+	Ejemplo: Páginas web, redes sociales, blogs, ebooks, newsletters, etc.
+
+Incluye el siguiente enlace en un sitio visible, cerca del lugar donde estés usando el recurso.
+Si no es posible, también puedes incluirlo en el pie de tu página web, blog, newsletter o en la sección de créditos.
+
+
+
+**NOTA:** Pertenecen a esta web las imágenes que contienen un
+
+-flaticon detrás del nombre; Ejemplo: cd-flaticon.png
+
+--------------------------------------------------------------------------------------------------------------
+
+
+
+* Icons8
+
+ 	<a href="https://icons8.com/" title="Iconos animados">Iconos animados por Icons8</a>
+
+
+-Licencia:
+
+
+		I. Free Account Holders:
+
+    Must not make derivative copies of any Licensed Materials accessed, used, or downloaded from our website. However, Free Account Holders may use Icons8 Desktop and web tools (such as Mega Creator, Iconizer, OMGIMG, Pichon, Lunacy) to modify Licensed Material;
+
+    Must embed on their website or social media (wherever Licensed Material is used) at least one visible and clickable link to the website of Icons8, its subsidiaries, or their localized versions. To maintain Free Account Holder status, the User must comply with the terms of this Agreement at all times.
+
+
+
+----------------------------------------------------------------------------------------------------------------
+
+* Pixabay
+
+https://pixabay.com/
+
+
+**NOTA:** Pertenecen a esta web las imágenes que contienen un
+
+-pixabay detrás del nombre; Ejemplo: cd-pixabay.png
+
+
