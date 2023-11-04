@@ -30,21 +30,3 @@ La mayor parte del código de Gemix es ejecutado como extensiones del intérpret
 En la década de 1990, Daniel Navarro Medrano creó una herramienta orientada a la creación de videojuegos de 32 bits bajo MS-DOS. El nuevo lenguaje, de nombre DIV Games Studio, combinaba características de C y Pascal, con un entorno completo que permitía la creación y edición de todos los aspectos de los proyectos: programación, edición gráfica y sonora, y un largo etc.
 
 Gemix adapta este lenguaje a los tiempos actuales sin perder la compatibilidad. Es posible hacer correr código creado para Div Games Studio 2 en Gemix sin necesidad de cambiar el código original, o en algunos casos puntuales, cambiando escasas líneas de código.
-
-
-# El lenguaje de Gemix Studio
-
-* [Entorno de desarrollo](entorno_desarrollo.md)
-* [Tipos de archivos soportados](tipos_archivo_soportados.md)
-* [Sintaxis de un programa](sintaxis.md)
-  * [Opciones de compilación](opciones_compilacion.md)
-  * [Tipos de variables](variables.md)
-  * [Sentencias](sentencias.md)
-  * [Funciones del lenguaje](funciones.md)
-  * [Modulos](modulos.md)
-* [Extensiones](extensiones.md)
-
-
-
-
-
