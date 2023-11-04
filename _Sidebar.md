@@ -18,5 +18,3 @@
 ---
 
 Iconos animados por [Freepik - Flaticon](https://www.flaticon.es/iconos-animados "Ir a Freepik - Flaticon")
-=======
->>>>>>> 6ace91a869075077b574bd363d02f16639d0273f
