@@ -8,7 +8,7 @@
 
 También llamado **Gemix**:
 
-Lenguaje de programación orientado a la creación de videojuegos. Es una continuación de Div Games Studio.
+Lenguaje de programación orientado a la creación de videojuegos, creado por el programador [CicTec](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53). Es una continuación de Div Games Studio.
 
 **Soporta oficialmente:**
 * ![](imagenes/iconos/16/windows-flaticon.png) Windows 64bit y 32bit
