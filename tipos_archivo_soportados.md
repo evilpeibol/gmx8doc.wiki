@@ -11,7 +11,7 @@ Gemix Studio soporta archivos de distinta índole para la creación de videojueg
 * **Fuentes tipográficas:** Fnt.
 * **Bases de datos:** Sql.
 
-# Imágenes soportadas
+# Imágenes soportadas ![](imagenes/iconos/16/imagen-flaticon.png)
 
 Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga
 
