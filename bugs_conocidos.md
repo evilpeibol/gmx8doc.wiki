@@ -1,5 +1,7 @@
 # Fallos conocidos (Bugs)
 
+Actualizado *Fecha*
+
 ## Significado de los símbolos
 
 * ![](imagenes/iconos/16/trabajando-flaticon.png) **Sin resolver:** Trabajando en ello.
@@ -8,7 +10,5 @@
 ---
 ## Lista de fallos
 
-* ![](imagenes/iconos/16/trabajando-flaticon.png) **Fallo x:** *Reportado por x*. Cuando sucede... entonces sucede... y después sucede...
-* ![](imagenes/iconos/16/ok-flaticon.png) **Fallo x:** *Reportado por x*. Cuando... entonces... después..
-* 
-* 
+* ![](imagenes/iconos/16/trabajando-flaticon.png) **Fallo x:** *Reportado por x; Fecha.* Cuando sucede... entonces sucede... y después sucede...
+* ![](imagenes/iconos/16/ok-flaticon.png) **Fallo x:** *Reportado por x; Fecha.* Cuando sucede que... entonces sucede... después ocurre..
