@@ -22,6 +22,8 @@
 ### ![](imagenes/iconos/16/bug-flaticon.png) [Fallos (Bugs)](bugs_conocidos)
 
 ### ![](imagenes/iconos/16/copyright-flaticon.png) [Licencias](licencias)
+
+### ![](imagenes/iconos/16/agradecimientos-flaticon.png) [Agradecimientos](licencias)
 ---
 
 ### [![](imagenes/iconos/16/gemix.png) Foro de Gemix Studio](http://www.gemixstudio.com/forums)
