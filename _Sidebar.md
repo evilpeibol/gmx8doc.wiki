@@ -1,4 +1,7 @@
-## ![](imagenes/iconos/32/gemix.png) Gemix Studio
+## ![](imagenes/iconos/32/gemix.png) Gemix Studio 0.8
+
+![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN v.0.0.0.4
+
 * [¿Qué es Gemix Studio?](home)
 * [El origen de Gemix Studio](home)
   
