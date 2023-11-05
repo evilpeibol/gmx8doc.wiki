@@ -18,9 +18,9 @@ Donde x es un número entero positivo. Define el número de procesos simultáneo
 
 **Esta opción se usa para dar retro-compatibilidad a programas hechos con Div Games Studio 2, es contraproducente usarla en proyectos nuevos.**
 
-La razón es que DIV2 tenia un sistema estático, con lo cual todos los bloques de memoria de los procesos se alocaban al principio de ejecución. El uso de _max_process reducía este bloque a lo necesario.
+La razón es que DIV2 tenia un sistema estático de gestión de memoria, con lo cual todos los bloques de memoria de los procesos se alocaban al principio de ejecución. El uso de _max_process reducía este bloque a lo necesario.
 
-Gemix tiene un sistema dinámico, cada bloque de memoria de proceso se aloca dinámicamente al crear el proceso y se dealoca al eliminarlo.
+Gemix tiene un sistema dinámico de gestión de la memoria, cada bloque de memoria de proceso se aloca dinámicamente al crear el proceso y se dealoca al eliminarlo.
 
 Si se usara en la actualidad, cuando el programa llegue al número indicado, el sistema dará un error de ejecución, indicando que no es posible crear otras instancias de procesos.
 
