@@ -1,4 +1,4 @@
-# Fallos conocidos (Bugs)
+# Fallos conocidos (Bugs) ![](imagenes/iconos/32/bug-flaticon.png)
 
 Actualizado *Fecha*
 
