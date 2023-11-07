@@ -19,9 +19,9 @@
   * [Declaración de datos privados](declaracion_de_privados)
   * [Código principal](codigo_principal)
     * [Declaración de procesos](declaracion_de_procesos)
-    * [Tipos de variables](variables)
     * [Sentencias](sentencias)
     * [Funciones del lenguaje](funciones)
+  * [Tipos de variables](variables)
   * [Modulos](modulos)
 * [Extensiones](extensiones)
 
