@@ -17,7 +17,7 @@
   * [Sentencias](sentencias)
   * [Funciones del lenguaje](funciones)
   * [Modulos](modulos)
-  * [Extensiones](extensiones)
+* [Extensiones](extensiones)
 
 ### ![](imagenes/iconos/16/definicion-flaticon.png) [Definiciones](definiciones)
 
