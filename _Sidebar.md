@@ -24,6 +24,7 @@
   * [Funciones del lenguaje](funciones)
   * [Tipos de variables](variables)
   * [Constantes predefinidas](constantes_predefinidas)
+  * [Códigos de teclado](codigos_de_teclado)
   * [Modulos](modulos)
 * [Extensiones](extensiones)
 
