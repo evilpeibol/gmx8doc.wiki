@@ -19,8 +19,6 @@
 
 ### ![](imagenes/iconos/16/definicion-flaticon.png) [Definiciones](definiciones)
 
-### ![](imagenes/iconos/16/bug-flaticon.png) [Fallos (Bugs)](bugs_conocidos)
-
 ### ![](imagenes/iconos/16/copyright-flaticon.png) [Licencias](licencias)
 
 ### ![](imagenes/iconos/16/agradecimientos-flaticon.png) [Agradecimientos](agradecimientos)
