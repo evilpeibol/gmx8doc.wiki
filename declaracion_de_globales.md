@@ -26,6 +26,4 @@ END
 
 ---
 
-Ver: [Sintaxis](sintaxis)
-
-[Declaración de un dato](declaracion_de_un_dato)
+Ver: [Sintaxis](sintaxis) - [Declaración de un dato](declaracion_de_un_dato)
