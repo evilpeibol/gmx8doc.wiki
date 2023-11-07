@@ -10,6 +10,7 @@
 * [Entorno de desarrollo](entorno_desarrollo)
 * [Tipos de archivos soportados](tipos_archivo_soportados)
 * [Sintaxis de un programa](sintaxis)
+  * [Comentarios en el programa](comentarios)
   * [Opciones de compilación](opciones_compilacion)
   * [Cabecera del programa](cabecera_del_programa)
   * [Declaración de librerías](declaracion_de_librerias)
