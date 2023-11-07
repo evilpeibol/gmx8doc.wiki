@@ -2,7 +2,7 @@
 
 ![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN v.0.0.0.4
 
-* [¿Qué es Gemix Studio?](home)
+* [¿Qué es Gemix Studio?](home#¿Qué es Gemix Studio?)
 * [El origen de Gemix Studio](home)
   
 ## ![](imagenes/iconos/32/idioma-flaticon.png) El lenguaje de Gemix Studio
