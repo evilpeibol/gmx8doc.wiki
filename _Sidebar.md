@@ -23,6 +23,7 @@
     * [Declaración de funciones](declaracion_de_funciones)
   * [Sentencias](sentencias)
   * [Funciones del lenguaje](funciones)
+  * [Condiciones lógicas](condiciones_logicas)
   * [Tipos de variables](variables)
   * [Constantes predefinidas](constantes_predefinidas)
   * [Códigos de teclado](codigos_de_teclado)
