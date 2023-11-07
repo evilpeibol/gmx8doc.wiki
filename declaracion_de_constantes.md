@@ -1,6 +1,9 @@
 # Declaración de constantes
 
-`CONST nombre`
+```
+CONST
+   nombre_de_la_constante;
+```
 
 Esta sección de los programas es opcional, pues su utilidad consiste en establecer una serie de sinónimos para unos valores numéricos.
 
