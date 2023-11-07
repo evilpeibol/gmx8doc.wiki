@@ -12,6 +12,7 @@
 * [Sintaxis de un programa](sintaxis)
   * [Opciones de compilación](opciones_compilacion)
   * [Cabecera del programa](cabecera_del_programa)
+  * [Declaración de librerías](declaracion_de_librerias)
   * [Tipos de variables](variables)
   * [Sentencias](sentencias)
   * [Funciones del lenguaje](funciones)
