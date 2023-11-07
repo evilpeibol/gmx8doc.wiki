@@ -23,6 +23,7 @@
   * [Sentencias](sentencias)
   * [Funciones del lenguaje](funciones)
   * [Tipos de variables](variables)
+  * [Constantes predefinidas](constantes_predefinidas)
   * [Modulos](modulos)
 * [Extensiones](extensiones)
 
