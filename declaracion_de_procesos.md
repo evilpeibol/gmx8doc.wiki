@@ -3,7 +3,7 @@
 Existen dos tipos de bloques de código (además del [código principal]()): los bloques PROCESS (que se detallan a continuación), y los bloques [FUNCTION](declaracion_de_funciones).
 
 ```
-PROCESS nombre (parámetros)
+PROCESS nombre(parámetros)
    PRIVATE
       dato_privado;
 
