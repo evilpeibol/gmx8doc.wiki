@@ -1,9 +1,9 @@
 ![Gemix Studio](imagenes/logos/gemix_logo.png)
 
-# SINTAXIS DE UN PROGRAMA
+# Sintaxis de un programa
 
-## Opciones de compilación
-## Cabecera del programa
+## Opciones de compilación(opciones_compilacion)
+## Cabecera del programa(cabecera_del_programa)
 ## Declaración de librerías
 ## Declaración de constantes
 ## Declaración de datos globales
