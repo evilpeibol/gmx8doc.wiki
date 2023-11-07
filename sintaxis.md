@@ -12,3 +12,5 @@
 ## Código principal
 ## Declaración de procesos
 ## Declaración de funciones
+
+Todos los programas deben respetar la estructura anterior con una única excepción, y es que pueden ponerse [comentarios explicativos](comentarios) en cualquier punto del programa
