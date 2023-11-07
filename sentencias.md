@@ -7,27 +7,36 @@ Sentencias de asignación
 
 Sentencias de control
     [IF]()
+
     [SWITCH]()
 
 Sentencias de bucles
-    [LOOP]()
-    [FROM]()
-    [REPEAT]()
-    [WHILE]()
-    [FOR]()
+[LOOP]()
+
+[FROM]()
+
+[REPEAT]()
+
+[WHILE]()
+
+[FOR]()
 
 Sentencias de ruptura
-    [BREAK]()
-    [CONTINUE]()
-    [RETURN]()
+[BREAK]()
+
+[CONTINUE]()
+
+[RETURN]()
 
 Sentencias especiales
-    [FRAME]()
-    [CLONE]()
-    [DEBUG]()
+[FRAME]()
+
+[CLONE]()
+
+[DEBUG]()
 
 Sentencias de llamada
-    [Llamada a un proceso]()
+[Llamada a un proceso]()
 
 Las sentencias siempre aparecen como un grupo de sentencias, desde ninguna (que no tiene sentido) hasta tantas como sean necesarias.
 
