@@ -2,7 +2,7 @@
 
 A continuación se describe cada una de las constantes predefinidas que provienen de DIV2.
 
-[_a, _b, _c, ...]() - Códigos del teclado
+[_a, _b, _c, ...](codigos_de_teclado) - Códigos del teclado
 
 [_case_sensitive]() - Distingir mayúsculas y minúsculas
 
