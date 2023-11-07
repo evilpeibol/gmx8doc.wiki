@@ -1,6 +1,6 @@
 ![Gemix Studio](imagenes/logos/gemix_logo.png)
 
-# OPCIONES DE COMPILACIÓN
+# Opciones de compilación
 
 Estas opciones modifican la forma en la que Gemix interpreta un programa y el código que genera para él. Normalmente no será necesario especificar ninguna opción.
 
@@ -8,7 +8,7 @@ Para añadir una o varias de estas opciones a un programa se debe especificar co
 
 Si se incluyen varias opciones, deben aparecer separadas por comas, añadiendo siempre un punto y coma al final (tras la ultima opción).
 
-# OPCIONES DISPONIBLES
+# Opciones disponibles
 
 ## _max_process
 
@@ -162,7 +162,7 @@ No comprobar los accesos a punteros nulos (NULL POINTER). Deshabilitar las compr
 
 `gmxgraphics_modern`
 
-# CÓMO USAR COMPILER_OPTIONS
+# Cómo usar COMPILER_OPTIONS
 
 Para utilizar estas opciones, por ejemplo, se podría comenzar un programa con la siguiente sentencia:
 
@@ -170,7 +170,7 @@ Para utilizar estas opciones, por ejemplo, se podría comenzar un programa con l
 
 En este caso se indicaría al compilador que reservara memoria para que, en la ejecución del programa pudieran haber 64 procesos simultáneamente, y no se comprobaría la validez de los identificadores en los accesos a variables locales de otros procesos (lo que puede ser útil en programas que utilicen mucho estos accesos, siempre que el programador tenga la suficiente experiencia como para estar seguro de lo que hace).
 
-## CONSIDERACIONES SOBRE ALGUNAS OPCIONES
+## Consideraciones sobre algunas opciones
 
 1. Los usuarios nuevos en Gemix o no muy experimentados en la programación pueden simplificar un poco las condiciones con la opción `_simple_conditions`, de forma se puedan comparar dos valores con el símbolo = (además de con el símbolo ==). En cambio, los usuarios con más experiencia, probablemente preferirán activar la opción `_extended_conditions` de forma que se puedan crear condiciones complejas, con asignaciones dentro de las mismas.
 
