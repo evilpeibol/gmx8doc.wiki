@@ -4,7 +4,7 @@
 
 ## [Opciones de compilación](opciones_compilacion)
 ## [Cabecera del programa](cabecera_del_programa)
-## Declaración de librerías
+## [Declaración de librerías](declaracion_de_librerias)
 ## Declaración de constantes
 ## Declaración de datos globales
 ## Declaración de datos locales
