@@ -12,8 +12,8 @@ Normalmente, para designar a cada constante se suele usar el carácter * _ (subr
 
 La lista completa de estas constantes, con sus respectivos valores, es la siguiente (según la disposición estándar del teclado):
 
-* _esc = 1 [ESC] o escape
-* _f1 = 59 [F1] o función 1
+* **_esc** = 1 [ESC] o escape
+* **_f1** = 59 [F1] o función 1
 * _f2 = 60 [F2] o función 2
 * _f3 = 61 [F3] o función 3
 * _f4 = 62 [F4] o función 4
@@ -25,8 +25,8 @@ La lista completa de estas constantes, con sus respectivos valores, es la siguie
 * _f10 = 68 [F10] o función 10
 * _f11 = 87 [F11] o función 11
 * _f12 = 88 [F12] o función 12 (TRAZADOR)
-* _prn _scr = 55 [IMPR PANT] o impresión pantalla
-* _scroll _lock = 70 [BLOQ DESPL] o bloqueo desplazamiento
+* _prn_scr = 55 [IMPR PANT] o impresión pantalla
+* _scroll_lock = 70 [BLOQ DESPL] o bloqueo desplazamiento
 
 * _wave = 41 Tecla [º] o [ª]
 * _1 = 2 Tecla con el número "1"
@@ -54,8 +54,8 @@ La lista completa de estas constantes, con sus respectivos valores, es la siguie
 * _i = 23 Tecla con la letra "I"
 * _o = 24 Tecla con la letra "O"
 * _p = 25 Tecla con la letra "P"
-* _l* _brachet = 26 Tecla [^] o [`]
-* _r* _brachet = 27 Tecla [*] o [+]
+* _l_brachet = 26 Tecla [^] o [`]
+* _r_brachet = 27 Tecla [*] o [+]
 * _enter = 28 [ENTER] (Intro o Retorno)
 
 * _caps _lock = 58 [BLOQ MAYUS] o bloqueo mayúsculas
@@ -72,7 +72,7 @@ La lista completa de estas constantes, con sus respectivos valores, es la siguie
 * _apostrophe = 40 Tecla [}]
 * _backslash = 43 Tecla [}]
 
-* _l _shift = 42 [SHIFT] o mayúsculas izquierdo
+* _l_shift = 42 [SHIFT] o mayúsculas izquierdo
 * _z = 44 Tecla con la letra "Z"
 * _x = 45 Tecla con la letra "X"
 * _c = 46 Tecla con la letra "C"
@@ -83,7 +83,7 @@ La lista completa de estas constantes, con sus respectivos valores, es la siguie
 * _comma = 51 Tecla [;] o [,]
 * _point = 51 Tecla [:] o [.]
 * _slash = 51 Tecla [* _] o [-]
-* _r _shift = 54 [SHIFT] o mayúsculas derecho
+* _r_shift = 54 [SHIFT] o mayúsculas derecho
 
 * _control = 29 Teclas [CONTROL]
 * _alt = 56 Tecla [ALT] o [ALT GR]
@@ -101,23 +101,23 @@ La lista completa de estas constantes, con sus respectivos valores, es la siguie
 * _left = 75 Cursor para izquierda
 * _right = 77 Cursor para derecha
 
-* _num _lock = 69 [BLOQ NUM] o bloqueo numérico
-* _c _backslash = 53 Símbolo [/] del teclado numérico
-* _c _asterisk = 55 Símbolo [*] del teclado numérico
-* _c _minus = 74 Símbolo [-] del teclado numérico
-* _c _home = 71 [INICIO] del teclado numérico
-* _c _up = 72 Cursor arriba del teclado numérico
-* _c _pgup = 73 [RE PAG] del teclado numérico
-* _c _left = 75 Cursor izquierda del teclado numérico
-* _c _center = 76 Tecla [5] del teclado numérico
-* _c _right = 77 Cursor derecha del teclado numérico
-* _c _end = 79 [FIN] del teclado numérico
-* _c _down = 80 Cursor abajo del teclado numérico
-* _c _pgdn = 81 [AV PAG] del teclado numérico
-* _c _ins = 82 [INS] del teclado numérico
-* _c* _del = 83 [SUPR] del teclado numérico
-* _c _plus = 78 Símbolo [+] del teclado numérico
-* _c _enter = 28 [ENTER] del teclado numérico
+* _num_lock = 69 [BLOQ NUM] o bloqueo numérico
+* _c_backslash = 53 Símbolo [/] del teclado numérico
+* _c_asterisk = 55 Símbolo [*] del teclado numérico
+* _c_minus = 74 Símbolo [-] del teclado numérico
+* _c_home = 71 [INICIO] del teclado numérico
+* _c_up = 72 Cursor arriba del teclado numérico
+* _c_pgup = 73 [RE PAG] del teclado numérico
+* _c_left = 75 Cursor izquierda del teclado numérico
+* _c_center = 76 Tecla [5] del teclado numérico
+* _c_right = 77 Cursor derecha del teclado numérico
+* _c_end = 79 [FIN] del teclado numérico
+* _c_down = 80 Cursor abajo del teclado numérico
+* _c_pgdn = 81 [AV PAG] del teclado numérico
+* _c_ins = 82 [INS] del teclado numérico
+* _c_del = 83 [SUPR] del teclado numérico
+* _c_plus = 78 Símbolo [+] del teclado numérico
+* _c_enter = 28 [ENTER] del teclado numérico
 
 Resulta indiferente utilizar estas constantes o los valores numéricos que representan, es decir, se puede llamar a la función key(), para comprobar si está pulsada la tecla [A], como key(_a) o bien como key(30) (se puede comprobar en la lista anterior que 30 es el valor numérico de la constante _a).
 
