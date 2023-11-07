@@ -17,10 +17,10 @@
   * [Declaración de datos globales](declaracion_de_globales)
   * [Declaración de datos locales](declaracion_de_locales)
   * [Declaración de datos privados](declaracion_de_privados)
-  * [Tipos de variables](variables)
   * [Código principal](codigo_principal)
-  * [Sentencias](sentencias)
-  * [Funciones del lenguaje](funciones)
+    * [Tipos de variables](variables)
+    * [Sentencias](sentencias)
+    * [Funciones del lenguaje](funciones)
   * [Modulos](modulos)
 * [Extensiones](extensiones)
 
