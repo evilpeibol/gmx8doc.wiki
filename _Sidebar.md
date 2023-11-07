@@ -15,6 +15,7 @@
   * [Declaración de librerías](declaracion_de_librerias)
   * [Declaración de constantes](declaracion_de_constantes)
   * [Declaración de datos globales](declaracion_de_globales)
+  * [Declaración de datos locales](decalracion_de_locales)
   * [Tipos de variables](variables)
   * [Sentencias](sentencias)
   * [Funciones del lenguaje](funciones)
