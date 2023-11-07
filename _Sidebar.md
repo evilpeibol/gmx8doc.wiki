@@ -11,6 +11,7 @@
 * [Tipos de archivos soportados](tipos_archivo_soportados)
 * [Sintaxis de un programa](sintaxis)
   * [Opciones de compilación](opciones_compilacion)
+  * [Cabecera del programa](cabecera_del_programa)
   * [Tipos de variables](variables)
   * [Sentencias](sentencias)
   * [Funciones del lenguaje](funciones)
