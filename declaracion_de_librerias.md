@@ -1,6 +1,6 @@
 # Declaración de librerías
 
-IMPORT <nombre de archivo>
+`IMPORT nombre de archivo`
 
 La creación de librerías de funciones para el lenguaje es un tema muy avanzado, sólo apto para programadores con amplia experiencia en el lenguaje C y/o Ensamblador.
 
