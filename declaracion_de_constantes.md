@@ -27,7 +27,7 @@ END
 ```
 
 
-Una vez que se ha asignado un valor a una constante, éste no podrá ser modificado en el programa más adelante.
+Una vez que se ha asignado un valor a una constante no podrá ser modificada en el programa más adelante.
 
 ---
 
