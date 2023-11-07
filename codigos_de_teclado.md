@@ -157,7 +157,7 @@ END
 ```
 
 
-Este programa se puede utilizar (pulsando con el ratón sobre el texto "Programa ejemplo:" y después la tecla [F10]) para averiguar el código que tiene alguna tecla en concreto.
+Este programa se puede utilizar para averiguar el código que tiene alguna tecla en concreto.
 
 Después podrá utilizarse dicho código numérico como parámetro de la función key(), para comprobar en el juego si dicha tecla está pulsada en un momento determinado.
 
