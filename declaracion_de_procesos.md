@@ -1,6 +1,6 @@
 # Los bloques PROCESS
 
-Existen dos tipos de bloques de código (además del [código principal]()): los bloques PROCESS (que se detallan a continuación), y los bloques [FUNCTION](declaracion_de_funciones).
+Existen dos tipos de bloques de código (además del [código principal](codigo_principal)): los bloques PROCESS (que se detallan a continuación), y los bloques [FUNCTION](declaracion_de_funciones).
 
 ```
 PROCESS nombre(parámetros)
