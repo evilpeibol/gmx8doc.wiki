@@ -3,7 +3,9 @@
 En una declaración de dato pueden manifestarse tres tipos diferentes de objetos:
 
   [<Declaración de una variable>](declaracion_de_una_variable)
+
   [<Declaración de una tabla>](declaracion_de_una_tabla)
+
   [<Declaración de una estructura>](declaracion_de_una_estructura)
 
 En general, una variable almacenará un simple valor numérico, una tabla una lista de valores numéricos, mientras que una estructura almacenará una lista de registros de varios campos (como una lista de fichas con diversa información).
