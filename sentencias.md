@@ -18,7 +18,7 @@ Sentencias de bucles
 
 [FROM](sentencia_from)
 
-[REPEAT]()
+[REPEAT](sentencia_repeat)
 
 [WHILE]()
 
