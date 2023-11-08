@@ -8,7 +8,7 @@ Sentencias de asignación
 
 Sentencias de control
 
-[IF]()
+[IF](sentencia_if)
 
 [SWITCH]()
 
