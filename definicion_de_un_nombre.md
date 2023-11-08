@@ -1,6 +1,6 @@
 # Definición de un nombre
 
-Un nombre es una secuencia de caracteres alfanuméricos que se utiliza para identificar un objeto del programa, como puede ser el nombre de un [proceso](declaracion_de_procesos), de una [constante](declaracion_de_constantes) o de una [variable](declaracion_de_variables).
+Un nombre es una secuencia de caracteres alfanuméricos que se utiliza para identificar un objeto del programa, como puede ser el nombre de un [proceso](declaracion_de_procesos), de una [constante](declaracion_de_constantes) o de una variable.
 
 Estos nombres pueden formarse con los siguientes caracteres:
 
