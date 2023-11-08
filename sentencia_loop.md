@@ -15,7 +15,7 @@ Cuando en un programa se encuentre una sentencia LOOP ... END se ejecutarán a p
 
 Para finalizar un bucle LOOP se puede utlizar la sentencia BREAK que, al ejecutarse dentro de un bucle de este tipo, forzará al programa a seguir a continuación del END.
 
-Cada vez que se ejecutan las sentencias interiores se dice que se ha realizado una iteración del bucle. La sentencia CONTINUE, dentro de un bucle, finalizará la iteración actual y comenzará la siguiente (el programa continuará ejecutándose tras la palabra reservada LOOP.
+Cada vez que se ejecutan las sentencias interiores se dice que se ha realizado una iteración del bucle. La sentencia CONTINUE, dentro de un bucle, finalizará la iteración actual y comenzará la siguiente, el programa continuará ejecutándose tras la palabra reservada LOOP.
 
 **Ejemplo:**
 
@@ -39,4 +39,4 @@ Las sentencias interiores a un bucle LOOP pueden ser tantas como se quieran y de
 
 ---
 
-Ver: [Sintaxis]
+Ver: [Sintaxis](sintaxis)
