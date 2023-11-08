@@ -34,7 +34,7 @@ Sentencias de ruptura
 
 Sentencias especiales
 
-[FRAME]()
+[FRAME](sentencia_frame)
 
 [CLONE]()
 
