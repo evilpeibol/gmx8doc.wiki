@@ -36,7 +36,7 @@ Sentencias especiales
 
 [FRAME](sentencia_frame)
 
-[CLONE]()
+[CLONE](sentencia_clone)
 
 [DEBUG]()
 
