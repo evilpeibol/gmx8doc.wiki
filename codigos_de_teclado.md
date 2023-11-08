@@ -6,9 +6,9 @@ Constantes: Códigos de las teclas
 
 Estas constantes se utilizan normalmente como parámetro de la función key(), para indicar qué tecla es la que se desea saber si está pulsada.
 
-También se pueden utilizar para comparar la variable global scan* _code, que contiene el código de la última tecla que se ha pulsado, con estos valores.
+También se pueden utilizar para comparar la variable global scan_code, que contiene el código de la última tecla que se ha pulsado, con estos valores.
 
-Normalmente, para designar a cada constante se suele usar el carácter * _ (subrayado) seguido del nombre de la tecla, por ejemplo para la tecla [A], la constante referida a su código será _a.
+Normalmente, para designar a cada constante se suele usar el carácter _ (subrayado) seguido del nombre de la tecla, por ejemplo para la tecla [A], la constante referida a su código será _a.
 
 La lista completa de estas constantes, con sus respectivos valores, es la siguiente (según la disposición estándar del teclado):
 
@@ -162,8 +162,8 @@ La lista completa de estas constantes, con sus respectivos valores, es la siguie
 
 **_del** = 83 [SUPR] o suprimir
 
-**_end = 79 [FIN] o fin de página
-**_pgdn = 81 [AV PAG] o avance de página
+**_end** = 79 [FIN] o fin de página
+**_pgdn** = 81 [AV PAG] o avance de página
 
 **_up** = 72 Cursor para arriba
 
@@ -194,7 +194,7 @@ La lista completa de estas constantes, con sus respectivos valores, es la siguie
 **_c_right** = 77 Cursor derecha del teclado numérico
 
 **_c_end** = 79 [FIN] del teclado numérico
-* _c_down = 80 Cursor abajo del teclado numérico
+**_c_down = 80 Cursor abajo del teclado numérico
 
 **_c_pgdn** = 81 [AV PAG] del teclado numérico
 
