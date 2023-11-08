@@ -30,7 +30,7 @@ Sentencias de ruptura
 
 [CONTINUE](sentencia_continue)
 
-[RETURN]()
+[RETURN](sentencia_return)
 
 Sentencias especiales
 
