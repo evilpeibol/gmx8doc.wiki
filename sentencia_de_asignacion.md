@@ -2,7 +2,7 @@
 
 Las sentencias de asignación sirven para calcular expresiones y asignárselas a un dato.
 
-Referencia a un dato = expresión;
+`Referencia a un dato = expresión;`
 
 Se debe indicar el dato en el cual se va a guardar el resultado de la expresión, seguido del símbolo = (símbolo de la asignación) y la expresión numérica o lógica a evaluar cuando se ejecute la sentencia. Tras esta sentencia se debe poner siempre el símbolo ;(punto y coma).
 
