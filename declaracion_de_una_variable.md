@@ -4,7 +4,7 @@
 
 (o bien, si se quiere inicializar)
 
-[tipo] [nombre] [=](sentencia_de_asignacion) [<constante>](declaracion_de_constantes)
+[tipo] [nombre] [=](sentencia_de_asignacion) [constante](declaracion_de_constantes)
 
 Se pueden declarar variables numéricas de varios tipos, en cualquiera de las secciones de declaración [GLOBAL](declaracion_de_globales), [LOCAL](declaracion_de_locales) o [PRIVATE](declaracion_de_privados).
 
