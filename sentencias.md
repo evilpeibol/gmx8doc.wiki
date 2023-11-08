@@ -14,7 +14,7 @@ Sentencias de control
 
 Sentencias de bucles
 
-[LOOP]()
+[LOOP](sentencia_loop)
 
 [FROM]()
 
