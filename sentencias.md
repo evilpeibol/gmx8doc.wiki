@@ -16,7 +16,7 @@ Sentencias de bucles
 
 [LOOP](sentencia_loop)
 
-[FROM]()
+[FROM](sentencia_from)
 
 [REPEAT]()
 
