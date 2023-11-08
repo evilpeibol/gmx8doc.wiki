@@ -42,7 +42,7 @@ Sentencias especiales
 
 Sentencias de llamada
 
-[Llamada a un proceso]()
+[Llamada a un proceso](llamada_a_un_proceso)
 
 Las sentencias siempre aparecen como un grupo de sentencias, desde ninguna (que no tiene sentido) hasta tantas como sean necesarias.
 
