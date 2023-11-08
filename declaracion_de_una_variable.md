@@ -42,4 +42,7 @@ Consideraciones finales:
 4. Se pueden separar varios nombres de dato (del mismo tipo) por comas.
 
 Nota: Siguen siendo válidas las declaraciones de datos según se hacian en la primera versión del lenguaje (sin indicar nunca el tipo). En este caso, todas las variables serán de tipo [INT].
+
+---
+
 Ver: [Sintaxis](sintaxis) - [Declaración de un dato]
