@@ -18,9 +18,9 @@ Los operandos que se pueden utilizar en una expesión son:
 
 Los operadores que se pueden utilizar en una expresión son (entre paréntesis se muestran los sinónimos del operador, en caso de tenerlos):
 
-+ Suma
+\+ Suma
 
-- Resta (o negación de signo)
+\- Resta (o negación de signo)
 
 \* Multiplicación
 
@@ -28,9 +28,9 @@ Los operadores que se pueden utilizar en una expresión son (entre paréntesis s
 
 MOD Módulo (%)
 
-<< Rotación a la derecha
+\<\< Rotación a la derecha
 
->> Rotación a la izquierda
+\>\> Rotación a la izquierda
 
 NOT Negación binaria y lógica (!)
 
@@ -54,9 +54,9 @@ XOR OR exclusivo (^^)
 
 OFFSET Dirección o desplazamiento (&)
 
-++ Operador de incremento
+\++ Operador de incremento
 
--- Operador de decremento
+\-- Operador de decremento
 
 ^ Operador de indirección (*, [ ])
 
@@ -80,7 +80,7 @@ x+1
 
 abs(x-y)*3-pow(x, 2)
 
-    ...
+...
 
 ---
 
