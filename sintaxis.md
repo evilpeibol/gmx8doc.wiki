@@ -3,7 +3,7 @@
 # Sintaxis de un programa
 
 ## [Opciones de compilación](opciones_de_compilacion)
-## [Cabecera del programa](cabecera_del_programa)
+## [Cabecera del programa](program)
 ## [Declaración de librerías](declaracion_de_librerias)
 ## [Declaración de constantes](constant)
 ## [Declaración de datos globales](global)
