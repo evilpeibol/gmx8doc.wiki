@@ -20,7 +20,7 @@ Sentencias de bucles
 
 [REPEAT](sentencia_repeat)
 
-[WHILE]()
+[WHILE](sentencia_while)
 
 [FOR]()
 
