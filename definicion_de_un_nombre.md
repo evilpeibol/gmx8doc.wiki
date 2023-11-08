@@ -5,12 +5,19 @@ Un nombre es una secuencia de caracteres alfanuméricos que se utiliza para iden
 Estos nombres pueden formarse con los siguientes caracteres:
 
   Símbolos:
+
   _ # ª º $ × £ Ø ø
+
   Dígitos:
+
   0123456789
+
   Letras:
+
   abcdefghijklmnopqrstuvwxyz
+
   Letras (extendido):
+
   ñ ç æ âäàåá êëèé îïìí ôöòó ûüùú ÿ
 
 Siempre que se respeten las siguientes reglas para construir nuevos nombres:
