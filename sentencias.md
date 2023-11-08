@@ -28,7 +28,7 @@ Sentencias de ruptura
 
 [BREAK](sentencia_break)
 
-[CONTINUE]()
+[CONTINUE](sentencia_continue)
 
 [RETURN]()
 
