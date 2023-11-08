@@ -26,6 +26,7 @@
   * [Condiciones lógicas](condiciones_logicas)
   * [Tipos de variables](variables)
   * [Constantes predefinidas](constantes_predefinidas)
+  * [Datos globales predefinidos](datos_globales_predefinidos)
   * [Códigos de teclado](codigos_de_teclado)
   * [Modulos](modulos)
 * [Extensiones](extensiones)
