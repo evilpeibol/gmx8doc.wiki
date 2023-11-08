@@ -26,7 +26,7 @@ Sentencias de bucles
 
 Sentencias de ruptura
 
-[BREAK]()
+[BREAK](sentencia_break)
 
 [CONTINUE]()
 
