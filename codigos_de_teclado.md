@@ -162,8 +162,8 @@ La lista completa de estas constantes, con sus respectivos valores, es la siguie
 
 **_del** = 83 [SUPR] o suprimir
 
-* _end = 79 [FIN] o fin de página
-* _pgdn = 81 [AV PAG] o avance de página
+**_end = 79 [FIN] o fin de página
+**_pgdn = 81 [AV PAG] o avance de página
 
 **_up** = 72 Cursor para arriba
 
