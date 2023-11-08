@@ -10,7 +10,7 @@ Sentencias de control
 
 [IF](sentencia_if)
 
-[SWITCH]()
+[SWITCH](sentencia_switch)
 
 Sentencias de bucles
 
