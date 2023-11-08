@@ -2,45 +2,45 @@
 
 Una sentencia es una orden a ejecutar por el ordenador dentro de un programa. Estos son los posibles tipos de sentencias:
 
-Sentencias de asignación
+**Sentencias de asignación**
 
-[=](sentencia_de_asignacion)
+[=](asignacion)
 
-Sentencias de control
+**Sentencias de control**
 
-[IF](sentencia_if)
+[IF](if)
 
-[SWITCH](sentencia_switch)
+[SWITCH](switch)
 
-Sentencias de bucles
+**Sentencias de bucles**
 
-[LOOP](sentencia_loop)
+[LOOP](loop)
 
-[FROM](sentencia_from)
+[FROM](from)
 
-[REPEAT](sentencia_repeat)
+[REPEAT](repeat)
 
-[WHILE](sentencia_while)
+[WHILE](while)
 
-[FOR](sentencia_for)
+[FOR](for)
 
-Sentencias de ruptura
+**Sentencias de ruptura**
 
-[BREAK](sentencia_break)
+[BREAK](break)
 
-[CONTINUE](sentencia_continue)
+[CONTINUE](continue)
 
-[RETURN](sentencia_return)
+[RETURN](return)
 
-Sentencias especiales
+**Sentencias especiales**
 
-[FRAME](sentencia_frame)
+[FRAME](frame)
 
-[CLONE](sentencia_clone)
+[CLONE](clone)
 
-[DEBUG](sentencia_debug)
+[DEBUG](debug)
 
-Sentencias de llamada
+**Sentencias de llamada**
 
 [Llamada a un proceso](llamada_a_un_proceso)
 

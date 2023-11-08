@@ -13,7 +13,7 @@ PROCESS nombre(parámetros)
    END
 ```
 
-Un proceso debe comenzar con la palabra reservada PROCESS seguida de su nombre y sus [parámetros]() de llamada entre paréntesis. Los parámetros son una lista de datos en los que el proceso va a recibir diferentes valores. Los paréntesis son obligatorios incluso cuando el proceso no tenga parámetros.
+Un proceso debe comenzar con la palabra reservada [PROCESS](process) seguida de su nombre y sus [parámetros](parametros) de llamada entre paréntesis. Los [parámetros](parametros) son una lista de datos en los que el proceso va a recibir diferentes valores. Los paréntesis son obligatorios incluso cuando el proceso no tenga parámetros.
 
 Tras esta cabecera puede venir, de forma opcional, una sección [PRIVATE]() donde se declaren datos que va a utilizar exclusivamente el proceso.
 

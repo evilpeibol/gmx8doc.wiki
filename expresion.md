@@ -6,15 +6,15 @@ Como valores se pueden utilizar únicamente números enteros dentro del rango (m
 
 Estas expresiones serán evaluadas cuando se ejecute la sentencia que las contiene dentro del programa.
 
-Los operandos que se pueden utilizar en una expesión son:
+Los operandos que se pueden utilizar en una [expresión](expresion) son:
 
-- Constantes.
+- [Constantes](constante).
 - Valores numéricos.
 - Literales (textos entre comillas).
-- Variables, tablas o estructuras de cualquier tipo.
-- Cualquier tipo de función o proceso.
-- Código identificador del proceso.
-    - Tipo de proceso (type nombre).
+- [Variables](variable), tablas o estructuras de cualquier tipo.
+- Cualquier tipo de [función](funtion) o [proceso](process).
+- Código [identificador](id) del [proceso](process).
+    - [Tipo](tipos_de_datos) de [proceso](process) (type [nombre](nombre)).
 
 Los operadores que se pueden utilizar en una expresión son (entre paréntesis se muestran los sinónimos del operador, en caso de tenerlos):
 
@@ -26,7 +26,7 @@ Los operadores que se pueden utilizar en una expresión son (entre paréntesis s
 
 / División
 
-MOD Módulo (%)
+[MOD](mod) Módulo (%)
 
 \<\< Rotación a la derecha
 
@@ -52,7 +52,7 @@ XOR OR exclusivo (^^)
 
 <= Menor o igual (=<)
 
-OFFSET Dirección o desplazamiento (&)
+[OFFSET](offset) Dirección o desplazamiento (&)
 
 \++ Operador de incremento
 
@@ -64,7 +64,7 @@ OFFSET Dirección o desplazamiento (&)
 
 Pulse sobre "Evaluación de una expresión" para ver el orden en el que son realizados los cálculos dentro de una expresión y cuándo deben usarse los paréntesis.
 
-A continuación se muestran algunos ejemplos de expresiones válidas:
+**A continuación se muestran algunos ejemplos de expresiones válidas:**
 
 -33
 
@@ -84,4 +84,4 @@ abs(x-y)*3-pow(x, 2)
 
 ---
 
-Ver: [Sintaxis](sintaxis) - Evaluación de una expresión 
+Ver: [Sintaxis](sintaxis) - Evaluación de una expresión

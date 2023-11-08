@@ -8,7 +8,7 @@ Estas constantes se utilizan normalmente como parámetro de la función key(), p
 
 También se pueden utilizar para comparar la variable global scan_code, que contiene el código de la última tecla que se ha pulsado, con estos valores.
 
-Normalmente, para designar a cada constante se suele usar el carácter _ (subrayado) seguido del nombre de la tecla, por ejemplo para la tecla [A], la constante referida a su código será _a.
+Normalmente, para designar a cada constante se suele usar el carácter _ (subrayado) seguido del nombre de la tecla, por ejemplo para la tecla **[A]**, la constante referida a su código será **_a**.
 
 La lista completa de estas constantes, con sus respectivos valores, es la siguiente (según la disposición estándar del teclado):
 
@@ -206,9 +206,9 @@ La lista completa de estas constantes, con sus respectivos valores, es la siguie
 
 **_c_enter** = 28 [ENTER] del teclado numérico
 
-Resulta indiferente utilizar estas constantes o los valores numéricos que representan, es decir, se puede llamar a la función key(), para comprobar si está pulsada la tecla [A], como key(_a) o bien como key(30) (se puede comprobar en la lista anterior que 30 es el valor numérico de la constante _a).
+Resulta indiferente utilizar estas constantes o los valores numéricos que representan, es decir, se puede llamar a la función [key()](key)) para comprobar si está pulsada la tecla **[A]**, como **key(_a)** o bien como **key(30)** (se puede comprobar en la lista anterior que **30** es el valor numérico de la constante **_a**).
 
-Importante: Algunos de estos códigos pueden diferir en ciertos teclados, en caso de duda se puede ejecutar el siguiente programa ejemplo, que muestra en pantalla una tabla, correspondiente con la función key() (indicando los códigos de las teclas que están pulsadas en cada momento), además de los valores de las variables scan_code, ascii y shift_status (relacionados igualmente con la lectura del teclado).
+**Importante:** Algunos de estos códigos pueden diferir en ciertos teclados, en caso de duda se puede ejecutar el siguiente programa ejemplo, que muestra en pantalla una tabla, correspondiente con la función [key()](key) (indicando los códigos de las teclas que están pulsadas en cada momento), además de los valores de las variables [scan_code](scan_code), [ascii](ascii) y [shift_status](shift_status) (relacionados igualmente con la lectura del teclado).
 
 
 **Programa ejemplo:**
@@ -245,8 +245,8 @@ END
 
 Este programa se puede utilizar para averiguar el código que tiene alguna tecla en concreto.
 
-Después podrá utilizarse dicho código numérico como parámetro de la función key(), para comprobar en el juego si dicha tecla está pulsada en un momento determinado.
+Después podrá utilizarse dicho código numérico como parámetro de la función [key()](key), para comprobar en el juego si dicha tecla está pulsada en un momento determinado.
 
 ---
 
-Ver: Constantes - key() - scan_code - ascii - shift_status 
+Ver: [Constantes](constant) - [key()](key) - [scan_code](scan_code) - [ascii](ascii) - [shift_status](shift_status)

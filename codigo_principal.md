@@ -7,7 +7,7 @@ BEGIN
 END
 ```
 
-El código principal de un programa comienza con la palabra reservada BEGIN, tras la cual puede aparecer cualquier número de sentencias, y finaliza con la palabra reservada END.
+El código principal de un programa comienza con la palabra reservada BEGIN, tras la cual puede aparecer cualquier número de sentencias, y finaliza con la palabra reservada [END](end).
 
 Este código controla el proceso principal del programa, que es el encargado de inicializar el programa, controlar los bucles de menú y de juego, y finalizar el programa.
 
@@ -55,9 +55,9 @@ END                     // Final del código pricipal.
 
 ## Declaración de los procesos del programa.
 
-Que finalice la ejecución del código principal no implica que finalice la ejecución del programa, pues ésta continuará si quedan procesos vivos; si se quiere forzar la terminación del programa cuando finalice este código, se puede utilizar, por ejemplo, la función [let_me_alone()]() justo antes del [END]() que marca el final del código principal, para eliminar al resto de procesos que puedan quedar vivos.
+Que finalice la ejecución del código principal no implica que finalice la ejecución del programa, pues ésta continuará si quedan procesos vivos; si se quiere forzar la terminación del programa cuando finalice este código, se puede utilizar, por ejemplo, la función [let_me_alone()](let_me_alone) justo antes del [END](end) que marca el final del código principal, para eliminar al resto de procesos que puedan quedar vivos.
 
-También se puede finalizar en cualquier punto del programa su ejecución mediante la función [exit()]() que automáticamente eliminará todos los procesos.
+También se puede finalizar en cualquier punto del programa su ejecución mediante la función [exit()](exit) que automáticamente eliminará todos los procesos.
 
 ---
 

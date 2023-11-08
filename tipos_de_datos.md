@@ -1,6 +1,6 @@
 # Tipos de datos
 
-**INT** - Datos numéricos enteros entre -2147483648 y +2147483647 (min_int ... max_int).
+**INT** - Datos numéricos enteros entre -2147483648 y +2147483647 ([min_int](min_int) ... [max_int](max_int)).
 
 ---
 
@@ -53,7 +53,8 @@
 **DOUBLE** - Datos numéricos con decimales de precisión doble entre 1.7E-308 a 1.7E+308 (decimales de 64 bit).
 
 ---
-Nota: La palabra reservada INT puede omitirse, ya que todos los datos serán de este tipo por defecto (enteros de 32 bit con signo).
+
+**Nota:** La palabra reservada [INT](int) puede omitirse, ya que todos los datos serán de este tipo por defecto (enteros de 32 bit con signo).
 
 ---
 

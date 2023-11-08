@@ -116,4 +116,4 @@ A continuación se describe cada una de las constantes predefinidas que proviene
 
 ---
 
-Ver: [Datos globales]() - [Datos locales]() - [Sintaxis](sintaxis)
+Ver: [Datos globales](global) - [Datos locales](local) - [Sintaxis](sintaxis)
