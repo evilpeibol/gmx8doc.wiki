@@ -22,7 +22,7 @@ Sentencias de bucles
 
 [WHILE](sentencia_while)
 
-[FOR]()
+[FOR](sentencia_for)
 
 Sentencias de ruptura
 
