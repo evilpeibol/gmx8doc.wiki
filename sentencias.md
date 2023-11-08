@@ -38,7 +38,7 @@ Sentencias especiales
 
 [CLONE](sentencia_clone)
 
-[DEBUG]()
+[DEBUG](sentencia_debug)
 
 Sentencias de llamada
 
