@@ -4,7 +4,7 @@ A continuación se describe cada uno de los datos locales predefinidos de DIV2
 
 STRUCT reserved - Parámetros internos de los procesos
 
-angle - ángulo del gráfico del proceso
+[angle]() - ángulo del gráfico del proceso
 
 bigbro - Identificador del hermano mayor del proceso
 
