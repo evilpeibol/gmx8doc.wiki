@@ -26,5 +26,9 @@ Pudiendo, además, ponerse dicho símbolo en otros puntos determinados de los pr
 
 En realidad los símbolos ; (punto y coma) y : (dos puntos) son sinónimos en este lenguaje, es decir, que es indiferente utilizar uno u otro.
 
-Aún así, por similitud a otros lenguajes de programación se utiliza, normalmente, el símbolo punto y coma como terminador de sentencias y el símbolo dos puntos dentro de la sintaxis de la [sentencia SWITCH].
+Aún así, por similitud a otros lenguajes de programación se utiliza, normalmente, el símbolo punto y coma como terminador de sentencias y el símbolo dos puntos dentro de la sintaxis de la [sentencia SWITCH](sentencia_switch).
+
+---
+
+
 Ver: [Sintaxis](sintaxis)
