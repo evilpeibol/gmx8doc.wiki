@@ -4,7 +4,7 @@ Una sentencia es una orden a ejecutar por el ordenador dentro de un programa. Es
 
 Sentencias de asignación
 
-[=](sentencias/sentencias_de_asignacion)
+[=](sentencias_de_asignacion)
 
 Sentencias de control
 
