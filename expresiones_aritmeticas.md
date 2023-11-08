@@ -44,9 +44,9 @@ XOR OR exclusivo (^^)
 
 <> Distinto (!=)
 
-> Mayor
+\> Mayor
 
->= Mayor o igual (=>)
+\>= Mayor o igual (=>)
 
 < Menor
 
