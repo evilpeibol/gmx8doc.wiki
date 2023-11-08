@@ -42,7 +42,7 @@ END
 
 En este ejemplo, tras ejecutarse el bucle completo, x valdrá 10 e y valdrá 5, pues mientras x es menor que 5 la sentencia CONTINUE impide que se ejecute la sentencia y++;.
 
-Importante
+**Importante**
 
 La sentencia CONTINUE no es válida dentro de sentencias IF, ni SWITCH (ni las secciones CASE de esta sentencia), ni sentencias CLONE (ya que estas sentencias no implementan bucles y, por tanto, no realizan iteraciones).
 
