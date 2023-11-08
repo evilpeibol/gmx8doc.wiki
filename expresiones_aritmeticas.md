@@ -84,4 +84,4 @@ abs(x-y)*3-pow(x, 2)
 
 ---
 
-Ver: Sintaxis(sintaxis) - Evaluación de una expresión 
+Ver: [Sintaxis](sintaxis) - Evaluación de una expresión 
