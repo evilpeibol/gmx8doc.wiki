@@ -16,7 +16,7 @@ El valor de retorno puede ignorarse, asignarse a una variable o bien utilizarse 
 
 **Ejemplo:**
 
-```c#
+```copy
 PROGRAM mi_juego;
 PRIVATE
   id2;
