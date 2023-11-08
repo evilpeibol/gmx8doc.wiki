@@ -6,7 +6,7 @@ En el lenguaje se deben indicar con punto y coma los siguientes puntos del progr
 
 - El final de la [declaración PROGRAM](cabecera_del_programa).
 
-- El final de una [declaración de un dato].
+- El final de una [declaración de un dato](declaracion_de_un_dato).
 
 - El final de una [declaración IMPORT].
 
