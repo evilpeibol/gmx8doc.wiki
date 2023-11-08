@@ -54,4 +54,4 @@ z - Plano de profundidad del gráfico del proceso
 
 ---
 
-Ver: Constantes - Datos globales - Sintaxis(sintaxis)
+Ver: Constantes - Datos globales - [Sintaxis](sintaxis)
