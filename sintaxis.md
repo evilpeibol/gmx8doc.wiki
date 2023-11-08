@@ -1,5 +1,3 @@
-![Gemix Studio](imagenes/logos/gemix_logo.png)
-
 # Sintaxis de un programa
 
 ## [Opciones de compilación](opciones_de_compilacion)
