@@ -16,7 +16,7 @@ El valor de retorno puede ignorarse, asignarse a una variable o bien utilizarse 
 
 **Ejemplo:**
 
-```copy
+```
 PROGRAM mi_juego;
 PRIVATE
   id2;
