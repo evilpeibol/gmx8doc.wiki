@@ -57,7 +57,8 @@ END
 `x=5; x|=6; -> (x==7)`
 
 ^= Realiza un OR exclusivo (XOR binario y/o lógico) entre el dato y el resultado de la expresión y lo asigna como nuevo valor del dato
- x=5; x^=3; -> (x==3)
+
+`x=5; x^=3; -> (x==3)`
 
 \>\>= Rota a la derecha el dato tantas veces como indique el resultado de la expresión (cada rotación a la derecha equivale a dividir entre 2 el dato)
 
