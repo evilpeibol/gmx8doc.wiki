@@ -1,9 +1,5 @@
 # ABS
 
-## Descripción
-
-Calcula el valor absoluto de la expresión pasada como parámetro. Si el resultado de la expresión es negativo lo cambiará de signo, si es positivo lo dejará igual.
-
 ## Definición
 
 **INT** ABS(**INT** valor)
@@ -16,33 +12,40 @@ Calcula el valor absoluto de la expresión pasada como parámetro. Si el resulta
 
 **INT** - El valor absoluto del valor dado.
 
+## Descripción
+
+Calcula el valor absoluto de la expresión pasada como parámetro. Si el resultado de la expresión es negativo lo cambiará de signo, si es positivo lo dejará igual.
+
 ## Ejemplo
 
 Este programa imprimirá en pantalla una lista de valores que pueden ser positivos o negativos, como se le aplica la función **Abs()** a todos los valores, estos se mostrarán como números positivos.
 
-```
-PROGRAM Gemix_ejemplo_ABS_01;
-    GLOBAL
-        INT valor1;
-        INT valor2;
-        INT valor3;
-    BEGIN 
-        valor1 = Abs(-2147483648);
-        valor2 = Abs(4547483);
-        valor3 = Abs(-1276);
+```copy
+program Gemix_ejemplo_abs_01;
+    global
+        int valor1;
+        int valor2;
+        int valor3;
+    begin 
+        valor1 = abs(-2147483648);
+        valor2 = abs(4547483);
+        valor3 = abs(-1276);
                    
-        Write(0,10,10,0,"RESULTADOS");
-        Write(0,10,30,0,&valor1);     
-        Write(0,10,50,0,&valor2);
-        Write(0,10,70,0,&valor3);
+         
+        write(0,10,10,0,"RESULTADOS");
+        write(0,10,30,0,&valor1);     
+        write(0,10,50,0,&valor2);
+        write(0,10,70,0,&valor3);
 
-        REPEAT    
-            FRAME;
-        UNTIL(Key(_ESC));
-    END
+        repeat    
+            frame;
+        until(key(_esc));
+    end
 ```
 
-## Sobrecarga de la función
+# Otra información
+
+## [Sobrecarga de la función](../definiciones/overload)
 
 **INT32** ABS(**INT32** valor)
 
@@ -96,30 +99,34 @@ PROGRAM Gemix_ejemplo_ABS_01;
 
 ## Ejemplo (no está terminado el ejemplo)
 
-```
-PROGRAM Gemix_ejemplo_ABS_02;
-    GLOBAL
-        INT32 valor_int32;
-        INT64 valor_int64;
-        FLOAT valor_float;
-        I32VEC2 valor_i32vec2;
-    BEGIN 
-        valor_int32 = Abs(-2147483648);
-        valor_int64 = Abs(-9223372036854775808);  
-        valor_float = Abs(-4.0); 
+```copy
+program Gemix_ejemplo_abs_02;
+    global
+        int32 valor_int32;
+        int64 valor_int64;
+        float valor_float;
+        i32vec2 valor_i32vec2;
+    begin 
+        valor_int32 = abs(-2147483648);
+        valor_int64 = abs(-9223372036854775808);  
+        valor_float = abs(-4.0); 
                    
-        Write(0,10,10,0,"RESULTADOS");
-        Write(0,10,30,0,&valor_int32);     
-        Write(0,10,50,0,&valor_int64);
-        Write(0,10,70,0,&valor_float);
-        Write(0,10,90,0,&valor_i32vec2);
+        write(0,10,10,0,"RESULTADOS");
+        write(0,10,30,0,&valor_int32);     
+        write(0,10,50,0,&valor_int64);
+        write(0,10,70,0,&valor_float);
+        write(0,10,90,0,&valor_i32vec2);
 
-        REPEAT    
-            FRAME;
-        UNTIL(Key(_ESC));
-    END
+        repeat    
+            frame;
+        until(key(_esc));
+    end
 ```
 
 ## Módulo al que pertenecen
 
-[GMX_mod_math](modulos/GMX_mod_math/GMX_mod_math)
+[GMX_mod_math](module/GMX_mod_math/GMX_mod_math)
+
+---
+
+Ver: [write()] - [key()] - [Tipos de datos](../tipos_de_datos)

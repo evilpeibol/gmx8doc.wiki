@@ -1,5 +1,7 @@
 # Constantes predefinidas
 
+**Revisar**
+
 A continuación se describe cada una de las constantes predefinidas que provienen de DIV2.
 
 [_a, _b, _c, ...](codigos_de_teclado) - Códigos del teclado

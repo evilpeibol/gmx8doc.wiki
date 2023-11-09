@@ -24,8 +24,6 @@ Gemix tiene un sistema dinámico de gestión de la memoria, cada bloque de memor
 
 Si se usara en la actualidad, cuando el programa llegue al número indicado, el sistema dará un error de ejecución, indicando que no es posible crear otras instancias de procesos.
 
-
-
 ## _extended_conditions
 
 `_extended_conditions`
@@ -96,6 +94,19 @@ No comprobar accesos fuera de rango en tablas y estructuras. El compilador gener
 
 No comprobar la validez de un código identificador. El compilador también genera código para comprobar la validez de un identificador cuando se utiliza este para acceder a la variable local de otro proceso (como en `id2.graph`). Si se especifica esta opción al comienzo del programa, no se realizarán estas comprobaciones.
 
+## _no_pointer_check
+
+No comprobar los accesos a punteros. Deshabilitar las comprobaciones de accesos a memoria con punteros. Incluyendo esta opción no se generará código para proteger estos accesos de lectura o escritura a memoria.
+ 
+## _no_fobject_check
+
+No comprobar la validez de un objeto.
+
+## _no_int_to_char_conversions
+
+No convertir los números enteros a caracteres.
+
+
 ## _no_null_check
 
 `_no_null_check`
@@ -106,7 +117,11 @@ No comprobar los accesos a punteros nulos (NULL POINTER). Deshabilitar las compr
 
 `_use_cstyle_matrix`
 
+Usar matrices como se emplean en lenguaje C.
+
 ## _use_cstyle_conditions
+
+Usar condicionales como se emplean en lenguaje C.
 
 `_use_cstyle_conditions`
 
@@ -114,17 +129,28 @@ No comprobar los accesos a punteros nulos (NULL POINTER). Deshabilitar las compr
 
 `_use_cstyle_operators`
 
+Usar operadores como se emplean en leguaje C.
+
 ## _use_cstyle_sizeof
 
 `_use_cstyle_sizeof`
+
+Usar sizeof como se emplea en lenguaje C.
+
+Esto es así, debido a que, para reservar memoria se debe saber exactamente el número de bytes que ocupa cualquier estructura de datos. Una peculiaridad del lenguaje C es que estos tamaños pueden variar de una plataforma a otra. ¿Cómo sabemos, entonces, cuántos bytes reservar para una tabla de, por ejemplo, 10 enteros? El propio lenguaje ofrece la solución a este problema mediante la función sizeof().
+
+La función recibe como único parámetro o el nombre de una variable, o el nombre de un tipo de datos, y devuelve su tamaño en bytes. De esta forma, sizeof(int) devuelve el número de bytes que se utilizan para almacenar un entero. La función se puede utilizar también con tipos de datos estructurados.
 
 ## _use_cstyle
 
 `_use_cstyle`
 
+
 ## _use_always_int2string_conversions
 
 `_use_always_int2string_conversions`
+
+Usar siempre conversiones de enteros a strings.
 
 ## _gmxsystem_core
 
@@ -138,6 +164,8 @@ No comprobar los accesos a punteros nulos (NULL POINTER). Deshabilitar las compr
 
 `_gmxsystem_graphics`
 
+---
+
 ## gmxcore_legacy
 
 `gmxcore_legacy`
@@ -146,11 +174,11 @@ No comprobar los accesos a punteros nulos (NULL POINTER). Deshabilitar las compr
 
 `gmxcore_modern`
 
-## gmxaudio_legacy
+**Depreciado** gmxaudio_legacy
 
 `gmxaudio_legacy`
 
-## gmxaudio_modern
+**Depreciado** gmxaudio_modern
 
 `gmxaudio_modern`
 
@@ -182,4 +210,4 @@ En este caso se indicaría al compilador que reservara memoria para que, en la e
 
 5. El uso de una sintaxis libre (con `_free_sintax`) también tiene sus peligros. Ya que que los saltos de línea y espacios en blanco carecen de significado, y pueden producirse interpretaciones indebidas en algunos casos. Por ejemplo, en la sentencia: `IF derecha ++x END`, el compilador interpretará que el símbolo ++ es el postincremento de derecha, en lugar del preincremento de x (aunque el símbolo este unido a esta última variable). Otro caso similar podría pasar al utilizar punteros al estilo C, con estas dos asignaciones consecutivas: `a=1 *ptr=2`, el compilador las interpretaría como: `a=(1*ptr)=2` (aunque estuvieran en lineas diferentes). Aunque en general, si no se utilizan preincrementos o punteros al estilo C, no habrán problemas con la sintaxis libre (y también se pueden utilizar paréntensis o puntos y coma en puntos concretos, para solucionar estos pequeños problemas).
 
-6. En cambio la opción `_max_process` (que es la única que debe aparecer seguida de un símbolo = y un número) se recomienda sin ningún tipo de reservas. Si se conoce el número de procesos que pueden llegar a haber a la vez en un programa, se podrá reservar menos memoria para ellos (quedando esta libre para gráficos, sonidos, etc.).
+6. En cambio la opción `_max_process` (que es la única que debe aparecer seguida de un símbolo = y un número) no se recomienda. Solo debe usarse con programas antiguos generados con DIV2.
