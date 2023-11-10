@@ -60,7 +60,7 @@ No es necesario que el campo utilizado como índice (puntos en este caso) sea el
 
 ## Módulo al que pertenecen
 
-[GMX_mod_algorithm](GMX_mod_algorithm)
+GMX_mod_algorithm
 
 ---
 
