@@ -6,7 +6,7 @@ A continuación se muestran las funciones ordenadas por categorías.
 
 # Algoritmos
 
-[INT QSORT(INT struct_nombre, INT nombre_campo, INT modo)](module/GMX_mod_algorithm/qsort)
+[INT QSORT(INT struct_nombre, INT nombre_campo, INT modo)](qsort)
 
 * MODO valores:
   * 0 \= A-Z
