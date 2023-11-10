@@ -10,6 +10,8 @@ A continuación se muestran las funciones ordenadas por categorías.
 \- MODO valores:
 
 |--|--------|
+|  |        |
+|--|--------|
 |0 | A-Z    |
 |1 | Z-A    |
 |2 | random |
