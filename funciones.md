@@ -6,14 +6,27 @@ A continuación se muestran las funciones ordenadas por categorías.
 
 # Algoritmos
 
-[INT QSORT(INT struct_nombre, INT nombre_campo, INT modo)](qsort)
+### [QSORT()](qsort)
+
+**INT** QSORT(**INT** nombre_estructura, **INT** nombre_campo, **INT** modo)
 
 * MODO valores:
   * 0 \= A-Z
   * 1 \= Z-A
   * 2 \= random
 
+# DBMS
 
+**Sistema de gestión de bases de datos.**
 
+### [DB_OPEN()](db_open)
 
+**INT** DB_OPEN(**STRING** db_nombre, **INT** db_administrador, **INT** modo)
 
+* DB_ADMINISTRADOR valores:
+  * dbms_sqlite	(1)
+
+* MODO valores:
+  * db_create	(1)
+  * db_readonly	(2)
+  * db_readwrite	(3)
