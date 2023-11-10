@@ -20,7 +20,7 @@
 
 Ordena o desordena [estructuras de datos](struct).
 
-Se requiere únicamente el \<**nombre de la estructura**\>, el del \<**campo que se va a utilizar como índice**\>, y el \<**modo de ordenación**\>; uno de los indicados a continuación:
+Se requiere únicamente el \<nombre de la estructura\>, el del \<campo que se va a utilizar como índice\>, y el \<modo de ordenación\>; uno de los indicados a continuación:
 
 | Modo |                                   |
 |:---:|:----------------------------------:|
