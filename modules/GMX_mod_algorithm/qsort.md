@@ -23,7 +23,7 @@ Ordena o desordena [estructuras de datos](struct).
 Se requiere únicamente el \<**nombre de la estructura**\>, el del \<**campo que se va a utilizar como índice**\>, y el \<**modo de ordenación**\>; uno de los indicados a continuación:
 
 |-----|-----------------------------------|
-|:--:|:---:|
+|:---:|:---------------------------------:|
 |**0**| Ordenación de menor a mayor (A-Z).|
 |**1**| Ordenación de mayor a menor (Z-A).|
 |**2**| Desordenación aleatoria (Random). |
