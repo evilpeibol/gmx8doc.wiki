@@ -8,13 +8,13 @@ En los nombres y las palabras reservadas no se diferencia entre mayúsculas y mi
 
 **Ejemplo:**
 
-```
+```javascript
 // -------------------
 // Listado de mi juego
 // -------------------
 
 PROGRAM nombre_de_mi_juego;
-BEGIN
-    //...
-END
+    BEGIN
+        //...
+    END
 ```

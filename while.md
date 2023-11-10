@@ -1,6 +1,6 @@
 # Sentencia WHILE
 
-```
+```javascript
 WHILE ( <condición> )
     <sentencia> ;
     ...
@@ -19,15 +19,15 @@ Si según se ejecuta una sentencia [WHILE](while) la condición resulta falsa di
 
 **Ejemplo:**
 
-```
+```javascript
 PROGRAM mi_juego;
-BEGIN
-    x=0;
-    WHILE (x<320)
-        x=x+10;
-        FRAME;
+    BEGIN
+        x=0;
+        WHILE (x<320)
+            x=x+10;
+            FRAME;
+        END
     END
-END
 ```
 
 En este ejemplo se pondrá la variable local [x](x) (coordenada x del proceso) a cero y después, mientras x sea menor que 320, se le sumarán 10 a [x](x) y se dará un [FRAME](frame).

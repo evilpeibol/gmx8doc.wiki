@@ -1,6 +1,6 @@
 # Declaración de constantes
 
-```
+```javascript
 CONST
    nombre_de_la_constante;
 ```
@@ -17,13 +17,13 @@ Esta sección debe comenzar obligatoriamente con la palabra reservada [CONST](co
 
 **Ejemplo:**
 
-```
-PROGRAM mi_juego;
-CONST
-    máximo_vidas=3;
-BEGIN
-    //...
-END
+```javascript
+PROGRAM ejemplo;
+    CONST
+        máximo_vidas=3;
+    BEGIN
+        //...
+    END
 ```
 
 

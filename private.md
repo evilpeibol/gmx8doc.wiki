@@ -1,19 +1,19 @@
 # Declaración de datos privados
 
-```
+```javascript
 PRIVATE
     declaracion_de_dato;
 ```
 
-Estas secciones de los programas son opcionales; en ellas se pueden declarar datos de ámbito privado, es decir, datos que van a ser utilizados exclusivamente dentro de un proceso.
+Estas secciones de los programas son opcionales; en ellas se pueden declarar datos de ámbito [privado](private), es decir, datos que van a ser utilizados exclusivamente dentro de un [proceso](process).
 
-Dicha sección se define justo antes del BEGIN] del proceso que va a utilizar esos datos y debe comenzar, obligatoriamente, con la palabra reservada PRIVATE seguida de una serie de [declaraciones de datos](declaraciones_de_datos) terminadas con un símbolo **;** (punto y coma).
+Dicha sección se define justo antes del [BEGIN](begin) del proceso que va a utilizar esos datos y debe comenzar, obligatoriamente, con la palabra reservada [PRIVATE](private) seguida de una serie de [declaraciones de datos](declaraciones_de_datos) terminadas con un símbolo [;](punto_y_coma) (punto y coma).
 
-El programa principal también se considera como un proceso, pudiendo tener su declaración de datos privados justo antes del BEGIN del mismo.
+El programa principal también se considera como un proceso, pudiendo tener su declaración de [datos](tipos_de_datos) [privados](private) justo antes del [BEGIN](begin) del mismo.
 
-En general, se declaran como datos privados todos aquellos que vayan a contener información necesaria únicamente para un proceso e, igualmente, que no van a poder ser accedidos desde ningún otro proceso.
+En general, se declaran como datos [privados](private) todos aquellos que vayan a contener información necesaria únicamente para un [proceso](process) e, igualmente, que no van a poder ser accedidos desde ningún otro [proceso](process).
 
-Típicamente se definen como datos privados aquellas variables que van a ser utilizadas como contadores en un bucle, las variables para contener ángulos o códigos identificadores secundarios, etc.
+Típicamente se definen como datos [privados](private) aquellas [variables](variable) que van a ser utilizadas como contadores en un bucle, las variables para contener ángulos o códigos [identificadores](id) secundarios, etc.
 
 **Ejemplo:**
 

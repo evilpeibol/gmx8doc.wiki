@@ -1,6 +1,8 @@
 # Relación de sentencias
 
-Una sentencia es una orden a ejecutar por el ordenador dentro de un programa. Estos son los posibles tipos de sentencias:
+Una sentencia es una orden a ejecutar por el ordenador dentro de un programa.
+
+## Estos son los posibles tipos de sentencias
 
 **Sentencias de asignación**
 

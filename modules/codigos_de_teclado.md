@@ -213,34 +213,32 @@ Resulta indiferente utilizar estas constantes o los valores numéricos que repre
 
 **Programa ejemplo:**
 
-```
-PROGRAM ejemplo_códigos_del_teclado;
-
-GLOBAL
-    teclas[128];
-
-BEGIN
-    write(0, 0, 0, 0, "Códigos de las teclas pulsadas, según key()");
-    FROM x=0 TO 127;
-        write_int(0, (x%16)*20, (x/16)*10+20, 0, OFFSET teclas[x]);
-    END
-    write(0, 0, 160, 0, "Código de la última tecla pulsada (scan_code):");
-    write_int(0, 320, 160, 2, OFFSET scan_code);
-    write(0, 0, 180, 0, "Código ASCII de la última tecla (ascii):");
-    write_int(0, 320, 180, 2, OFFSET ascii);
-    write(0, 0, 190, 0, "Estado de las teclas especiales (shift_status):");
-    write_int(0, 320, 190, 2, OFFSET shift_status);
-    LOOP
-        FROM x=1 TO 127;
-            IF (key(x))
-                teclas[x]=x;
-            ELSE
-                teclas[x]=0;
-            END
+```javascript copy
+PROGRAM ejemplo_codigo_teclado;
+    GLOBAL
+        teclas[128];
+    BEGIN
+        write(0, 0, 0, 0, "Códigos de las teclas pulsadas, según key()");
+        FROM x=0 TO 127;
+            write_int(0, (x%16)*20, (x/16)*10+20, 0, OFFSET teclas[x]);
         END
-        FRAME;
+        write(0, 0, 160, 0, "Código de la última tecla pulsada (scan_code):");
+        write_int(0, 320, 160, 2, OFFSET scan_code);
+        write(0, 0, 180, 0, "Código ASCII de la última tecla (ascii):");
+        write_int(0, 320, 180, 2, OFFSET ascii);
+        write(0, 0, 190, 0, "Estado de las teclas especiales (shift_status):");
+        write_int(0, 320, 190, 2, OFFSET shift_status);
+        LOOP
+            FROM x=1 TO 127;
+                IF (key(x))
+                    teclas[x]=x;
+                ELSE
+                    teclas[x]=0;
+                END
+            END
+            FRAME;
+        END
     END
-END
 ```
 
 Este programa se puede utilizar para averiguar el código que tiene alguna tecla en concreto.

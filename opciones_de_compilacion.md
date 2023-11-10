@@ -1,10 +1,8 @@
-![Gemix Studio](imagenes/logos/gemix_logo.png)
-
 # Opciones de compilación
 
 Estas opciones modifican la forma en la que Gemix interpreta un programa y el código que genera para él. Normalmente no será necesario especificar ninguna opción.
 
-Para añadir una o varias de estas opciones a un programa se debe especificar como la primera sentencia del mismo (comentarios al margen) la palabra COMPILER_OPTIONS seguida de los nombres de las opciones incluidas.
+Para añadir una o varias de estas opciones a un programa se debe especificar como la primera sentencia del mismo (comentarios al margen) la palabra [COMPILER_OPTIONS](opciones_de_compilación) seguida de los nombres de las opciones incluidas.
 
 Si se incluyen varias opciones, deben aparecer separadas por comas, añadiendo siempre un punto y coma al final (tras la ultima opción).
 
@@ -60,7 +58,7 @@ Prohibe la aparición de mensajes de error durante la ejecución del programa. L
 
 `_free_sintax`
 
-Permite usar una sintaxis libre. Con esta opción no serán necesarios los símbolos ; (punto y coma) del final de las sentencias y se podrán obviar los paréntesis de las condiciones en las sentencias como IF, WHILE o UNTIL. Por ejemplo, en este modo se darán por válidas sentencias como: 
+Permite usar una sintaxis libre. Con esta opción no serán necesarios los símbolos ; (punto y coma) del final de las sentencias y se podrán obviar los paréntesis de las condiciones en las sentencias como [IF](If), [WHILE](while) o [UNTIL](until). Por ejemplo, en este modo se darán por válidas sentencias como: 
 
 `IF a<0 a=0 END` 
 
@@ -74,7 +72,7 @@ No realizar ninguna de las comprobaciones de seguridad. Esta opción engloba a l
 
 `_no_strfix`
 
-No terminar automáticamente las cadenas de texto. Cuando se mete un carácter en un dato de tipo STRING se genera código para, cuando este se inserte más alla del final de la cadena, añadir espacios en blanco hasta el mismo y el carácter NUL (ascii 0) al final de la cadena. Esta opción deshabilita esta característica.
+No terminar automáticamente las cadenas de texto. Cuando se mete un carácter en un dato de tipo [STRING](string) se genera código para, cuando este se inserte más alla del final de la cadena, añadir espacios en blanco hasta el mismo y el carácter [NUL](nul) ([ascii](ascii) 0) al final de la cadena. Esta opción deshabilita esta característica.
 
 ## _no_optimization
 
@@ -111,13 +109,13 @@ No convertir los números enteros a caracteres.
 
 `_no_null_check`
 
-No comprobar los accesos a punteros nulos (NULL POINTER). Deshabilitar las comprobaciones de accesos a memoria con punteros nulos o no definidos. Incluyendo esta opción no se generará código para proteger estos accesos de lectura o escritura a memoria.
+No comprobar los accesos a punteros nulos (NULL [POINTER](pointer)). Deshabilitar las comprobaciones de accesos a memoria con punteros nulos o no definidos. Incluyendo esta opción no se generará código para proteger estos accesos de lectura o escritura a memoria.
 
 ## _use_cstyle_matrix
 
 `_use_cstyle_matrix`
 
-Usar matrices como se emplean en lenguaje C.
+Usar [matrices](array) como se emplean en lenguaje C.
 
 ## _use_cstyle_conditions
 
@@ -135,11 +133,11 @@ Usar operadores como se emplean en leguaje C.
 
 `_use_cstyle_sizeof`
 
-Usar sizeof como se emplea en lenguaje C.
+Usar [sizeof](sizeof) como se emplea en lenguaje C.
 
-Esto es así, debido a que, para reservar memoria se debe saber exactamente el número de bytes que ocupa cualquier estructura de datos. Una peculiaridad del lenguaje C es que estos tamaños pueden variar de una plataforma a otra. ¿Cómo sabemos, entonces, cuántos bytes reservar para una tabla de, por ejemplo, 10 enteros? El propio lenguaje ofrece la solución a este problema mediante la función sizeof().
+Esto es así, debido a que, para reservar memoria se debe saber exactamente el número de bytes que ocupa cualquier estructura de datos. Una peculiaridad del lenguaje C es que estos tamaños pueden variar de una plataforma a otra. ¿Cómo sabemos, entonces, cuántos bytes reservar para una [tabla](array) de, por ejemplo, 10 enteros? El propio lenguaje ofrece la solución a este problema mediante la función [sizeof()](sizeof).
 
-La función recibe como único parámetro o el nombre de una variable, o el nombre de un tipo de datos, y devuelve su tamaño en bytes. De esta forma, sizeof(int) devuelve el número de bytes que se utilizan para almacenar un entero. La función se puede utilizar también con tipos de datos estructurados.
+La función recibe como único parámetro o el nombre de una variable, o el nombre de un tipo de datos, y devuelve su tamaño en bytes. De esta forma, [sizeof](sizeof)([int](int)) devuelve el número de bytes que se utilizan para almacenar un entero. La [función](function) se puede utilizar también con tipos de [datos estructurados](struct).
 
 ## _use_cstyle
 
@@ -150,7 +148,7 @@ La función recibe como único parámetro o el nombre de una variable, o el nomb
 
 `_use_always_int2string_conversions`
 
-Usar siempre conversiones de enteros a strings.
+Usar siempre conversiones de [enteros](int) a [strings](string).
 
 ## _gmxsystem_core
 
@@ -174,14 +172,6 @@ Usar siempre conversiones de enteros a strings.
 
 `gmxcore_modern`
 
-**Depreciado** gmxaudio_legacy
-
-`gmxaudio_legacy`
-
-**Depreciado** gmxaudio_modern
-
-`gmxaudio_modern`
-
 ## gmxgraphics_legacy
 
 `gmxgraphics_legacy`
@@ -194,13 +184,15 @@ Usar siempre conversiones de enteros a strings.
 
 Para utilizar estas opciones, por ejemplo, se podría comenzar un programa con la siguiente sentencia:
 
-`COMPILER_OPTIONS _max_process=64,_no_id_check;`
+```javascript
+COMPILER_OPTIONS _max_process=64,_no_id_check;
+```
 
-En este caso se indicaría al compilador que reservara memoria para que, en la ejecución del programa pudieran haber 64 procesos simultáneamente, y no se comprobaría la validez de los identificadores en los accesos a variables locales de otros procesos (lo que puede ser útil en programas que utilicen mucho estos accesos, siempre que el programador tenga la suficiente experiencia como para estar seguro de lo que hace).
+En este caso se indicaría al compilador que reservara memoria para que, en la ejecución del programa pudieran haber 64 procesos simultáneamente, y no se comprobaría la validez de los identificadores en los accesos a [variables](variable) [locales](local) de otros [procesos](processs) (lo que puede ser útil en programas que utilicen mucho estos accesos, siempre que el programador tenga la suficiente experiencia como para estar seguro de lo que hace).
 
 ## Consideraciones sobre algunas opciones
 
-1. Los usuarios nuevos en Gemix o no muy experimentados en la programación pueden simplificar un poco las condiciones con la opción `_simple_conditions`, de forma se puedan comparar dos valores con el símbolo = (además de con el símbolo ==). En cambio, los usuarios con más experiencia, probablemente preferirán activar la opción `_extended_conditions` de forma que se puedan crear condiciones complejas, con asignaciones dentro de las mismas.
+1. Los usuarios nuevos en Gemix o no muy experimentados en la programación pueden simplificar un poco las condiciones con la opción `_simple_conditions`, de forma se puedan comparar dos valores con el símbolo [=](asignación) (además de con el símbolo ==). En cambio, los usuarios con más experiencia, probablemente preferirán activar la opción `_extended_conditions` de forma que se puedan crear condiciones complejas, con asignaciones dentro de las mismas.
 
 2. Las opciones `_ignore_error` y todas las variantes de `_no_check` deben utilizarse únicamente por programadores con mucha experiencia, y solo en la versión final del programa. Si no se recomienda su uso, es porque pueden producirse errores graves de ejecución, siendo además muy difícil averiguar cual ha sido la causa determinante.
 

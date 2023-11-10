@@ -9,23 +9,23 @@ Las librerías deben distribuirse con dos archivos: uno, con extensión (DLL en 
 Desde el lenguaje se deben importar las librerías poniendo la palabra reservada IMPORT (tras la cabecera del programa) seguida de la ruta de acceso al archivo (DLL en Windows, .SO en Linux).
 
 **Ejemplo:**
-```
+```javascript
 PROGRAM mi_juego;
 
-IMPORT "c:\tmp\3dtrans.dll";
+  IMPORT "c:\tmp\3dtrans.dll";
 
-CONST
-  //...
-GLOBAL
-  //...
-LOCAL
-  //...
-PRIVATE
-  //...
-
-BEGIN
+  CONST
     //...
-END
+  GLOBAL
+    //...
+  LOCAL
+    //...
+  PRIVATE
+    //...
+
+  BEGIN
+    //...
+  END
 ```
 
 Desde el momento en que las librerías de funciones pueden ser desarrolladas de forma libre, no se garantiza el correcto funcionamiento de Gemix Studio cuando se utilicen librerías externas. Puede ser habitual el funcionamiento incorrecto del trazador de programas cuando en un juego se cargue una librería externa que modifique partes vitales de la librería de funciones o del gestor de procesos de Gemix Studio.

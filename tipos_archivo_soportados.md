@@ -147,13 +147,13 @@ Contiene código programado en Gemix Studio.
 
 **Ejemplo:** fragmento de código fuente en Gemix Studio.
 
-```
-PROGRAM Gemix_ejemplo_Hola_Mundo;
+```javascript
+PROGRAM ejemplo;
     BEGIN
-        Mode_set(1280, 720, 16, mode_fullscreen);
+        mode_set(1280, 720, 16, mode_fullscreen);
         LOOP
-            Write(0, 100, 100, 0, "Hola Mundo");
-            Frame;
+            write(0, 100, 100, 0, "Hola Mundo");
+            FRAME;
         END
     END
 ```

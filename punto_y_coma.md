@@ -11,9 +11,9 @@ En el lenguaje se deben indicar con punto y coma los siguientes puntos del progr
 - El final de una [declaración IMPORT](import).
 
 - El final de las siguientes sentencias:
-    [Asignaciones](asignacion) o [incrementos de datos].
-    [Llamadas a procesos].
-    [Llamadas a funciones].
+    [Asignaciones](asignacion) o incrementos de datos.
+    Llamadas a procesos.
+    Llamadas a funciones.
     [FRAME](frame), [RETURN](return), [DEBUG](debug), [BREAK](break) y [CONTINUE](continue).
 
 - El final de un inicio de bucle [FROM](from).

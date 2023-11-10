@@ -16,21 +16,22 @@ El valor de retorno puede ignorarse, asignarse a una [variable](variable) o bien
 
 **Ejemplo:**
 
-```
+```javascript
 PROGRAM mi_juego;
-PRIVATE
-  id2;
-BEGIN
-    mi_proceso(0, 0);
-    id2=mi_proceso(320, 200);
-    // ...
-END
-PROCESS mi_proceso(x, y)
-BEGIN
-    LOOP
-        FRAME;
+    PRIVATE
+        id2;
+    BEGIN
+        mi_proceso(0, 0);
+        id2=mi_proceso(320, 200);
+        // ...
     END
-END
+
+PROCESS mi_proceso(x, y)
+    BEGIN
+        LOOP
+            FRAME;
+        END
+    END
 ```
 
 En este ejemplo el proceso principal mi_juego realiza dos llamadas al proceso mi_proceso, que recibe dos parámetros en sus variables locales [x](x) e [y](y).

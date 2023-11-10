@@ -12,15 +12,15 @@ Esta sentencia se pone únicamente de forma temporal hasta que se localiza el er
 
 **Ejemplo:**
 
-```
-PROGRAM mi_juego;
-BEGIN
-    // ...
-    IF (x<0)
-        DEBUG;
+```javascript
+PROGRAM ejemplo;
+    BEGIN
+        // ...
+        IF (x<0)
+            DEBUG;
+        END
+        // ...
     END
-    // ...
-END
 ```
 
 En este ejemplo se comprueba, en un determinado punto del programa, que la coordenada x del proceso no sea un número negativo (menor que cero); si esto sucediera, se invocará al trazador para poder investigar por qué ha sucedido.

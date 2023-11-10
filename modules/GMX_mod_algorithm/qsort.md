@@ -32,22 +32,22 @@ Se puede utilizar como campo índice cualquiera de los datos contenidos en la es
 
 ## Ejemplo
 
-```copy
-program Gemix_ejemplo_qsort;
-   global
-      struct miestructura[9];
-         string nombre[32];
+```javascript copy
+PROGRAM Gemix_ejemplo_qsort;
+   GLOBAL
+      STRUCT miestructura[9];
+         STRING nombre[32];
          puntos;
          x,y;
-      end
-   begin   
+      END
+   BEGIN 
       // Ordena los registros de
       // miestructura, de forma que
       // se sitúen los de mayor
       // puntuación al principio.
       
       qsort(miestructura,puntos,1);
-   end
+   END
 ```
 
 Este ejemplo muestra la utilización de la función qsort() para ordenar una estructura, que puede representar cualquier tipo de objeto dentro de un programa. Sobrescribe la estructura usando los elementos ordenados.
@@ -60,7 +60,7 @@ No es necesario que el campo utilizado como índice (puntos en este caso) sea el
 
 ## Módulo al que pertenecen
 
-GMX_mod_algorithm
+[GMX_mod_algorithm](GMX_mod_algorithm)
 
 ---
 

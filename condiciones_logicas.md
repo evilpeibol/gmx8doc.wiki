@@ -2,31 +2,29 @@
 
 Las condiciones son [expresiones](expresion) que normalmente son como las siguientes:
 
-```
-  x<320
-  size==100 AND graph>10
-  y==0 OR (x>=100 AND x<=200)
-  ...
-```
+  * x<320
+  * size==100 AND graph>10
+  * y==0 OR (x>=100 AND x<=200)
+
 
 En general, cualquier [expresión](expresion) es válida como condición. En el lenguaje se interpretan todas las [expresiones](expresion) IMPARES como ciertas y todas las PARES como falsas.
 
 **Ejemplo:**
 
-```
-PROGRAM mi_juego;
-BEGIN
-    IF (20*2+1)
+```javascript
+PROGRAM ejemplo;
+  BEGIN
+      IF (20*2+1)
         x=x+1;
-    END
-END
+      END
+  END
 ```
 
 En este ejemplo la [sentencia](sentencia) `x=x+1;` se ejecutará siempre, pues la expresión `20*2+1` vale *41*, que es un número impar. Todos los operadores disponibles son válidos dentro de una condición.
 
 Todos los [códigos identificadores](id) de procesos son números impares, es decir, todos son ciertos. Es posible, por tanto, implementar condiciones como la siguiente (suponiendo que id2 se haya declarado como variable, y disparo es un tipo de proceso del programa).
 
-```
+```javascript
   id2=get_id(type disparo);
   WHILE (id2)
       id2.size=id2.size-1;

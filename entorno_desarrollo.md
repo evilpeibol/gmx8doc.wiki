@@ -8,7 +8,7 @@ Es posible obtener extensiones creadas por la comunidad de Gemix Studio, que amp
 
 ### Definición de IDE
 
-Un IDE, es un entorno integrado de desarrollo; en inglés _integrated development environment_. Es una aplicación que facilita el desarrollo de sofware.
+* Un IDE, es un entorno integrado de desarrollo; en inglés _integrated development environment_. Es una aplicación que facilita el desarrollo de sofware.
 
 ## El IDE: GMXEdit
 

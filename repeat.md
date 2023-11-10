@@ -1,6 +1,6 @@
 # Sentencia REPEAT
 
-```
+```javascript
 REPEAT
     <sentencia> ;
     ...
@@ -17,15 +17,15 @@ Cada vez que se ejecutan las sentencias interiores se dice que se ha realizado u
 
 **Ejemplo:**
 
-```
+```javascript
 PROGRAM mi_juego;
-BEGIN
-    x=0;
-    REPEAT
-        x=x+10;
-        FRAME;
-    UNTIL (x>320)
-END
+    BEGIN
+        x=0;
+        REPEAT
+            x=x+10;
+            FRAME;
+        UNTIL (x>320)
+    END
 ```
 
 En este ejemplo se pondrá la variable local [x](x) (coordenada [x](x) del proceso) a cero y, después, se le sumarán 10 a [x](x), y se dará un FRAME hasta que [x](x) sea un número mayor que 320.
@@ -38,4 +38,4 @@ Las sentencias interiores a un bucle [REPEAT](repeat) pueden ser tantas como se 
 
 ---
 
-Ver: [Sintaxis](repeat)
+Ver: [Sintaxis](sintaxis)

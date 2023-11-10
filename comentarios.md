@@ -10,17 +10,20 @@ Hay dos tipos de comentarios:
 
 **Ejemplo:**
 
-```
+```javascript
 /*
     Esto es un ejemplo de un comentario
     de varias líneas, en el que se pueden
     realizar aclaraciones sobre el programa
 */
 
-PROGRAM mi_juego; // Ejemplo de un comentario de una línea.
-BEGIN             // Comienza el programa principal.
-    FRAME;
-END               // Termina el programa principal.
+PROGRAM ejemplo_comentarios; 
+
+// Comentario de una línea.
+
+    BEGIN           // Comienza el programa principal.
+        FRAME;      // Actualiza imágenes en pantalla.
+    END             // Termina el programa principal.
 ```
 
 Todos los textos incluidos en un comentario son ignorados por el compilador. Se pueden poner tantos comentarios en un programa como sean necesarios y en cualquier punto del programa.

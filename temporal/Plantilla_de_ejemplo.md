@@ -20,13 +20,13 @@ Calcula el valor absoluto de la expresión pasada como parámetro. Si el resulta
 
 Este programa imprimirá en pantalla una lista de valores que pueden ser positivos o negativos, como se le aplica la función **Abs()** a todos los valores, estos se mostrarán como números positivos.
 
-```copy
-program Gemix_ejemplo_abs_01;
-    global
-        int valor1;
-        int valor2;
-        int valor3;
-    begin 
+```javascript copy
+PROGRAM Gemix_ejemplo_abs_01;
+    GLOBAL
+        INT valor1;
+        INT valor2;
+        INT valor3;
+    BEGIN 
         valor1 = abs(-2147483648);
         valor2 = abs(4547483);
         valor3 = abs(-1276);
@@ -37,10 +37,10 @@ program Gemix_ejemplo_abs_01;
         write(0,10,50,0,&valor2);
         write(0,10,70,0,&valor3);
 
-        repeat    
-            frame;
-        until(key(_esc));
-    end
+        REPEAT    
+            FRAME;
+        UNTIL (key(_esc));
+    END
 ```
 
 # Otra información
@@ -99,14 +99,14 @@ program Gemix_ejemplo_abs_01;
 
 ## Ejemplo (no está terminado el ejemplo)
 
-```copy
-program Gemix_ejemplo_abs_02;
-    global
-        int32 valor_int32;
-        int64 valor_int64;
-        float valor_float;
-        i32vec2 valor_i32vec2;
-    begin 
+```javascript copy
+PROGRAM Gemix_ejemplo_abs_02;
+    GLOBAL
+        INT32 valor_int32;
+        INT64 valor_int64;
+        FLOAT valor_float;
+        I32VEC2 valor_i32vec2;
+    BEGIN 
         valor_int32 = abs(-2147483648);
         valor_int64 = abs(-9223372036854775808);  
         valor_float = abs(-4.0); 
@@ -117,10 +117,10 @@ program Gemix_ejemplo_abs_02;
         write(0,10,70,0,&valor_float);
         write(0,10,90,0,&valor_i32vec2);
 
-        repeat    
-            frame;
-        until(key(_esc));
-    end
+        REPEAT    
+            FRAME;
+        UNTIL(key(_esc));
+    END
 ```
 
 ## Módulo al que pertenecen
@@ -129,4 +129,4 @@ program Gemix_ejemplo_abs_02;
 
 ---
 
-Ver: [write()] - [key()] - [Tipos de datos](../tipos_de_datos)
+Ver: [write()](write) - [key()](key) - [Tipos de datos](../tipos_de_datos)

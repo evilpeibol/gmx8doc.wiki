@@ -4,11 +4,15 @@ Una sentencia BREAK dentro de un bucle lo finalizará de forma inmediata, contin
 siguientes bucles:
 
 
-* [LOOP](loop) ... [END](end)
-* [FROM](from) .. [TO](to) .. [STEP](step) .. ... [END](end)
-* [REPEAT](repeat) ... [UNTIL](until) ( .. )
-* [WHILE](while) ( .. ) ... [END](end)
-* [FOR](for) ( .. ; .. ; .. ) ... [END](end)
+* [loop](loop) ... [end](end)
+
+* [from](from) .. [to](to) .. [step](step) .. ... [end](end)
+
+* [repeat](repeat) ... [until](until) ( .. )
+
+* [while](while) ( .. ) ... [end](end)
+
+* [for](for) ( .. ; .. ; .. ) ... [end](end)
 
 
 Un [BREAK](break) provocará que el programa continúe ejecutándose tras el [END](end) o [UNTIL](until) del bucle más cercano a la sentencia.
@@ -17,17 +21,17 @@ En caso de haber varios bucles anidados (unos dentro de otros) la sentencia [BRE
 
 **Ejemplo:**
 
-```
-PROGRAM mi_juego;
-BEGIN
-    LOOP
-        REPEAT
-            IF (key(_esc)) BREAK; END
-            //...
-        UNTIL (x==0);
+```javascript
+PROGRAM ejemplo_break;
+    BEGIN
+        LOOP
+            REPEAT
+                IF (key(_esc)) BREAK; END
+                //...
+            UNTIL (x==0);
         //...
+        END
     END
-END
 ```
 
 En este ejemplo la sentencia BREAK saldrá del [REPEAT](repeat) ... [UNTIL](until) (cuando se pulse la tecla ESC), pero no del [LOOP](loop) ... [END](end).

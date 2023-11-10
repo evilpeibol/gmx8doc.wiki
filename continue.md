@@ -30,14 +30,14 @@ En caso de haber varios bucles anidados (unos dentro de otros) la sentencia [CON
 
 **Ejemplo:**
 
-```
-PROGRAM mi_juego;
-BEGIN
-    FOR (x=0, y=0;x<10;x++)
-        IF (x<5) CONTINUE; END
-        y++;
+```javascript
+PROGRAM ejemplo;
+    BEGIN
+        FOR (x=0, y=0;x<10;x++)
+            IF (x<5) CONTINUE; END
+            y++;
+        END
     END
-END
 ```
 
 En este ejemplo, tras ejecutarse el bucle completo, x valdrá 10 e y valdrá 5, pues mientras x es menor que 5 la sentencia [CONTINUE](continue) impide que se ejecute la sentencia y++;.

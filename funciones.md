@@ -1,8 +1,8 @@
 # Lista de funciones
 
-El leguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados módulos o librerías, que son llamados internamente cada vez que se utiliza una [función](function) del módulo del que forman parte.
+El leguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del módulo del que forman parte.
 
-A continuación se muestran las funciones ordenadas por categorías.
+A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 # Algoritmos
 
