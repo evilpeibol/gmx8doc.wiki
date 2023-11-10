@@ -9,11 +9,12 @@ A continuación se muestran las funciones ordenadas por categorías.
 [INT QSORT(INT struct_nombre, INT nombre_del_campo, INT modo)](modules/GMX_mod_algorithm/GMX_mod_algorithm)
 \- MODO valores:
 
-|     |        |
-|:---:|:------:|
-| 0   | A-Z    |
-| 1   | Z-A    |
-| 2   | random |
+| Valores |        |
+|:-------:|:------:|
+| 0       | A-Z    |
+| 1       | Z-A    |
+| 2       | random |
+
 
 
 
