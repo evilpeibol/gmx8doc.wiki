@@ -64,4 +64,4 @@ GMX_mod_algorithm
 
 ---
 
-Ver: [write()](write) - [key()](key) - [Tipos de datos](tipos_de_datos)
+Ver: [key()](key) - [Tipos de datos](tipos_de_datos)
