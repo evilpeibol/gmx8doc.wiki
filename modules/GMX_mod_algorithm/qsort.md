@@ -64,4 +64,4 @@ No es necesario que el campo utilizado como índice (puntos en este caso) sea el
 
 ---
 
-Ver: [write()] - [key()] - [Tipos de datos](../../tipos_de_datos)
+Ver: [write()] - [key()] - [Tipos de datos](tipos_de_datos)
