@@ -37,7 +37,6 @@ PROGRAM ejemplo_codigo_principal;
                 // ... Espera a que finalice.
             END
         UNTIL (opcion==2);   // Final del bucle principal.
-
         let_me_alone();     // Finaliza todos los procesos.
     END                     // Final del código principal.
 // ...                  //
