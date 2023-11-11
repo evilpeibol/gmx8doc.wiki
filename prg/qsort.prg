@@ -8,8 +8,8 @@ program Gemix_ejemplo_qsort;
    begin 
       // Ordena los registros de
       // miestructura, de forma que
-      // se sitúen los de mayor
-      // puntuación al principio.
+      // se sitÃºen los de mayor
+      // puntuaciÃ³n al principio.
       
       qsort(miestructura,puntos,1);
    end
