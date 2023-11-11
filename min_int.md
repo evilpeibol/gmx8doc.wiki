@@ -1,5 +1,7 @@
 # min_int
 
+Usado en DIV2, solo recomendado para programas con retro-compatibilidad. Se desaconseja en programas nuevos.
+
 Constante: [min_int](mint_int)
 
 Esta constante define el valor mínimo que puede almacenar cualquier dato en este lenguaje. Este valor es -2147483648.

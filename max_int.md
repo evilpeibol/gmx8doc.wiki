@@ -1,5 +1,7 @@
 # max_int
 
+Usado en DIV2, solo recomendado para programas con retro-compatibilidad. Se desaconseja en programas nuevos.
+
 Constante: [max_int](max_int)
 
 Esta constante define el valor máximo que puede almacenar cualquier dato en este lenguaje. Este valor es 2147483647.

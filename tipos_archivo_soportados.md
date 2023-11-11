@@ -17,13 +17,10 @@ Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga
 
 ## MAP ![](imagenes/iconos/32/map_editor.png)
 
-Formato de imágen creado para Div Games Studio. Gemix Studio es compatible con archivos
-map creados con Div Games Studio, aunque ha generado sus propias implementaciones
-respecto a este formato, dotándole de la posibilidad de usar 8 bit, 16 bit, 24 bit y 32 bit
-de profundidad en la paleta de colores.
+Formato de imagen creado para Div Games Studio. Gemix Studio es compatible con archivos map creados con Div Games Studio, aunque ha generado sus propias implementaciones respecto a este formato, dotándole de la posibilidad de usar 8 bit, 16 bit, 24 bit y 32 bit de profundidad en la paleta de colores.
 
-Div Games Studio no está capacitado para trabajar con imágenes con una profundiad de colores
-de más de 8 bit
+Div Games Studio no está capacitado para trabajar con imágenes con una profundidad de colores
+de más de 8 bit.
 
 ## FPG ![](imagenes/iconos/32/fpg_editor.png)
 
@@ -34,11 +31,7 @@ Gemix Studio Tools BETA 7.5 Win32,
 
 ## BMP ![](imagenes/iconos/32/imagen-flaticon.png)
 
-Formato de imagen rasterizada de mapa de bits, del ingles bit map (Bmp). Creado por para el sistema
-Microsoft Windows en 1986, soporta diferentes paletas de colores, que van desde los 8 bit hasta
-los 24 bit. La ventaja de este formato de imágen es que no hay pérdida de calidad al no usar
-compresión, como contrapartida se obtienen imágenes de un mayor tamaño que en otros tipos
-de formato. Otro factor a tener en cuenta es que no permite guardar transparencias en las imágenes.
+Formato de imagen rasterizada de mapa de bits, del ingles bit map (Bmp). Creado por para el sistema Microsoft Windows en 1986, soporta diferentes paletas de colores, que van desde los 8 bit hasta los 24 bit. La ventaja de este formato de imágen es que no hay pérdida de calidad al no usar compresión, como contrapartida se obtienen imágenes de un mayor tamaño que en otros tipos de formato. Otro factor a tener en cuenta es que no permite guardar transparencias en las imágenes.
 
 ## JPEG (JPG) ![](imagenes/iconos/32/imagen-flaticon.png)
 
@@ -47,23 +40,14 @@ En español: Grupo mixto de expertos en fotografía.
 
 **¿Cuáles son las diferencias entre Jpeg y Jpg?**
 
-El formato Jpg existe porque las particiones FAT-16 que
-usaba el sistema operativo MS-DOS 8.3 tenían un límite máximo de 3 letras para los nombres
-de archivo, de ahí que acortaran sus siglas. Por tanto, no existe ninguna diferencia interna
-entre estas dos extensiones de archivo, tan solo en en número de caracteres que da nombre a
+El formato Jpg existe porque las particiones FAT-16 que usaba el sistema operativo MS-DOS 8.3 tenían un límite máximo de 3 letras para los nombres de archivo, de ahí que acortaran sus siglas. Por tanto, no existe ninguna diferencia interna entre estas dos extensiones de archivo, tan solo en en número de caracteres que da nombre a
 la extensión en sí.
 
-Jpeg guarda el contenido de la imágen empleando diferentes métodos de compresión, la mayoría
-con pérdida de datos, que en principio son despreciables para el ojo humano. La paleta de
-colores empleada en una imagen puede oscilar entre los 8 bit hasta llegar a los 24 bit,
-dependiendo de las opciones con las que el usuario guardó la imagen.
+Jpeg guarda el contenido de la imágen empleando diferentes métodos de compresión, la mayoría con pérdida de datos, que en principio son despreciables para el ojo humano. La paleta de colores empleada en una imagen puede oscilar entre los 8 bit hasta llegar a los 24 bit, dependiendo de las opciones con las que el usuario guardó la imagen.
 
-La pérdida de datos en la imágen por la compresión puede provocar que se observen artefactos
-en algunos archivos a en el momento de ser mostrados en pantalla.
+La pérdida de datos en la imágen por la compresión puede provocar que se observen artefactos en algunos archivos a en el momento de ser mostrados en pantalla.
 
-Jpeg permite la lectura y escritura de metadatos Exif, que puede albergar en su interior fecha
-y hora de creación de la imágen, información del copyright, geoetiquetas, datos de la cámara
-procedentes de la cámara que realizó la imágen, una vista previa en miniatura...
+Jpeg permite la lectura y escritura de metadatos Exif, que puede albergar en su interior fecha y hora de creación de la imágen, información del copyright, geoetiquetas, datos de la cámara procedentes de la cámara que realizó la imágen, una vista previa en miniatura...
 
 ## PCX ![](imagenes/iconos/32/imagen-flaticon.png)
 
@@ -179,17 +163,11 @@ Puede encontrarlo en interior del paquete:
 
 # Sistema de audio ![](imagenes/iconos/16/audio-flaticon.png)
 
-Dentro del apartado de archivos de audio que el lenguaje soporta, hay que diferenciar entre
-los archivos destinados a reproducción de música y los encargados a reproducir  efectos de
-sonido, como puede ser el que se escucha cuando un personaje está realizando un salto,
-o el producido por un enemigo al ser golpeado.
+Dentro del apartado de archivos de audio que el lenguaje soporta, hay que diferenciar entre los archivos destinados a reproducción de música y los encargados a reproducir  efectos de sonido, como puede ser el que se escucha cuando un personaje está realizando un salto, o el producido por un enemigo al ser golpeado.
 
 ## Música procedente de CD ![](imagenes/iconos/16/musica-flaticon.png)
 
-El lenguaje de Gemix Studio, soporta manejo de pistas de audio procedente de unidades
-antiguas de Compac Disc. Esto se debe a que Div Games Studio ofrecía esta peculiaridad,
-adecuada para la época en la que se desarrolló, y Gemix Studio ha dado compatibilidad
-a esta y otras características del lenguaje.
+El lenguaje de Gemix Studio, soporta manejo de pistas de audio procedente de unidades antiguas de Compac Disc. Esto se debe a que Div Games Studio ofrecía esta peculiaridad, adecuada para la época en la que se desarrolló, y Gemix Studio ha dado compatibilidad a esta y otras características del lenguaje.
 
 ## Música procedente de archivos de audio ![](imagenes/iconos/16/musica-flaticon.png)
 
@@ -206,8 +184,7 @@ Estos son los tipos de archivo que se pueden utilizar como sonidos.
 
 # Bases de datos ![](imagenes/iconos/16/sql-flaticon.png)
 
-Recopilación de datos sistemática y almacenada electrónicamente. Puede contener
-cualquier tipo de datos, incluidos palabras, números, imágenes, vídeos y archivos.
+Recopilación de datos sistemática y almacenada electrónicamente. Puede contener cualquier tipo de datos, incluidos palabras, números, imágenes, vídeos y archivos.
 
 Gemix utiliza el sistema SQLite para gestión de bases de datos.
 

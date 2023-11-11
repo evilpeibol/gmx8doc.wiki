@@ -4,41 +4,41 @@ Un array es una manera de poder guardar datos del mismo tipo o clase (Enteros, c
 
 # Declaración de una tabla
 
-\<tipo\> \<nombre\> [ \<constante\> ]
+\<[tipo](tipos_de_datos)\> \<[nombre](nombre)\> [ \<[constante](constante)\> ]
 
 (o bien, si se quiere inicializar la tabla)
 
-\<tipo\> \<nombre\> [ \<constante\> ] = \<lista de constantes\>
+\<[tipo](tipos_de_datos)\> \<[nombre](nombre)\> [ \<[constante](constante)\> ] = \<lista de constantes\>
 
 (o bien, si se inicializar sin definir su longitud)
 
-\<tipo\> \<nombre\> [ ] = \<lista de constantes\>
+\<[tipo](tipos_de_datos)\> \<[nombre](nombre)\> [ ] = \<lista de constantes\>
 
-También se pueden declarar tablas de varios tipos y en cualquier sección (GLOBAL, LOCAL o PRIVATE). Para declarar una tabla debe indicarse el tipo (INT, WORD, BYTE o STRING) el nombre, la longitud entre corchetes ((símbolos [ ])) y, en caso de quererse inicializar, un símbolo de asignación (=) precediendo a la lista de constantes.
+También se pueden declarar tablas de varios tipos y en cualquier sección ([GLOBAL](global), [LOCAL](local) o [PRIVATE](private)). Para declarar una tabla debe indicarse el tipo ([INT](int), [WORD](word), [BYTE](byte) o [STRING](string)) el nombre, la longitud entre corchetes ((símbolos [ ])) y, en caso de quererse inicializar, un símbolo de asignación ([=](asaignacion)) precediendo a la lista de constantes.
 
-Nota: La longitud de la tabla se expresa como el valor máximo de su índice, es decir, todas las tablas van de la posición 0 a la posición indicada entre los corchetes. Por ejemplo, una tabla declarada como mi_tabla[9], será una tabla de longitud 10 (de 10 posiciones, desde mi_tabla[0] hasta mi_tabla[9]).
+**Nota:** La longitud de la tabla se expresa como el valor máximo de su índice, es decir, todas las tablas van de la posición 0 a la posición indicada entre los corchetes. Por ejemplo, una tabla declarada como mi_tabla[9], será una tabla de longitud 10 (de 10 posiciones, desde mi_tabla[0] hasta mi_tabla[9]).
 
 ### Varios ejemplos de declaración de tablas:**
 
 ```javascript
 Mitabla[3];
 ```
-- Tabla **INT** de 4 elementos (de Mitabla[0] a Mitabla[3]).
+- Tabla **[INT](int)** de 4 elementos (de Mitabla[0] a Mitabla[3]).
 
 ```javascript
 INT tab[]=1,2,3,4,5;
 ```
-- Tabla INT de 5 elementos (de tab[0] a tab[4]).
+- Tabla **[INT](int)** de 5 elementos (de tab[0] a tab[4]).
 
 ```javascript
 WORD tword[1];
 ```
-- Tabla WORD de 2 elementos.
+- Tabla **[WORD](word)** de 2 elementos.
 
 ```javascript
 BYTE tbyte[3]=11,22;
 ```
-- Tabla BYTE de 4 elementos (inicializada a 11,22,0,0).
+- Tabla **[BYTE](byte)** de 4 elementos (inicializada a 11,22,0,0).
 
 ```javascript
 STRING p;
@@ -52,10 +52,10 @@ STRING q[32]= "hola";
 
 ### Consideraciones sobre las tablas:**
 
-1. Si no se indica el tipo de la tabla, esta será de tipo INT.
+1. Si no se indica el tipo de la tabla, esta será de tipo [INT](int).
 2. Si se inicializa la tabla (con una lista de constantes), puede omitirse la longitud entre corchetes.
-3. Se debe poner un punto y coma tras cada declaración.
-4. Si no se define la longitud de la tablas tipo STRING, estas serán de 256 elementos (del [0] al [255]).
+3. Se debe poner un [;](punto_y_coma) (punto y coma) tras cada declaración.
+4. Si no se define la longitud de la tablas tipo [STRING](string), estas serán de 256 elementos (del [0] al [255]).
 5. Si no se define la lista de constantes, los elementos estarán inicializados a 0.
 
 Se permite acceder al elemento 0 simplemente con el nombre de la tabla, como si fuera una variable; es decir, para el compilador `mi_tabla[0]` será lo mismo que mi_tabla.
