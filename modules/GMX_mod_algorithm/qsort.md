@@ -32,7 +32,7 @@ Se puede utilizar como campo índice cualquiera de los datos contenidos en la es
 
 ## Ejemplo :capital_abcd:
 
-**Nota:** no usar con [_case_sensitive](case_sensitive) activado :no_entry_sign:
+:no_entry_sign: no usar con [_case_sensitive](case_sensitive) activado :no_entry_sign:
 
 ```javascript copy
 PROGRAM Gemix_ejemplo_qsort;
@@ -54,7 +54,7 @@ PROGRAM Gemix_ejemplo_qsort;
 
 ## Ejemplo :abcd:
 
-**Nota:** Válido para [_case_sensitive](case_sensitive) :white_check_mark:
+:white_check_mark: Válido para [_case_sensitive](case_sensitive) :white_check_mark:
 
 ```copy
 program Gemix_ejemplo_qsort;
