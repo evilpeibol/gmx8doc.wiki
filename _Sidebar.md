@@ -22,7 +22,7 @@
     * [Declaración de procesos](process)
     * [Declaración de funciones](function)
   * [Sentencias](sentencias)
-  * [Funciones del lenguaje](funciones) ![](imagenes/iconos/16/funcion-flaticon.png)
+  * [Funciones del lenguaje ![](imagenes/iconos/16/funcion-flaticon.png) ](funciones)
   * [Expresiones aritméticas](expresion)
   * [Condiciones lógicas](condiciones_logicas)
   * [Tipos de variables](variables)
