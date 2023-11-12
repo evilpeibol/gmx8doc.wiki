@@ -2,29 +2,29 @@
 
 Una sentencia es una orden a ejecutar por el ordenador dentro de un programa.
 
-## Estos son los posibles tipos de sentencias
+## Tipos de sentencias
 
-| **Sentencias de asignación**   |     |
-|:-------------------------------|:----|
-| [=](asignación)                |     |
-| **Sentencias de control**      |     |
-| [IF](if)                       |     |
-| **Sentencias de bucles**       |     |
-| [LOOP](loop)                   |     |
-| [FROM](from)                   |     |
-| [REPEAT](repeat)               |     |
-| [WHILE](while)                 |     |
-| [FOR](for)                     |     |
-| **Sentencias de ruptura**      |     |
-| [BREAK](break)                 |     |
-| [CONTINUE](continue)           |     |
-| [RETURN](return)               |     |
-| **Sentencias especiales**      |     |
-| [FRAME](frame)                 |     |
-| [CLONE](clone)                 |     |
-| [DEBUG](debug)                 |     |
-| **Sentencias de llamada**      |     |
-| [Llamada a un proceso](llamada_a_un_proceso) |
+| **Sentencias de asignación**   |                     |
+|:-------------------------------|:--------------------|
+|                                | [=](asignación)     |
+| **Sentencias de control**      |                     |
+|                                | [if](if)            |
+| **Sentencias de bucles**       |                     |
+|                                | [loop](loop)        | 
+|                                | [from](from)        |
+|                                | [repeat](repeat)    |
+|                                | [while](while)      |
+|                                | [for](for)          |
+| **Sentencias de ruptura**      |                     |
+|                                | [break](break)      |
+|                                | [continue](continue)|
+|                                | [return](return)   |
+| **Sentencias especiales**      |                     |
+|                                | [frame](frame)      |
+|                                | [clone](clone)     |
+|                                | [debug](debug)      |
+| **Sentencias de llamada**      |                     |
+|                                | [Llamada a un proceso](llamada_a_un_proceso) |
 
 Las sentencias siempre aparecen como un grupo de sentencias, desde ninguna (que no tiene sentido) hasta tantas como sean necesarias.
 
