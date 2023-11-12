@@ -41,7 +41,9 @@
 ### ![](imagenes/iconos/16/agradecimientos-flaticon.png) [Agradecimientos](agradecimientos)
 ---
 
-Documentación creada por ![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390), 2023-2024:copyright:.
+Documentación:
+
+Creada por ![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390), 2023-2024:copyright:.
 
 ---
 
