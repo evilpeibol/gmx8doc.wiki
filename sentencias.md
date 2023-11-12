@@ -7,27 +7,22 @@ Una sentencia es una orden a ejecutar por el ordenador dentro de un programa.
 | **Sentencias de asignación**   |     |
 |:-------------------------------|:----|
 | [=](asignación)                |     |
-|                                |     |
 | **Sentencias de control**      |     |
 | [IF](if)                       |     |
-|                                |     |
 | **Sentencias de bucles**       |     |
 | [LOOP](loop)                   |     |
 | [FROM](from)                   |     |
 | [REPEAT](repeat)               |     |
 | [WHILE](while)                 |     |
 | [FOR](for)                     |     |
-|                                |     |
 | **Sentencias de ruptura**      |     |
 | [BREAK](break)                 |     |
 | [CONTINUE](continue)           |     |
 | [RETURN](return)               |     |
-|                                |     |
 | **Sentencias especiales**      |     |
 | [FRAME](frame)                 |     |
 | [CLONE](clone)                 |     |
 | [DEBUG](debug)                 |     |
-|                                |     |
 | **Sentencias de llamada**      |     |
 | [Llamada a un proceso](llamada_a_un_proceso) |
 
