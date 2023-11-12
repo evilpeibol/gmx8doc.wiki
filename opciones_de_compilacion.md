@@ -2,7 +2,7 @@
 
 Estas opciones modifican la forma en la que Gemix interpreta un programa y el código que genera para él. Normalmente no será necesario especificar ninguna opción.
 
-Para añadir una o varias de estas opciones a un programa se debe especificar como la primera sentencia del mismo (comentarios al margen) la palabra [COMPILER_OPTIONS](opciones_de_compilacion) seguida de los nombres de las opciones incluidas.
+Para añadir una o varias de estas opciones a un programa se debe especificar como la primera sentencia del mismo (comentarios al margen) la palabra [compiler_options](opciones_de_compilacion) seguida de los nombres de las opciones incluidas.
 
 Si se incluyen varias opciones, deben aparecer separadas por comas, añadiendo siempre un punto y coma al final (tras la ultima opción).
 
