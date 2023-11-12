@@ -1,7 +1,7 @@
 # Declaración de datos locales
 
 ```javascript
-LOCAL
+local
     declaración_de_dato;
 ```
 
@@ -16,12 +16,12 @@ Un ejemplo puede ser la energía que le queda a un proceso (puede ser una nave, 
 **Ejemplo:**
 
 ```javascript
-PROGRAM ejemplo;
-    LOCAL
+program ejemplo;
+    local
         energía=0;
-    BEGIN
+    begin
         //...
-    END
+    end
 ```
 
 Si un dato declarado como [local](local) va a utilizarse únicamente dentro de un [proceso](process), entonces se puede definir como un [dato privado](private) (dentro de la sección [PRIVATE](declaracion_de_datos_privados) de dicho [proceso](process)).
