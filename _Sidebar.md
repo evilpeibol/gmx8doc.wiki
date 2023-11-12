@@ -36,13 +36,13 @@
 * [ ![](imagenes/iconos/16/funcion_fx-flaticon.png) Lista de funciones](funciones)
 * [ ![](imagenes/iconos/16/modules.png) Lista de módulos](modulos)
 
-### ![](imagenes/iconos/16/definicion-flaticon.png) [Definiciones](definiciones)
+## ![](imagenes/iconos/16/definicion-flaticon.png) [Definiciones](definiciones)
 
-### ![](imagenes/iconos/16/copyright-flaticon.png) [Licencias](licencias)
+## ![](imagenes/iconos/16/copyright-flaticon.png) [Licencias](licencias)
 
-### ![](imagenes/iconos/16/agradecimientos-flaticon.png) [Agradecimientos](agradecimientos)
+## ![](imagenes/iconos/16/agradecimientos-flaticon.png) [Agradecimientos](agradecimientos)
 
-### [![](imagenes/iconos/16/gemix.png) Foro de Gemix Studio](http://www.gemixstudio.com/forums)
+## [![](imagenes/iconos/16/gemix.png) Foro de Gemix Studio](http://www.gemixstudio.com/forums)
 
 ---
 ![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN
