@@ -25,7 +25,7 @@
   * [ ![](imagenes/iconos/16/funcion_fx-flaticon.png) Funciones del lenguaje](funciones)
   * [Expresiones aritméticas](expresion)
   * [Condiciones lógicas](condiciones_logicas)
-  * [Tipos de datos](tipos_de_datos)
+  * [ ![](imagenes/iconos/16/tipo_dato.png) Tipos de datos](tipos_de_datos)
   * [Constantes predefinidas](constantes_predefinidas)
   * [Datos globales predefinidos](globales_predefinidos)
   * [Datos locales predefinidos](locales_predefinidos)
