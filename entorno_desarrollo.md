@@ -4,15 +4,11 @@
 
 El entorno de desarrollo de Gemix Studio lo forman diversos programas, conformando un ecosistema minimalista, lejos de programas con menús recargados de opciones, que pueden abrumar a un programador que se inicia. Los principales programas que lo conforman son: Un editor de código, un generador de fuentes tipográficas, un conversor de imágenes para el formato MAP -usado por el antiguo Div Games Studio, un empaquetador de imágenes para el formato FPG, un compilador del lenguaje, documentación de ayuda, y diversos códigos de ejemplo con los que iniciarse en este lenguaje.
 
-Es posible obtener extensiones creadas por la comunidad de Gemix Studio, que amplian las capacidades del lenguaje o que el usuario desarrolle las suyas propias, mediante el uso de un SDK destinado para tal fin, disponible en el foro.
+Es posible obtener extensiones creadas por la comunidad de Gemix Studio, que amplían las capacidades del lenguaje o que el usuario desarrolle las suyas propias, mediante el uso de un SDK destinado para tal fin, disponible en el foro.
 
-### Definición de IDE
+## GMXEdit
 
-* Un IDE, es un entorno integrado de desarrollo; en inglés _integrated development environment_. Es una aplicación que facilita el desarrollo de sofware.
-
-## El IDE: GMXEdit
-
-**GMXEdit** Usado para trabajar con archivos PRG, que contienen código fuente en el leguaje de programación Gemix Studio.
+**GMXEdit** es un [Ide](ide) usado para trabajar con archivos PRG, que contienen código fuente en el leguaje de programación Gemix Studio.
 
 NOTA:
 * GMXEdit se encuentra desactualizado para la versión 0.7.5 y 0.8  del compilador de Gemix, sin embargo puede descargar en el foro, otros ides, que cumplen la misma función.
