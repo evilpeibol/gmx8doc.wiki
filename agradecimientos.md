@@ -21,11 +21,11 @@
 
 ---
   
-[**GINO**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=54)
+![](imagenes/iconos/32/gino.png) [**GINO**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=54)
 
 * Por crear GemixStudio.FntGenerator, se puede encontrar en el interior del paquete: [Gemix Studio Tools BETA 7.5 Win32](http://www.gemixstudio.com/space/gemixstudiobetas/final/GemixStudioBetaTools7.5_WIN32.zip).
 
-[**necro_vampire**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=77)
+![](imagenes/iconos/32/necrovampire.png) [**necro_vampire**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=77)
 
 * Por colaborar en la documentación y solventar muchas dudas.
 
