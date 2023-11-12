@@ -21,13 +21,20 @@ aunque puede emplear el que más le convenga.
 
 # IDES disponibles
 
-* **GemixEditor** ![](imagenes/iconos/16/gemix.png)
-  * ![](imagenes/iconos/16/windows-flaticon.png) Windows: 
-    * Para la versión del **compilador 0.7.5**, de [**acceso libre**](http://www.gemixstudio.com/forums/viewtopic.php?f=137&t=6681&hilit=gemixeditor).
-    * Para la versión del **compilador 0.8**, de **acceso privado**: [contactar con CicTec en el foro](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53).
-* **Notepad++ Gemix:ToolsB7.5,Core B7.5update3,Docs** ![](imagenes/iconos/16/notepad_plus_plus.png)
-  * ![](imagenes/iconos/16/windows-flaticon.png) Windows:
-    * Para la versión del compilador **0.7.5**, de [**acceso libre**](https://www.mediafire.com/file/3zcdc22efdibawe/GS-7.5u3%252BNotp%252BDocs%252BPhoton%252BHiper3D%252BLogo%252BFullTests%252BTools__SimulatorOne_Alicia.rar/file).
+ 
+    
+  
+
+| **GemixEditor** ![](imagenes/iconos/16/gemix.png)      |    |
+|--------------------------------------------------------|----|
+| ![](imagenes/iconos/16/linux-flaticon.png) | ![](imagenes/iconos/16/windows-flaticon.png) Windows |
+| -     | Para la versión del **compilador 0.7.5**, de [**acceso libre**](http://www.gemixstudio.com/forums/viewtopic.php?f=137&t=6681&hilit=gemixeditor).                                      |
+| -     | Para la versión del **compilador 0.8**, de **acceso privado**. |
+| **Notepad++ Gemix:ToolsB7.5,Core B7.5update3,Docs** ![](imagenes/iconos/16/notepad_plus_plus.png)  |    |
+| ![](imagenes/iconos/16/linux-flaticon.png) | ![](imagenes/iconos/16/windows-flaticon.png) Windows |
+| -     |  Para la versión del compilador **0.7.5**, de [**acceso libre**](https://www.mediafire.com/file/3zcdc22efdibawe/GS-7.5u3%252BNotp%252BDocs%252BPhoton%252BHiper3D%252BLogo%252BFullTests%252BTools__SimulatorOne_Alicia.rar/file).  |
+
+
 
 ## [**GemixEditor**](http://www.gemixstudio.com/forums/download/file.php?id=6729)![](imagenes/iconos/32/gemix.png)
 
