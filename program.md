@@ -1,4 +1,4 @@
-# Cabecera del programa
+# Cabecera del programa ![](imagenes/iconos/32/cabecera.png)
 
 `program nombre;`
 
