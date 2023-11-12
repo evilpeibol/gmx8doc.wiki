@@ -108,14 +108,14 @@ NOTA:
 * Es posible obtener información de los distintos editores en los siguientes
 apartados de este documento de ayuda.
 
-* Para que el PRG que se está creando en el editor pueda ser ejecutado como un
+* Para que el [PRG](prg) que se está creando en el editor pueda ser ejecutado como un
 programa, se indicará, en la configuración de Notepad++, en qué carpeta está ubicado
 el compilador (que no es necesario descargar, puesto que ya está incluido en una de
 las carpetas del paquete). Este proceso solo se necesita realizar una única vez
 (excepto si se cambia de sitio la carpeta donde se haya ubicado el compilador).
 
 * También es posible indicar dónde están ubicados, tanto el editor de imágenes
-de tipo MAP, como el editor de paquetes de imágenes de tipo FPG.
+de tipo [MAP](map), como el editor de paquetes de imágenes de tipo [FPG](fpg).
 Podrá conocer información acerca de ellos, en las siguientes secciones de la
 documentación.
 
@@ -127,13 +127,13 @@ donde se encuentran sus actualizaciones y descargas.
 
 # Programas para el manejo de imágenes
 
-No son editores de imágen, como pueden ser Gimp o Paint.Net, más bien son conversores, o en el caso de FPG editor: empaquetadores de imágenes.
+No son editores de imágen, como pueden ser [Gimp](https://www.gimp.org/downloads/) o [Paint.Net](https://www.getpaint.net/download.html), más bien son conversores, o en el caso de [FPG editor](fpg_editor): empaquetadores de imágenes.
 
 ## FPG editor ![](imagenes/iconos/32/fpg_editor.png)
 
 Creado por: [CicTec](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53).
 
-Programa usado para trabajar con archivos FPG; que contienen colecciones de imágenes en su interior. Este formato fue creado para Div Games Studio, y permite agrupar una larga lista ordenada de imágenes en su interior. 
+Programa usado para trabajar con archivos [FPG](fpg); que contienen colecciones de imágenes en su interior. Este formato fue creado para Div Games Studio, y permite agrupar una larga lista ordenada de imágenes en su interior. 
 
 ![](imagenes/entorno/fpgeditor1.png)
 
