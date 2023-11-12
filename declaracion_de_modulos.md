@@ -1,12 +1,12 @@
-# Declaración de modulos
+# Declaración de módulos
 
 `IMPORT nombre de archivo`
 
-La creación de librerías de funciones para el lenguaje es un tema muy avanzado, sólo apto para programadores con amplia experiencia en el lenguaje C y/o Ensamblador.
+La creación de módulos de funciones para el lenguaje es un tema muy avanzado, sólo apto para programadores con amplia experiencia en el lenguaje C y/o Ensamblador.
 
-Las librerías deben distribuirse con dos archivos: uno, con extensión (DLL en Windows, .SO en Linux) con la librería en sí y, otro, con el mismo nombre pero con extensión TXT que debe ser un archivo de texto, con la explicación del propósito y funcionamiento de la librería; en el mismo deben venir explicadas todas las funciones proporcionadas y el proceso de instalación y utilización de la librería.
+Los módulos deben distribuirse con dos archivos: uno, con extensión (DLL en Windows, .SO en Linux) con la librería en sí y, otro, con el mismo nombre pero con extensión TXT que debe ser un archivo de texto, con la explicación del propósito y funcionamiento de la librería; en el mismo deben venir explicadas todas las funciones proporcionadas y el proceso de instalación y utilización de la librería.
 
-Desde el lenguaje se deben importar las librerías poniendo la palabra reservada IMPORT (tras la cabecera del programa) seguida de la ruta de acceso al archivo (DLL en Windows, .SO en Linux).
+Desde el lenguaje se deben importar las librerías o módulos poniendo la palabra reservada IMPORT (tras la cabecera del programa) seguida de la ruta de acceso al archivo (DLL en Windows, .SO en Linux).
 
 **Ejemplo:**
 ```javascript
