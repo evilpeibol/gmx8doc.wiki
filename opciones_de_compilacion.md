@@ -18,7 +18,7 @@ Donde x es un número entero positivo. Define el número de procesos simultáneo
 
 La razón es que DIV2 tenia un sistema estático de gestión de memoria, con lo cual todos los bloques de memoria de los procesos se alocaban al principio de ejecución. El uso de _max_process reducía este bloque a lo necesario.
 
-Gemix tiene un sistema dinámico de gestión de la memoria, cada bloque de memoria de proceso se aloca dinámicamente al crear el proceso y se dealoca al eliminarlo.
+Gemix tiene un sistema dinámico de gestión de la memoria, cada bloque de memoria de proceso se aloca dinamicamente al crear el proceso y se dealoca al eliminarlo.
 
 Si se usara en la actualidad, cuando el programa llegue al número indicado, el sistema dará un error de ejecución, indicando que no es posible crear otras instancias de procesos.
 
@@ -30,7 +30,7 @@ Permite utilizar asignaciones dentro de una condición.
 
 **Ejemplo de este tipo de asignación:**
 
-`IF(id2=get_id(...))...);`
+`if(id2=get_id(...))...);`
 
  Esto estaba permitido por defecto en la primera versión de Div Games Studio. Esta opción puede ser necesaria para que muchos programas de la primera versión funcionen en Gemix Studio.
 
@@ -38,7 +38,7 @@ Permite utilizar asignaciones dentro de una condición.
 
 `_simple_conditions`
 
-Interpreta el símbolo = como una comparación, cuando aparece dentro de una condición. Este es un caso opuesto al anterior (e incompatible con él), al incluir esta opción se permitirá hacer comparaciones como `IF(x=0)...`, en lugar de interpretarlo como una asignación del valor 0 a la variable x.
+Interpreta el símbolo = como una comparación, cuando aparece dentro de una condición. Este es un caso opuesto al anterior (e incompatible con él), al incluir esta opción se permitirá hacer comparaciones como `if(x=0)...`, en lugar de interpretarlo como una asignación del valor 0 a la variable x.
 
 ## _case_sensitive
 
@@ -58,21 +58,21 @@ Prohibe la aparición de mensajes de error durante la ejecución del programa. L
 
 `_free_sintax`
 
-Permite usar una sintaxis libre. Con esta opción no serán necesarios los símbolos ; (punto y coma) del final de las sentencias y se podrán obviar los paréntesis de las condiciones en las sentencias como [IF](If), [WHILE](while) o [UNTIL](until). Por ejemplo, en este modo se darán por válidas sentencias como: 
+Permite usar una sintaxis libre. Con esta opción no serán necesarios los símbolos ; (punto y coma) del final de las sentencias y se podrán obviar los paréntesis de las condiciones en las sentencias como [if](If), [while](while) o [until](until). Por ejemplo, en este modo se darán por válidas sentencias como: 
 
-`IF a<0 a=0 END` 
+`if a<0 a=0 end` 
 
 ## _no_check
 
 `_no_check`
 
-No realizar ninguna de las comprobaciones de seguridad. Esta opción engloba a las tres anteriores, y prohibe al compilador generar código para comprobar cualquier tipo de operación anómala en tiempo de ejecución. Los programas pueden ganar velocidad, pero no se recomienda utilizar estas opciones a no ser que se trate de programas ya finalizados y sin errores.
+No realizar ninguna de las comprobaciones de seguridad. Esta opción engloba a las tres anteriores, y prohíbe al compilador generar código para comprobar cualquier tipo de operación anómala en tiempo de ejecución. Los programas pueden ganar velocidad, pero no se recomienda utilizar estas opciones a no ser que se trate de programas ya finalizados y sin errores.
 
 ## _no_strfix
 
 `_no_strfix`
 
-No terminar automáticamente las cadenas de texto. Cuando se mete un carácter en un dato de tipo [STRING](string) se genera código para, cuando este se inserte más alla del final de la cadena, añadir espacios en blanco hasta el mismo y el carácter [NUL](nul) ([ascii](ascii) 0) al final de la cadena. Esta opción deshabilita esta característica.
+No terminar automáticamente las cadenas de texto. Cuando se mete un carácter en un dato de tipo [string](string) se genera código para, cuando este se inserte más allá del final de la cadena, añadir espacios en blanco hasta el mismo y el carácter [null](nul) ([ascii](ascii) 0) al final de la cadena. Esta opción deshabilita esta característica.
 
 ## _no_optimization
 
@@ -84,7 +84,7 @@ No optimizar el código generado. Por defecto se optimizan los programas, tanto 
 
 `_no_range_check`
 
-No comprobar accesos fuera de rango en tablas y estructuras. El compilador genera código para comprobar en tiempo de ejecución que las expresiones utilizadas como índices de una tabla o estructura están dentro de los límites permitidos, para emitir un error cuando se acceda fuera de rango. Esta opción prohibe que se genere dicho código.
+No comprobar accesos fuera de rango en tablas y estructuras. El compilador genera código para comprobar en tiempo de ejecución que las expresiones utilizadas como índices de una tabla o estructura están dentro de los límites permitidos, para emitir un error cuando se acceda fuera de rango. Esta opción prohíbe que se genere dicho código.
 
 ## _no_id_check
 
@@ -109,7 +109,7 @@ No convertir los números enteros a caracteres.
 
 `_no_null_check`
 
-No comprobar los accesos a punteros nulos (NULL [POINTER](pointer)). Deshabilitar las comprobaciones de accesos a memoria con punteros nulos o no definidos. Incluyendo esta opción no se generará código para proteger estos accesos de lectura o escritura a memoria.
+No comprobar los accesos a punteros nulos (null [pointer](pointer)). Deshabilitar las comprobaciones de accesos a memoria con punteros nulos o no definidos. Incluyendo esta opción no se generará código para proteger estos accesos de lectura o escritura a memoria.
 
 ## _use_cstyle_matrix
 
@@ -200,6 +200,6 @@ En este caso se indicaría al compilador que reservara memoria para que, en la e
 
 4. La opción `_ignore_errors` suele ser poco conveniente, siempre será mejor utilizar la función `ignore_error()` para ignorar, en todo caso, algunos errores determinados de forma selectiva.
 
-5. El uso de una sintaxis libre (con `_free_sintax`) también tiene sus peligros. Ya que que los saltos de línea y espacios en blanco carecen de significado, y pueden producirse interpretaciones indebidas en algunos casos. Por ejemplo, en la sentencia: `IF derecha ++x END`, el compilador interpretará que el símbolo ++ es el postincremento de derecha, en lugar del preincremento de x (aunque el símbolo este unido a esta última variable). Otro caso similar podría pasar al utilizar punteros al estilo C, con estas dos asignaciones consecutivas: `a=1 *ptr=2`, el compilador las interpretaría como: `a=(1*ptr)=2` (aunque estuvieran en lineas diferentes). Aunque en general, si no se utilizan preincrementos o punteros al estilo C, no habrán problemas con la sintaxis libre (y también se pueden utilizar paréntensis o puntos y coma en puntos concretos, para solucionar estos pequeños problemas).
+5. El uso de una sintaxis libre (con `_free_sintax`) también tiene sus peligros. Ya que que los saltos de línea y espacios en blanco carecen de significado, y pueden producirse interpretaciones indebidas en algunos casos. Por ejemplo, en la sentencia: `if derecha ++x end`, el compilador interpretará que el símbolo ++ es el postincremento de derecha, en lugar del preincremento de x (aunque el símbolo este unido a esta última variable). Otro caso similar podría pasar al utilizar punteros al estilo C, con estas dos asignaciones consecutivas: `a=1 *ptr=2`, el compilador las interpretaría como: `a=(1*ptr)=2` (aunque estuvieran en lineas diferentes). Aunque en general, si no se utilizan preincrementos o punteros al estilo C, no habrán problemas con la sintaxis libre (y también se pueden utilizar parentensis o puntos y coma en puntos concretos, para solucionar estos pequeños problemas).
 
 6. En cambio la opción `_max_process` (que es la única que debe aparecer seguida de un símbolo = y un número) no se recomienda. Solo debe usarse con programas antiguos generados con DIV2.
