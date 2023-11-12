@@ -1,4 +1,4 @@
-# Declaración de librerías
+# Declaración de modulos
 
 `IMPORT nombre de archivo`
 
