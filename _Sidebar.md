@@ -25,7 +25,7 @@
   * [ ![](imagenes/iconos/16/expresion.png) Expresiones aritméticas](expresion)
   * [ ![](imagenes/iconos/16/condicion.png) Condiciones lógicas](condiciones_logicas)
   * [ ![](imagenes/iconos/16/tipo_dato.png) Tipos de datos](tipos_de_datos)
-  * [Constantes predefinidas](constantes_predefinidas)
+  * [ ![](imagenes/iconos/16/constantes_predefinidas.png) Constantes predefinidas](constantes_predefinidas)
   * [Datos globales predefinidos](globales_predefinidos)
   * [Datos locales predefinidos](locales_predefinidos)
   * [Datos variables](variable) 
