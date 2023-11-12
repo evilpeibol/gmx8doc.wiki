@@ -1,4 +1,4 @@
-# [DOC :es: NO OFICIAL](home)
+# :es: [DOC - NO OFICIAL](home)
 
 ![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN v.0.0.5
 
