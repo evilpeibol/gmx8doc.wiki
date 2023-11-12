@@ -1,6 +1,6 @@
-# Sintaxis de un programa
+# Sintaxis de un programa ![](imagenes/iconos/32/idioma-flaticon.png)
 
-## [Opciones de compilación :link:](opciones_de_compilacion)
+## [Opciones de compilación ![](imagenes/iconos/32/compilar-flaticon.png)](opciones_de_compilacion)
 COMPILER_OPTIONS opción_1, opción2;
 
 **Ejemplo:**
@@ -8,7 +8,7 @@ COMPILER_OPTIONS opción_1, opción2;
 COMPILER_OPTIONS _max_process=64,_no_id_check;
 ```
 
-## [Cabecera del programa :link:](program)
+## [Cabecera del programa ![](imagenes/iconos/32/cabecera-flaticon.png)](program)
 program nombre_del_programa;
 
 **Ejemplo:**

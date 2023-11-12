@@ -5,9 +5,9 @@
 * [¿Qué es Gemix Studio?](home)
 * [El origen de Gemix Studio](home)
 
-## [ ![](imagenes/iconos/32/entorno_de_desarrollo.png) Entorno de desarrollo](entorno_desarrollo)
+## [ ![](imagenes/iconos/32/entorno_de_desarrollo-flaticon.png) Entorno de desarrollo](entorno_desarrollo)
 
-## [ ![](imagenes/iconos/32/archivos.png) Tipos de archivos soportados](tipos_archivo_soportados)
+## [ ![](imagenes/iconos/32/archivos-flaticon.png) Tipos de archivos soportados](tipos_archivo_soportados)
 
 ## [ ![](imagenes/iconos/32/idioma-flaticon.png) Sintaxis de un programa](sintaxis)
 
