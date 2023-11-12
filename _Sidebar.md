@@ -14,7 +14,7 @@
   * [Opciones de compilación ![](imagenes/iconos/16/compilacion-flaticon.png) ](opciones_de_compilacion) 
   * [Cabecera del programa ![](imagenes/iconos/16/cabecera-flaticon.png) ](program)
   * [Declaración de librerías](declaracion_de_librerias)
-  * [Declaración de constantes ![](imagenes/iconos/16/global.png) ](constant)
+  * [Declaración de constantes ![](imagenes/iconos/16/constant.png) ](constant)
   * [Declaración de datos globales ![](imagenes/iconos/16/global.png) ](global)
   * [Declaración de datos locales ![](imagenes/iconos/16/local.png) ](local)
   * [Declaración de datos privados ![](imagenes/iconos/16/private.png) ](private)
