@@ -1,4 +1,4 @@
-# Opciones de compilación
+# Opciones de compilación ![](imagenes/iconos/32/compilar-flaticon.png)
 
 Estas opciones modifican la forma en la que Gemix interpreta un programa y el código que genera para él. Normalmente no será necesario especificar ninguna opción.
 
