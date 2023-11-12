@@ -6,7 +6,7 @@ Todos los programas deben comenzar con la palabra reservada [program](program) s
 
 En los nombres y las palabras reservadas no se diferencia entre mayúsculas y minúsculas, por lo que son válidas [PROGRAM, program, Program](program), ...
 
-**Ejemplo:**
+**Ejemplo:** :abcd:
 
 ```javascript
 // -------------------
@@ -19,9 +19,10 @@ PROGRAM nombre_de_mi_juego;
     END
 ```
 
+**NOTA:**
 Hay que tener en cuenta que si se usa [_case_sensitive](case_sensitive) en [COMPILER_OPTIONS](compiler_options), el código anterior no funcionará; en su lugar habrá que emplear el siguiente código, ya que los nombres y palabras reservadas deberán escribirse en minúsculas.
 
-**Ejemplo:**
+**Ejemplo:** :capital_abcd:
 
 ```javascript
 // -------------------
