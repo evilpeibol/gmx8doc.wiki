@@ -18,6 +18,7 @@
   * [ ![](imagenes/iconos/16/global.png) Declaración de datos globales](global)
   * [ ![](imagenes/iconos/16/local.png) Declaración de datos locales](local)
   * [ ![](imagenes/iconos/16/private.png) Declaración de datos privados](private)
+  * [ ![](imagenes/iconos/16/variable.png) Declaración de una variable](variable) 
   * [ ![](imagenes/iconos/16/begin.png) Código principal](codigo_principal)
   * [ ![](imagenes/iconos/16/process.png) Declaración de procesos](process)
   * [ ![](imagenes/iconos/16/function.png) Declaración de funciones](function)
@@ -28,7 +29,6 @@
   * [ ![](imagenes/iconos/16/constantes_predefinidas.png) Constantes predefinidas](constantes_predefinidas)
   * [Datos globales predefinidos](globales_predefinidos)
   * [Datos locales predefinidos](locales_predefinidos)
-  * [Datos variables](variable) 
   * [ ![](imagenes/iconos/16/teclado-flaticon.png) Códigos de teclado](codigos_de_teclado)
 
 * [ ![](imagenes/iconos/16/funcion_fx-flaticon.png) Lista de funciones](funciones)
