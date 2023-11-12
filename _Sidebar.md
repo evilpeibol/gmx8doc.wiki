@@ -11,7 +11,7 @@
 * [Tipos de archivos soportados](tipos_archivo_soportados)
 * [Sintaxis de un programa](sintaxis)
   * [Comentarios en el programa](comentarios)
-  * [Opciones de compilación ![](imagenes/iconos/16/compilacion-flaticon.png) ](opciones_de_compilacion) 
+  * [ ![](imagenes/iconos/16/compilacion-flaticon.png) Opciones de compilación](opciones_de_compilacion) 
   * [Cabecera del programa ![](imagenes/iconos/16/cabecera-flaticon.png) ](program)
   * [Declaración de módulos ![](imagenes/iconos/16/import.png) ](declaracion_de_modulos)
   * [Declaración de constantes ![](imagenes/iconos/16/constant.png) ](constant)
