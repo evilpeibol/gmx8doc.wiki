@@ -27,8 +27,8 @@
   * [ ![](imagenes/iconos/16/condicion.png) Condiciones lógicas](condiciones_logicas)
   * [ ![](imagenes/iconos/16/tipo_dato.png) Tipos de datos](tipos_de_datos)
   * [ ![](imagenes/iconos/16/constantes_predefinidas.png) Constantes predefinidas](constantes_predefinidas)
-  * [Datos globales predefinidos](globales_predefinidos)
-  * [Datos locales predefinidos](locales_predefinidos)
+  * [ ![](imagenes/iconos/16/globales_predefinidos.png) Datos globales predefinidos](globales_predefinidos)
+  * [ ![](imagenes/iconos/16/locales_predefinidos.png) Datos locales predefinidos](locales_predefinidos)
   * [ ![](imagenes/iconos/16/teclado-flaticon.png) Códigos de teclado](codigos_de_teclado)
 
 * [ ![](imagenes/iconos/16/funcion_fx-flaticon.png) Lista de funciones](funciones)
