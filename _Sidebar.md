@@ -29,7 +29,7 @@
   * [Constantes predefinidas](constantes_predefinidas)
   * [Datos globales predefinidos](globales_predefinidos)
   * [Datos locales predefinidos](locales_predefinidos)
-  * [Datos variables ![](imagenes/iconos/16/variable-flaticon.png) ](variable) 
+  * [Datos variables](variable) 
   * [Códigos de teclado ![](imagenes/iconos/16/teclado-flaticon.png) ](codigos_de_teclado)
   * [Modulos](modulos)
 * [Extensiones](extensiones)
