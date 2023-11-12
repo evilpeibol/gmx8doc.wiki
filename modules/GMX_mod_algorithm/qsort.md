@@ -30,9 +30,9 @@ Se requiere únicamente el \<nombre de la estructura\>, el del \<campo que se va
 
 Se puede utilizar como campo índice cualquiera de los datos contenidos en la estructura, bien se trate de un dato numérico, o de una cadena de texto (en cuyo caso se ordenará alfabéticamente).
 
-## Ejemplo
+## Ejemplo :no_entry_sign:
 
-**Nota:** :capital_abcd::no_entry_sign: no usar con [_case_sensitive](case_sensitive) activado
+**Nota:** no usar con [_case_sensitive](case_sensitive) activado
 
 ```javascript copy
 PROGRAM Gemix_ejemplo_qsort;
@@ -52,9 +52,9 @@ PROGRAM Gemix_ejemplo_qsort;
    END
 ```
 
-## Ejemplo
+## Ejemplo :white_check_mark:
 
-**Nota:** :abcd::white_check_mark: Válido para [_case_sensitive](case_sensitive)
+**Nota:** Válido para [_case_sensitive](case_sensitive)
 
 ```copy
 program Gemix_ejemplo_qsort;
