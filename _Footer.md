@@ -1,5 +1,5 @@
 # ![](imagenes/iconos/16/informacion.png) Documentación (NO OFICIAL)
 
-## ![](imagenes/iconos/24/gemix.png) GEMIX STUDIO v0.8
+### ![](imagenes/iconos/24/gemix.png) GEMIX STUDIO v0.8
 
 ### Creada por [**_evilpeibol_**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390), **2023-2024**
