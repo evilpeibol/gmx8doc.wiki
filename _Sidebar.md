@@ -10,8 +10,11 @@
 ## [ ![](imagenes/iconos/32/archivos.png) Tipos de archivos soportados](tipos_archivo_soportados)
 
 ## [ ![](imagenes/iconos/32/idioma-flaticon.png) Sintaxis de un programa](sintaxis)
-* [ ![](imagenes/iconos/16/comentarios.png) Comentarios en el programa](comentarios)
-* [ ![](imagenes/iconos/16/compilacion-flaticon.png) Opciones de compilación](opciones_de_compilacion) 
+
+[ ![](imagenes/iconos/16/comentarios.png) Comentarios en el programa](comentarios)
+
+[ ![](imagenes/iconos/16/compilacion-flaticon.png) Opciones de compilación](opciones_de_compilacion) 
+
 * [ ![](imagenes/iconos/16/cabecera-flaticon.png) Cabecera del programa](program)
 * [ ![](imagenes/iconos/16/import.png) Declaración de módulos](declaracion_de_modulos)
 * [ ![](imagenes/iconos/16/constant.png) Declaración de constantes](constant)
