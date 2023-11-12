@@ -54,7 +54,7 @@ program Gemix_ejemplo_qsort;
 
 ## Ejemplo :capital_abcd:
 
-:no_entry_sign: No usar con [_case_sensitive](case_sensitive) activado :no_entry_sign:
+:no_entry_sign: No usar con [_case_sensitive](case_sensitive) :no_entry_sign:
 
 ```javascript copy
 PROGRAM Gemix_ejemplo_qsort;
