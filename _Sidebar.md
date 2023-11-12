@@ -1,4 +1,4 @@
-# DOCUMENTACIÓN NO OFICIAL
+## DOCUMENTACIÓN NO OFICIAL
 
 ## ![](imagenes/iconos/32/gemix.png) Gemix Studio 0.8
 
