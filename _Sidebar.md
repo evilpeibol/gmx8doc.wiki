@@ -25,7 +25,7 @@
   * [Funciones del lenguaje ![](imagenes/iconos/16/funcion-flaticon.png) ](funciones)
   * [Expresiones aritméticas](expresion)
   * [Condiciones lógicas](condiciones_logicas)
-  * [Tipos de variables ![](imagenes/iconos/16/variable-flaticon.png) ](variables) 
+  * [Datos variables ![](imagenes/iconos/16/variable-flaticon.png) ](variables) 
   * [Tipos de datos](tipos_de_datos)
   * [Constantes predefinidas](constantes_predefinidas)
   * [Datos globales predefinidos](globales_predefinidos)
