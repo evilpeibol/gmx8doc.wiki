@@ -1,5 +1,4 @@
 ## [DOC - NO OFICIAL](home) v.0.0.5
-Creada por ![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390), 2023-2024:copyright:.
 
 ## ![](imagenes/iconos/32/gemix.png) [Gemix Studio v0.8](home)
 
@@ -40,6 +39,10 @@ Creada por ![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**](http://www.
 ### ![](imagenes/iconos/16/copyright-flaticon.png) [Licencias](licencias)
 
 ### ![](imagenes/iconos/16/agradecimientos-flaticon.png) [Agradecimientos](agradecimientos)
+---
+
+Documentación creada por ![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390), 2023-2024:copyright:.
+
 ---
 
 ### [![](imagenes/iconos/16/gemix.png) Foro de Gemix Studio](http://www.gemixstudio.com/forums)
