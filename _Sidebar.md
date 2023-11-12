@@ -44,7 +44,7 @@
 
 ---
 
-DOCUMENTACIÓN - ![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390) 2023-2024:copyright:.
+[![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN - ![](imagenes/iconos/16/evilpeibol.png) **_evilpeibol_**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390) 2023-2024:copyright:.
 
 ---
 
