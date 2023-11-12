@@ -1,7 +1,7 @@
 # Declaración de datos globales
 
 ```javascript
-GLOBAL
+global
     declaración de dato;
 ```
 
@@ -16,12 +16,12 @@ Una declaración de dato [global](global) definirá un único dato que podrá se
 **Ejemplo:**
 
 ```javascript
-PROGRAM ejemplo;
-    GLOBAL
+program ejemplo;
+    global
         puntuación=0;
-    BEGIN
+    begin
         //...
-    END
+    end
 ```
 
 ---
