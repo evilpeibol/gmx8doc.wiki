@@ -11,7 +11,7 @@
 
 ## [ ![](imagenes/iconos/32/sintaxis-flaticon.png) Sintaxis de un programa](sintaxis)
 
-|                                                 |                                                   |
+|                                                                               |                                                     |
 |-------------------------------------------------------------------------------|-----------------------------------------------------|
 | [![](imagenes/iconos/16/comentarios.png)](comentarios)                        | [Comentarios en el programa](comentarios)           |
 | [![](imagenes/iconos/16/compilacion-flaticon.png)](opciones_de_compilacion)   | [Opciones de compilación](opciones_de_compilacion)  | 
