@@ -1,13 +1,13 @@
 ## [DOC - NO OFICIAL](home) v.0.0.5
 
-## ![](imagenes/iconos/32/gemix.png) [Gemix Studio v0.8](home)
+## [ ![](imagenes/iconos/32/gemix.png) Gemix Studio v0.8](home)
 
 * [¿Qué es Gemix Studio?](home)
 * [El origen de Gemix Studio](home)
   
 ## ![](imagenes/iconos/32/idioma-flaticon.png) El lenguaje de Gemix Studio
 
-* [Entorno de desarrollo](entorno_desarrollo)
+* [ ![](imagenes/iconos/32/entorno_de_desarrollo.png) Entorno de desarrollo](entorno_desarrollo)
 * [Tipos de archivos soportados](tipos_archivo_soportados)
 * [Sintaxis de un programa](sintaxis)
   * [ ![](imagenes/iconos/16/comentarios.png) Comentarios en el programa](comentarios)
