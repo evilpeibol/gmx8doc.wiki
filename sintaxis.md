@@ -16,7 +16,7 @@ program nombre_del_programa;
 program mi_juego;
 ```
 
-## [Declaración de librerías :link:](declaracion_de_librerias)
+## [Declaración de módulos :link:](declaracion_de_modulos)
 
 ## [Declaración de constantes :link:](constant)
 
