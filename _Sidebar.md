@@ -9,7 +9,7 @@
 
 ## [ ![](imagenes/iconos/32/archivos-flaticon.png) Tipos de archivos soportados](tipos_archivo_soportados)
 
-## [ ![](imagenes/iconos/32/idioma-flaticon.png) Sintaxis de un programa](sintaxis)
+## [ ![](imagenes/iconos/32/sintaxis-flaticon.png) Sintaxis de un programa](sintaxis)
 
 [ ![](imagenes/iconos/16/comentarios.png) Comentarios en el programa](comentarios)
 
