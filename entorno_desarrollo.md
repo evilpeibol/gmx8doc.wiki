@@ -8,7 +8,7 @@ Es posible obtener extensiones creadas por la comunidad de Gemix Studio, que amp
 
 ## GMXEdit
 
-**GMXEdit** es un [Ide](ide) usado para trabajar con archivos PRG, que contienen código fuente en el leguaje de programación Gemix Studio.
+**GMXEdit** es un [Ide](ide) usado para trabajar con archivos [PRG](prg), que contienen código fuente en el lenguaje de programación Gemix Studio.
 
 NOTA:
 * GMXEdit se encuentra desactualizado para la versión 0.7.5 y 0.8  del compilador de Gemix, sin embargo puede descargar en el foro, otros ides, que cumplen la misma función.
@@ -16,7 +16,7 @@ NOTA:
 
 **Existen dos editores disponibles en el foro.** No son soportados de manera oficial, pero si están recomendados.
  
-Está sugerido que se utilice GemixEditor, por su sencillez;
+Está sugerido que se utilice [GemixEditor](gemix_editor), por su sencillez;
 aunque puede emplear el que más le convenga.
 
 # IDES disponibles
