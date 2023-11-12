@@ -15,7 +15,7 @@
 
 ---
 
-![](imagenes/iconos/32/TYCO.png) [**TYCO**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=56)
+![](imagenes/iconos/32/tyco.png) [**TYCO**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=56)
 
 * Por crear [Gemix Editor](http://www.gemixstudio.com/forums/viewtopic.php?f=137&t=6681&hilit=gemixeditor).
 
