@@ -41,9 +41,9 @@
 ### ![](imagenes/iconos/16/agradecimientos-flaticon.png) [Agradecimientos](agradecimientos)
 ---
 
-\begin{center}
+begin{center}
 Documentación:
-\end{center}
+end{center}
 
 Creada por ![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390)
 
