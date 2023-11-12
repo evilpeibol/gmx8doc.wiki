@@ -2,7 +2,7 @@
 
 # AGRADECIMIENTOS
 
-[**CicTec**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53)
+![](imagenes/iconos/32/gemix.png) [**CicTec**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53)
 
 * Por crear Gemix Studio, gestionar el foro, resolver innumerables dudas, ejemplos y facilitar la documentación necesaria cuando más se necesitaba.
 
