@@ -1,7 +1,7 @@
 # Declaración de datos privados
 
 ```javascript
-PRIVATE
+private
     declaracion_de_dato;
 ```
 
@@ -18,28 +18,28 @@ Típicamente se definen como datos [privados](private) aquellas [variables](vari
 **Ejemplo:**
 
 ```
-PROGRAM mi_juego;
-PRIVATE
+program mi_juego;
+private
     n;
-BEGIN
-    FROM n=0 TO 9;
+begin
+    from n=0 to 9;
         //...
-    END
+    end
     //...
-END
+end
 
-PROCESS mi_proceso()
-PRIVATE
+process mi_proceso()
+private
     id2;
     angle2;
-BEGIN
-    id2=get_id(TYPE mi_proceso);
-    IF (id2<>0)
+begin
+    id2=get_id(type mi_proceso);
+    if (id2<>0)
         angle2=id2.angle;
         //...
-    END
+    end
     //...
-END
+end
 ```
 
 Si un dato declarado como privado necesita consultarse o modificarse desde otro proceso (identificador.dato), entonces se deberá declarar dicho dato como local (dentro de la sección [LOCAL](declaracion_de_locales) del programa); de esta forma, todos los procesos poseerán el dato, pudiendo acceder cada uno a su valor o al valor que tenga dicho dato en otro proceso.
