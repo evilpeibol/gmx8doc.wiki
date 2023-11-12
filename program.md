@@ -1,12 +1,23 @@
 # Cabecera del programa
 
-[program](program) [nombre](nombre);
+`program nombre;`
 
-Todos los programas deben comenzar con la palabra reservada [program](program) seguida del nombre del programa y un símbolo [;](punto_y_coma) (punto y coma). Esta cabecera es obligatoria en todos los programas (antes de la misma únicamente pueden aparecer las [opciones de compilación](opciones_de_compilacion)
+Todos los programas deben comenzar con la palabra reservada [program](program) seguida del [nombre](nombre) y un símbolo [;](punto_y_coma) (punto y coma).
 
-En los nombres y las palabras reservadas no se diferencia entre mayúsculas y minúsculas, por lo que son válidas [PROGRAM, program, Program](program), ...
+Esta cabecera es obligatoria en todos los programas. Antes de la misma, únicamente pueden aparecer las [opciones de compilación](opciones_de_compilacion) `COMPILER_OPTIONS`.
 
-**Ejemplo:** :abcd:
+### Ejemplo:
+```javascript
+COMPILER_OPTIONS _max_process=64,_no_id_check;
+
+program nombre_del_programa;
+```
+
+# Los nombres y las palabras reservadas
+
+Los nombres y las palabras reservadas no diferencian entre mayúsculas y minúsculas, por lo que son válidas [PROGRAM, program, Program](program), ...
+
+### Ejemplo: :capital_abcd:
 
 ```javascript
 // -------------------
@@ -19,10 +30,13 @@ PROGRAM nombre_de_mi_juego;
     END
 ```
 
-**NOTA:**
-Hay que tener en cuenta que si se usa [_case_sensitive](case_sensitive) en [COMPILER_OPTIONS](compiler_options), el código anterior no funcionará; en su lugar habrá que emplear el siguiente código, ya que los nombres y palabras reservadas deberán escribirse en minúsculas.
+# Todo cambia con _case_sensitive
 
-**Ejemplo:** :capital_abcd:
+[COMPILER_OPTIONS](compiler_options) permite hacer cambios en el funcionamiento del compilador, si se usa la opción [_case_sensitive](case_sensitive) el código anterior no funcionará; en su lugar habrá que emplear el siguiente código (ya que los nombres y palabras reservadas si diferenciarán entre mayúsculas y minúsculas.
+
+Con `_case_sensitive` activado **los nombres y palabras reservadas deberán ser escritas siempre en minúscula**.
+
+### Ejemplo: :abcd: :white_check_mark: Válido para [_case_sensitive](case_sensitive) :white_check_mark:
 
 ```javascript
 // -------------------
