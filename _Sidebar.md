@@ -1,4 +1,4 @@
-# [DOC - NO OFICIAL](home)
+<h2 style="color:yellow">DOC - NO OFICIAL</h2>
 
 ![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN v.0.0.5
 
