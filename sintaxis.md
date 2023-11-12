@@ -1,4 +1,4 @@
-# Sintaxis de un programa
+# Sintaxis de un programa ![](imagenes/iconos/32/idioma-flaticon.png)
 
 ## [Opciones de compilación :link:](opciones_de_compilacion)
 COMPILER_OPTIONS opción_1, opción2;
