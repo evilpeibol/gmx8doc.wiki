@@ -1,6 +1,6 @@
-## [DOC - NO OFICIAL](home) 
+## ![](imagenes/iconos/16/informacion.png) [DOC - NO OFICIAL](home) 
 
-![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN v.0.0.5
+DOCUMENTACIÓN v.0.0.5
 
 ## ![](imagenes/iconos/32/gemix.png) [Gemix Studio v0.8](home)
 
