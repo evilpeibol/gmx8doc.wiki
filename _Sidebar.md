@@ -32,7 +32,7 @@
   * [ ![](imagenes/iconos/16/teclado-flaticon.png) Códigos de teclado](codigos_de_teclado)
 
 * [ ![](imagenes/iconos/16/funcion_fx-flaticon.png) Lista de funciones](funciones)
-* [Lista de módulos](modulos)
+* [ ![](imagenes/iconos/16/modules.png) Lista de módulos](modulos)
 * [Extensiones](extensiones)
 
 ### ![](imagenes/iconos/16/definicion-flaticon.png) [Definiciones](definiciones)
