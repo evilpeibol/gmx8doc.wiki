@@ -22,7 +22,7 @@
   * [ ![](imagenes/iconos/16/process.png) Declaración de procesos](process)
   * [ ![](imagenes/iconos/16/function.png) Declaración de funciones](function)
     * [ ![](imagenes/iconos/16/sentencias.png) Sentencias](sentencias)
-  * [ ![](imagenes/iconos/16/funcion_fx-flaticon.png) Funciones del lenguaje](funciones)
+  * [ ![](imagenes/iconos/16/funcion_fx-flaticon.png) Lista de funciones](funciones)
   * [Expresiones aritméticas](expresion)
   * [Condiciones lógicas](condiciones_logicas)
   * [ ![](imagenes/iconos/16/tipo_dato.png) Tipos de datos](tipos_de_datos)
@@ -31,7 +31,7 @@
   * [Datos locales predefinidos](locales_predefinidos)
   * [Datos variables](variable) 
   * [ ![](imagenes/iconos/16/teclado-flaticon.png) Códigos de teclado](codigos_de_teclado)
-  * [Modulos](modulos)
+  * [Lista de módulos](modulos)
 * [Extensiones](extensiones)
 
 ### ![](imagenes/iconos/16/definicion-flaticon.png) [Definiciones](definiciones)
