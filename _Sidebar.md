@@ -13,7 +13,7 @@
   * [Comentarios en el programa](comentarios)
   * [Opciones de compilación ![](imagenes/iconos/16/compilacion-flaticon.png) ](opciones_de_compilacion) 
   * [Cabecera del programa ![](imagenes/iconos/16/cabecera-flaticon.png) ](program)
-  * [Declaración de librerías ![](imagenes/iconos/16/import.png) ](declaracion_de_librerias)
+  * [Declaración de módulos o librerías ![](imagenes/iconos/16/import.png) ](declaracion_de_librerias)
   * [Declaración de constantes ![](imagenes/iconos/16/constant.png) ](constant)
   * [Declaración de datos globales ![](imagenes/iconos/16/global.png) ](global)
   * [Declaración de datos locales ![](imagenes/iconos/16/local.png) ](local)
