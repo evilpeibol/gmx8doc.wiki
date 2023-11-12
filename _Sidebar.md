@@ -21,7 +21,7 @@
   * [Código principal ![](imagenes/iconos/16/begin.png) ](codigo_principal)
     * [Declaración de procesos ![](imagenes/iconos/16/process.png) ](process)
     * [Declaración de funciones ![](imagenes/iconos/16/function.png) ](function)
-  * [Sentencias](sentencias)
+  * [Sentencias ![](imagenes/iconos/16/sentencias.png) ](sentencias)
   * [Funciones del lenguaje ![](imagenes/iconos/16/funcion_fx-flaticon.png) ](funciones)
   * [Expresiones aritméticas](expresion)
   * [Condiciones lógicas](condiciones_logicas)
