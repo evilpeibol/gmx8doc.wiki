@@ -30,7 +30,7 @@
   * [Constantes predefinidas](constantes_predefinidas)
   * [Datos globales predefinidos](globales_predefinidos)
   * [Datos locales predefinidos](locales_predefinidos)
-  * [Códigos de teclado](codigos_de_teclado)
+  * [Códigos de teclado ![](imagenes/iconos/16/teclado-flaticon.png) ](codigos_de_teclado)
   * [Modulos](modulos)
 * [Extensiones](extensiones)
 
