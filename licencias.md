@@ -1,7 +1,7 @@
 ![GEMIX LOGO](imagenes/logos/gemix_logo.png)
 
 ---
-![](imagenes/iconos/24/gemix.png) **Gemix Studio v0.7.5**. Aún no están disponibles las licencias para Gemix Studio v0.8.
+![](imagenes/iconos/24/gemix.png) **Gemix Studio v0.7.5** - Aún no están disponibles las licencias para Gemix Studio v0.8.
 
 ---
 
