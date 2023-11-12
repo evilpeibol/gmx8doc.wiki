@@ -30,28 +30,6 @@ Se requiere únicamente el \<nombre de la estructura\>, el del \<campo que se va
 
 Se puede utilizar como campo índice cualquiera de los datos contenidos en la estructura, bien se trate de un dato numérico, o de una cadena de texto (en cuyo caso se ordenará alfabéticamente).
 
-## Ejemplo :capital_abcd:
-
-:no_entry_sign: No usar con [_case_sensitive](case_sensitive) activado :no_entry_sign:
-
-```javascript copy
-PROGRAM Gemix_ejemplo_qsort;
-   GLOBAL
-      STRUCT miestructura[9];
-         STRING nombre[32];
-         puntos;
-         x,y;
-      END
-   BEGIN 
-      // Ordena los registros de
-      // miestructura, de forma que
-      // se sitúen los de mayor
-      // puntuación al principio.
-      
-      qsort(miestructura,puntos,1);
-   END
-```
-
 ## Ejemplo :abcd:
 
 :white_check_mark: Válido para [_case_sensitive](case_sensitive) :white_check_mark:
@@ -72,6 +50,28 @@ program Gemix_ejemplo_qsort;
       
       qsort(miestructura,puntos,1);
    end
+```
+
+## Ejemplo :capital_abcd:
+
+:no_entry_sign: No usar con [_case_sensitive](case_sensitive) activado :no_entry_sign:
+
+```javascript copy
+PROGRAM Gemix_ejemplo_qsort;
+   GLOBAL
+      STRUCT miestructura[9];
+         STRING nombre[32];
+         puntos;
+         x,y;
+      END
+   BEGIN 
+      // Ordena los registros de
+      // miestructura, de forma que
+      // se sitúen los de mayor
+      // puntuación al principio.
+      
+      qsort(miestructura,puntos,1);
+   END
 ```
 
 Este ejemplo muestra la utilización de la función qsort() para ordenar una estructura, que puede representar cualquier tipo de objeto dentro de un programa. Sobrescribe la estructura usando los elementos ordenados.
