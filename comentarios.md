@@ -17,13 +17,13 @@ Hay dos tipos de comentarios:
     realizar aclaraciones sobre el programa
 */
 
-PROGRAM ejemplo_comentarios; 
+program ejemplo_comentarios; 
 
 // Comentario de una línea.
 
-    BEGIN           // Comienza el programa principal.
-        FRAME;      // Actualiza imágenes en pantalla.
-    END             // Termina el programa principal.
+    begin           // Comienza el programa principal.
+        frame;      // Actualiza imágenes en pantalla.
+    end             // Termina el programa principal.
 ```
 
 Todos los textos incluidos en un comentario son ignorados por el compilador. Se pueden poner tantos comentarios en un programa como sean necesarios y en cualquier punto del programa.
