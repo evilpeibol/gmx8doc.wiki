@@ -22,7 +22,7 @@
   * [ ![](imagenes/iconos/16/process.png) Declaración de procesos](process)
   * [ ![](imagenes/iconos/16/function.png) Declaración de funciones](function)
   * [ ![](imagenes/iconos/16/sentencias.png) Sentencias](sentencias)
-  * [Expresiones aritméticas](expresion)
+  * [ ![](imagenes/iconos/16/expresion.png) Expresiones aritméticas](expresion)
   * [Condiciones lógicas](condiciones_logicas)
   * [ ![](imagenes/iconos/16/tipo_dato.png) Tipos de datos](tipos_de_datos)
   * [Constantes predefinidas](constantes_predefinidas)
