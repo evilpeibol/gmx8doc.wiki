@@ -8,7 +8,7 @@
 
 ---
 
-[**SimulatorOne**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=1040)
+![](imagenes/iconos/32/simulatorone.png) [**SimulatorOne**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=1040)
 
 * Por terminar de adaptar Notepad++ a Gemix: [Notepad++ Gemix:ToolsB7.5,Core B7.5update3,Docs](https://www.mediafire.com/file/3zcdc22efdibawe/GS-7.5u3%252BNotp%252BDocs%252BPhoton%252BHiper3D%252BLogo%252BFullTests%252BTools__SimulatorOne_Alicia.rar/file), y reunir los documentos y tools en un solo lugar para hacerlo todo funcional.
 * Por documentar Gemix Modules ver 0.6.5.2.
@@ -21,11 +21,11 @@
 
 ---
   
-[**GINO**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=54)
+![](imagenes/iconos/32/gino.png) [**GINO**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=54)
 
 * Por crear GemixStudio.FntGenerator, se puede encontrar en el interior del paquete: [Gemix Studio Tools BETA 7.5 Win32](http://www.gemixstudio.com/space/gemixstudiobetas/final/GemixStudioBetaTools7.5_WIN32.zip).
 
-[**necro_vampire**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=77)
+![](imagenes/iconos/32/necrovampire.png) [**necro_vampire**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=77)
 
 * Por colaborar en la documentación y solventar muchas dudas.
 
