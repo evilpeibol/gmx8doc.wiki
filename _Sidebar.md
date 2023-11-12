@@ -18,7 +18,7 @@
   * [Declaración de datos globales ![](imagenes/iconos/16/global.png) ](global)
   * [Declaración de datos locales ![](imagenes/iconos/16/local.png) ](local)
   * [Declaración de datos privados ![](imagenes/iconos/16/private.png) ](private)
-  * [Código principal](codigo_principal)
+  * [Código principal ![](imagenes/iconos/16/begin.png) ](codigo_principal)
     * [Declaración de procesos ![](imagenes/iconos/16/process.png) ](process)
     * [Declaración de funciones ![](imagenes/iconos/16/function.png) ](function)
   * [Sentencias](sentencias)
