@@ -4,11 +4,11 @@
 
 Todos los programas deben comenzar con la palabra reservada [program](program) seguida del [nombre](nombre) y un símbolo [;](punto_y_coma) (punto y coma).
 
-Esta cabecera es obligatoria en todos los programas. Antes de la misma, únicamente pueden aparecer las [opciones de compilación](opciones_de_compilacion) `COMPILER_OPTIONS`.
+Esta cabecera es obligatoria en todos los programas. Antes de la misma, únicamente pueden aparecer las [opciones de compilación](opciones_de_compilacion) `compiler_options`.
 
 ### Ejemplo:
 ```javascript
-COMPILER_OPTIONS _max_process=64,_no_id_check;
+compiler_options _max_process=64,_no_id_check;
 
 program nombre_del_programa;
 ```
@@ -32,7 +32,7 @@ PROGRAM nombre_de_mi_juego;
 
 # Todo cambia con _case_sensitive
 
-[COMPILER_OPTIONS](compiler_options) permite hacer cambios en el funcionamiento del compilador, si se usa la opción [_case_sensitive](case_sensitive) el código anterior no funcionará; en su lugar habrá que emplear el siguiente código (ya que los nombres y palabras reservadas si diferenciarán entre mayúsculas y minúsculas.
+[compiler_options](compiler_options) permite hacer cambios en el funcionamiento del compilador, si se usa la opción [_case_sensitive](case_sensitive) el código anterior no funcionará; en su lugar habrá que emplear el siguiente código (ya que los nombres y palabras reservadas si diferenciarán entre mayúsculas y minúsculas.
 
 Con `_case_sensitive` activado **los nombres y palabras reservadas deberán ser escritas siempre en minúscula**.
 
