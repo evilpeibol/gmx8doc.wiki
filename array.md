@@ -4,7 +4,7 @@ Un array es una manera de poder guardar datos del mismo tipo o clase (Enteros, c
 
 # Declaración de una tabla
 
-[tipo](tipos_de_datos) [nombre](nombre) [constante](constante)
+[tipo](tipos_de_datos) [nombre](nombre) [[constante]](constante)
 
 (o bien, si se quiere inicializar la tabla)
 
