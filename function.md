@@ -49,7 +49,7 @@ Las sentencias que aparecen entre las palabras [begin](begin) y [end](end) del p
 
 En el programa principal, puede ser muy útil llamar a bloques [function](function). Ya que de esta forma será detenido el programa principal mientras se ejecuta la parte que controla dicha función.
 
-Por ejemplo, la secuencia de presentación podría hacerse en una función, el menú de opciones en otra, etc. Además, se recuerda que las funciones pueden al finalizar, devolver siempre un valor con [return](return)(expresión), lo cual puede ser también útil para que, por ejemplo el menú, devuelva el número de opción que ha sido seleccionada.
+Por ejemplo, la secuencia de presentación podría hacerse en una función, el menú de opciones en otra, etc. Además, se recuerda que las funciones pueden al finalizar, devolver siempre un valor con [return](return)([expresión](expresion), lo cual puede ser también útil para que, por ejemplo el menú, devuelva el número de opción que ha sido seleccionada.
 
 **Nota:** Que finalice la ejecución del código principal no implica que finalice la ejecución del programa, pues ésta continuará si quedan procesos vivos; si se quiere forzar la terminación del programa cuando finalice este código, se puede utilizar, por ejemplo, la función [let_me_alone()](let_me_alone) justo antes del [end](end) del [código principal](codigo_principal), o bien la función [exit()](exit) (en cualquier punto del programa).
 
