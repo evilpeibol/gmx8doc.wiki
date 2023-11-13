@@ -6,7 +6,7 @@ Un array (o tabla) es una manera de poder guardar datos del mismo tipo o clase (
 
 [tipo](tipos_de_datos) [nombre](nombre) [[constante]](constante)
 
-## Si se quiere inicializar la tabla
+## Si se quiere inicializar el array
 
 [tipo](tipos_de_datos) [nombre](nombre) [[constante]](constante) = lista de constantes
 
