@@ -19,11 +19,11 @@ Esta sección debe comenzar obligatoriamente con la palabra reservada [const](co
 
 ```javascript
 program ejemplo;
-    const
-        máximo_vidas=3;
-    begin
-        //...
-    end
+const
+   máximo_vidas=3;
+begin
+   //...
+end
 ```
 
 Una vez que se ha asignado un valor a una constante no podrá ser modificada en el programa más adelante.
