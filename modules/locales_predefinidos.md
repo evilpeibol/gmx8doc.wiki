@@ -2,7 +2,7 @@
 
 A continuación se describe cada uno de los datos locales predefinidos de DIV2
 
-**STRUCT** reserved - Parámetros internos de los procesos
+**struct** reserved - Parámetros internos de los procesos
 
 **angle** - ángulo del gráfico del proceso
 
