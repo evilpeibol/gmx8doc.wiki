@@ -25,9 +25,9 @@ Los nombres y las palabras reservadas no diferencian entre mayúsculas y minúsc
 // -------------------
 
 PROGRAM nombre_de_mi_juego;
-    BEGIN
-        //...
-    END
+BEGIN
+   //...
+END
 ```
 
 # Todo cambia con _case_sensitive
@@ -44,7 +44,7 @@ Con `_case_sensitive` activado **los nombres y palabras reservadas deberán ser 
 // -------------------
 
 program nombre_de_mi_juego;
-    begin
-        //...
-    end
+begin
+   //...
+end
 ```
