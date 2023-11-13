@@ -30,7 +30,7 @@ La palabra reservada [int](int) puede omitirse, ya que todos los datos serán de
 
 `int a=0,b;` - Dos variables tipo [int](int), inicializadas a 0.
 
-`word conta=10;` - Variable tipo [wors](word), inicializada a 10.
+`word conta=10;` - Variable tipo [word](word), inicializada a 10.
 
 `byte b1,b2=32;` - Variables tipo [byte](byte), b1 a 0 y b2 a 32.
 
