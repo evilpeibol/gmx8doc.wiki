@@ -14,7 +14,7 @@ En general, cualquier [expresión](expresion) es válida como condición. En el 
 ```javascript
 program ejemplo;
 begin
-    if (20*2+1)
+    if(20*2+1)
         x=x+1;
     end
 end
@@ -26,7 +26,7 @@ Todos los [códigos identificadores](id) de procesos son números impares, es de
 
 ```javascript
   id2=get_id(type disparo);
-  while (id2)
+  while(id2)
       id2.size=id2.size-1;
       id2=get_id(type disparo);
   end
