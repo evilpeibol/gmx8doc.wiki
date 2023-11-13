@@ -11,7 +11,7 @@ La sección debe comenzar obligatoriamente con la palabra reservada [local](loca
 
 En general, se declaran como datos locales todos aquellos que se consideren informaciones importantes de los procesos, o sea, aquellos que pueda interesar consultar o modificar desde otros [procesos](process).
 
-Un ejemplo puede ser la energía que le queda a un proceso (puede ser una nave, un disparo, el protagonista, etc.); esta información podría almacenarse en la variable local energía de modo que cualquier proceso pudiera acceder o modificar la energía de los demás (por ejemplo, cuando [colisionara](collision) con ellos les podría quitar energía).
+Un ejemplo puede ser la energía que le queda a un proceso (puede ser una nave, un disparo, el protagonista, etc.); esta información podría almacenarse en la variable local energía de modo que cualquier proceso pudiera acceder o modificar la energía de los demás (por ejemplo, cuando colisionara con ellos les podría quitar energía).
 
 **Ejemplo:**
 
@@ -24,7 +24,7 @@ program ejemplo;
     end
 ```
 
-Si un dato declarado como [local](local) va a utilizarse únicamente dentro de un [proceso](process), entonces se puede definir como un dato privado (dentro de la sección [private](declaracion_de_datos_privados) de dicho [proceso](process)).
+Si un dato declarado como [local](local) va a utilizarse únicamente dentro de un proceso, entonces se puede definir como un dato privado (dentro de la sección [private](declaracion_de_datos_privados) de dicho [proceso](process)).
 
 ---
 
