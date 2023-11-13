@@ -185,7 +185,7 @@ Usar siempre conversiones de [enteros](int) a [strings](string).
 
 `gmxgraphics_modern`
 
-# Cómo usar COMPILER_OPTIONS
+# Cómo usar compiler_options
 
 Para utilizar estas opciones, por ejemplo, se podría comenzar un programa con la siguiente sentencia:
 
