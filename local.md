@@ -24,7 +24,7 @@ program ejemplo;
     end
 ```
 
-Si un dato declarado como [local](local) va a utilizarse únicamente dentro de un proceso, entonces se puede definir como un dato privado (dentro de la sección [private](declaracion_de_datos_privados) de dicho [proceso](process)).
+Si un dato declarado como [local](local) va a utilizarse únicamente dentro de un proceso, entonces se puede definir como un dato privado (dentro de la sección [private](declaracion_de_datos_privados) de dicho proceso).
 
 ---
 
