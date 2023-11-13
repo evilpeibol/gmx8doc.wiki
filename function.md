@@ -1,6 +1,6 @@
 # Los bloques function
 
-Los bloques [function](function) se comportan de forma análoga a las funciones de otros lenguajes de programación, se ejecutan de forma secuencial (y no en paralelo como los bloques [process](process), no retornando hasta que no han terminado.
+Los bloques function se comportan de forma análoga a las funciones de otros lenguajes de programación, se ejecutan de forma secuencial (y no en paralelo como los bloques [process](process), no retornando hasta que no han terminado.
 
 ```javascript
 function nombre(parámetros)
@@ -47,7 +47,7 @@ Claro que, al programar de esta forma, se debería crear (normalmente en una [es
 
 Las sentencias que aparecen entre las palabras [begin](begin) y [end](end) del programa principal (tras las declaraciones de datos), controlan el proceso principal del programa. Este es el encargado de inicializar el programa, realizar las presentaciones, controlar los bucles de menú, los bucles de juego (creando los procesos necesarios), y finalizar el programa.
 
-En el programa principal, puede ser muy útil llamar a bloques [function](function). Ya que de esta forma será detenido el programa principal mientras se ejecuta la parte que controla dicha función.
+En el programa principal, puede ser muy útil llamar a bloques function. Ya que de esta forma será detenido el programa principal mientras se ejecuta la parte que controla dicha función.
 
 Por ejemplo, la secuencia de presentación podría hacerse en una función, el menú de opciones en otra, etc. Además, se recuerda que las funciones pueden al finalizar, devolver siempre un valor con [return](return)([expresión](expresion), lo cual puede ser también útil para que, por ejemplo el menú, devuelva el número de opción que ha sido seleccionada.
 
