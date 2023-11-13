@@ -214,31 +214,31 @@ Resulta indiferente utilizar estas constantes o los valores numéricos que repre
 **Programa ejemplo:**
 
 ```javascript copy
-PROGRAM ejemplo_codigo_teclado;
-    GLOBAL
+program ejemplo_codigos_teclado;
+    global
         teclas[128];
-    BEGIN
+    begin
         write(0, 0, 0, 0, "Códigos de las teclas pulsadas, según key()");
-        FROM x=0 TO 127;
-            write_int(0, (x%16)*20, (x/16)*10+20, 0, OFFSET teclas[x]);
-        END
+        from x=0 TO 127;
+            write_int(0, (x%16)*20, (x/16)*10+20, 0, offset teclas[x]);
+        end
         write(0, 0, 160, 0, "Código de la última tecla pulsada (scan_code):");
-        write_int(0, 320, 160, 2, OFFSET scan_code);
+        write_int(0, 320, 160, 2, offset scan_code);
         write(0, 0, 180, 0, "Código ASCII de la última tecla (ascii):");
-        write_int(0, 320, 180, 2, OFFSET ascii);
+        write_int(0, 320, 180, 2, offset ascii);
         write(0, 0, 190, 0, "Estado de las teclas especiales (shift_status):");
-        write_int(0, 320, 190, 2, OFFSET shift_status);
-        LOOP
-            FROM x=1 TO 127;
-                IF (key(x))
+        write_int(0, 320, 190, 2, offset shift_status);
+        loop
+            from x=1 TO 127;
+                if (key(x))
                     teclas[x]=x;
-                ELSE
+                else
                     teclas[x]=0;
-                END
-            END
-            FRAME;
-        END
-    END
+                end
+            end
+            frame;
+        end
+    end
 ```
 
 Este programa se puede utilizar para averiguar el código que tiene alguna tecla en concreto.
