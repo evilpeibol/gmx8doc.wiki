@@ -8,7 +8,7 @@ private
    dato_privado;
 begin
    sentencia;
-    ...
+    // ...
 end
 ```
 
