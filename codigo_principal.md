@@ -21,7 +21,7 @@ program ejemplo_codigo_principal;
         set_mode(m640x480);  // Modo de video.
         set_fps(24, 4);      // Refresco pantalla.
         // ...               // Carga ficheros...
-        repear               // Inicio bucle principal.   
+        repeat               // Inicio bucle principal.   
             opcion=0;        // Control del menú de opciones.
             // Inicia el menú de opciones.
             repeat 
@@ -36,7 +36,7 @@ program ejemplo_codigo_principal;
                 // ... Bucle de control del juego.
                 // ... Espera a que finalice.
             end
-         until (opcion==2);   // Final del bucle principal.
+        until (opcion==2);   // Final del bucle principal.
         let_me_alone();     // Finaliza todos los procesos.
     end                     // Final del código principal.
 // ...                  //
