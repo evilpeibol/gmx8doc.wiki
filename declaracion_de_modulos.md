@@ -8,7 +8,7 @@ Los módulos deben distribuirse con dos archivos:
 
 1. El propio módulo: con extensión [dll](dll) en Windows o [so](so) en Linux.
 
-2. Archivo de texto [txt](txt) con el mismo nombre, en su interior la explicación del propósito y funcionamiento del módulo. Deben venir explicadas todas las funciones proporcionadas, el proceso de instalación y utilización del módulo.
+2. Archivo de texto [txt](txt) con el mismo nombre, y en su interior la explicación del propósito y funcionamiento del módulo. Deben venir explicadas todas las funciones proporcionadas: como el proceso de instalación y utilización del módulo.
 
 Desde el lenguaje se deben importar las librerías o módulos poniendo la palabra reservada [import](import) tras la cabecera del programa, seguida de la ruta de acceso al archivo ([dll](dll) en Windows, [so](so) en Linux).
 
