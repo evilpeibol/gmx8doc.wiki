@@ -21,7 +21,7 @@ Estas expresiones serán evaluadas cuando se ejecute la sentencia que las contie
 - [Variables](variable), [tablas](array) o [estructuras](struct) de cualquier tipo.
 - Cualquier tipo de [función](function) o [proceso](process).
 - [Código identificador](id) del proceso.
-- Tipo de proceso (type [nombre](nombre)).
+- Tipo de proceso ([type](type) [nombre](nombre)).
 
 ### Operadores para utilizar en una expresión
 
@@ -31,29 +31,29 @@ Estas expresiones serán evaluadas cuando se ejecute la sentencia que las contie
 | -        |          | Resta (o negación de signo) |
 | \*       |          | Multiplicación |
 | /        |          | División |
-| MOD      | %        | Módulo |
+| mod      | %        | Módulo |
 | \<\<     |          | Rotación a la derecha |
 | >>       |          | Rotación a la izquierda |
-| NOT      | !        | Negación binaria y lógica |
-| AND      | &        | AND binario |
-| AND AND  | &&       | AND lógico |
-| OR       | \|       | OR binario |
-| OR OR    | \|\|     | OR lógico |
-| XOR OR   | ^^       | exclusivo |
+| not      | !        | Negación binaria y lógica |
+| and      | &        | And binario |
+| and and  | &&       | And lógico |
+| or       | \|       | Or binario |
+| or or    | \|\|     | Or lógico |
+| xor or   | ^^       | Exclusivo |
 | ==       |          | Comparación |
 | <>       | !=       | Distinto |
 | >        |          | Mayor |
 | >=       | =>       | Mayor o igual |
 | <        |          | Menor |
 | <=       | =<       | Menor o igual |
-| OFFSET   | &        | Dirección o desplazamiento |
+| offset   | &        | Dirección o desplazamiento |
 | ++       |          | Operador de incremento |
 | --       |          | Operador de decremento |
 | ^        | *        | Operador de indirección |
 | ^        | [ ]      | Operador de indirección |
 | ( )      |          | Paréntesis |
 
-Pulse sobre "Evaluación de una expresión" para ver el orden en el que son realizados los cálculos dentro de una expresión y cuándo deben usarse los paréntesis.
+Pulse sobre [Evaluación de una expresión](expresion) para ver el orden en el que son realizados los cálculos dentro de una expresión y cuándo deben usarse los paréntesis.
 
 ### Algunos ejemplos de expresiones válidas
 
