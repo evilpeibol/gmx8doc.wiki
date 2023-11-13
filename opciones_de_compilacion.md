@@ -94,16 +94,21 @@ No comprobar la validez de un código identificador. El compilador también gene
 
 ## _no_pointer_check
 
+`_no_pointer_check`
+
 No comprobar los accesos a punteros. Deshabilitar las comprobaciones de accesos a memoria con punteros. Incluyendo esta opción no se generará código para proteger estos accesos de lectura o escritura a memoria.
  
 ## _no_fobject_check
+
+`_no_fobject_check`
 
 No comprobar la validez de un objeto.
 
 ## _no_int_to_char_conversions
 
-No convertir los números enteros a caracteres.
+`_no_int_to_char_conversions`
 
+No convertir los números enteros a caracteres.
 
 ## _no_null_check
 
@@ -119,9 +124,9 @@ Usar [matrices](array) como se emplean en lenguaje C.
 
 ## _use_cstyle_conditions
 
-Usar condicionales como se emplean en lenguaje C.
-
 `_use_cstyle_conditions`
+
+Usar condicionales como se emplean en lenguaje C.
 
 ## _use_cstyle_operators
 
