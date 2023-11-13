@@ -7,7 +7,7 @@ Las condiciones son [expresiones](expresion) que normalmente son como las siguie
   * y==0 OR (x>=100 and x<=200)
 
 
-En general, cualquier [expresión](expresion) es válida como condición. En el lenguaje se interpretan todas las [expresiones](expresion) **impares** como ciertas y todas las **pares** como falsas.
+En general, cualquier [expresión](expresion) es válida como condición. En el lenguaje se interpretan todas las expresiones **impares** como ciertas y todas las **pares** como falsas.
 
 **Ejemplo:**
 
