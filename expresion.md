@@ -7,7 +7,7 @@ Los lenguajes de programación usan los mismos conceptos de las operaciones mate
 
 Algunos elementos que pueden formar parte de una expresión son: valores literales como (2, "hola", 5.7), variables, constantes, operadores y llamadas a funciones.
 
-Una expresión se entiende, básicamente, como una fórmula matemática que involucre a uno o más operandos (x, 2, id, ...) por medio de diversos operadores (\*, AND, >>, ...); algunos ejemplos de expresiones serían: 2, 2+3 o (x\*4)/-3.
+Una expresión se entiende, básicamente, como una fórmula matemática que involucre a uno o más operandos (x, 2, id, ...) por medio de diversos operadores (\*, and, >>, ...); algunos ejemplos de expresiones serían: 2, 2+3 o (x\*4)/-3.
 
 Como valores se pueden utilizar únicamente números enteros dentro del rango (min_int ... max_int) y el resultado de la expresión siempre quedará truncado dentro de este rango.
 
