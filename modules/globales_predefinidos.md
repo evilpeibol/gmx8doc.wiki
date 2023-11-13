@@ -2,25 +2,25 @@
 
 A continuación se describe cada uno de los datos globales predefinidos en DIV2
 
-[STRUCT dirinfo]() - Lista de archivos de un directorio
+[struct dirinfo]() - Lista de archivos de un directorio
 
-[STRUCT fileinfo]() - Información sobre un archivo
+[struct fileinfo]() - Información sobre un archivo
 
-[STRUCT joy]() - Parámetros del joystick
+[struct joy]() - Parámetros del joystick
 
-[STRUCT m7[9]]() - Control de las ventanas de modo 7
+[struct m7[9]]() - Control de las ventanas de modo 7
 
-[STRUCT m8[9]]() - Control de las ventanas de modo 8
+[struct m8[9]]() - Control de las ventanas de modo 8
 
-[STRUCT mouse]() - Parámetros del ratón
+[struct mouse]() - Parámetros del ratón
 
-[STRUCT net]() - Parámetros del hardware de red
+[struct net]() - Parámetros del hardware de red
 
-[STRUCT scroll[9]]() - Control de las ventanas de scroll
+[struct scroll[9]]() - Control de las ventanas de scroll
 
-[STRUCT setup]() - Control de la tarjeta de sonido
+[struct setup]() - Control de la tarjeta de sonido
 
-[STRUCT video_modes[31]]() - Modos de vídeo disponibles
+[struct video_modes[31]]() - Modos de vídeo disponibles
 
 [argc]() - Número de argumentos
 
