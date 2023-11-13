@@ -28,7 +28,7 @@
 | [**Declaración de funciones**](function)                | [![](imagenes/iconos/16/function.png)](function)                              |
 | [**Expresiones aritméticas**](expresion)                | [![](imagenes/iconos/16/expresion.png)](expresion)                            |
 | [**Condiciones lógicas**](condiciones_logicas)          | [![](imagenes/iconos/16/condicion.png)](condiciones_logicas)                  |
-| [Tipos de datos](tipos_de_datos)                    | [![](imagenes/iconos/16/tipo_dato.png)](tipos_de_datos)                       |
+| [**Tipos de datos**](tipos_de_datos)                    | [![](imagenes/iconos/16/tipo_dato.png)](tipos_de_datos)                       |
 | [**Constantes predefinidas**](constantes_predefinidas)  | [![](imagenes/iconos/16/constantes_predefinidas.png)](constantes_predefinidas)|
 | [**Datos globales predefinidos**](globales_predefinidos)| [![](imagenes/iconos/16/globales_predefinidos.png)](globales_predefinidos)    |
 | [**Datos locales predefinidos**](locales_predefinidos)  | [![](imagenes/iconos/16/locales_predefinidos.png)](locales_predefinidos)      |
