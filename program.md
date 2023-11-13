@@ -36,7 +36,9 @@ END
 
 Con `_case_sensitive` activado **los nombres y palabras reservadas deberán ser escritas siempre en minúscula**.
 
-### Ejemplo: :abcd: :white_check_mark: Válido para [_case_sensitive](case_sensitive) :white_check_mark:
+### Ejemplo: :abcd:
+
+:white_check_mark: Válido para [_case_sensitive](case_sensitive) :white_check_mark:
 
 ```javascript
 // -------------------
