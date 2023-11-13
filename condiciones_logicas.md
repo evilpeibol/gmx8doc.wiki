@@ -32,7 +32,7 @@ Todos los [códigos identificadores](id) de procesos son números impares, es de
   end
 ```
 
-En la condición (id2) se comprueba si la función [get_id()](get_id) ha devuelto un [código identificador](id), pues éste será siempre un número impar y la condición será evaluada como cierta (si [get_id()](get_id)(get_id) no encuentra (más) identificadores de procesos "tipo disparo", entonces devolverá 0 (que es un número par) interpretándose la condición como falsa, y terminando la sentencia [while](while).
+En la condición (id2) se comprueba si la función [get_id()](get_id) ha devuelto un [código identificador](id), pues éste será siempre un número impar y la condición será evaluada como cierta (si [get_id()](get_id) no encuentra (más) identificadores de procesos "tipo disparo", entonces devolverá 0 (que es un número par) interpretándose la condición como falsa, y terminando la sentencia [while](while).
 
 Las sentencias anteriores decrementarían la variable [size](size) (tamaño) de todos los procesos de tipo disparo que hubiera en el programa.
 
