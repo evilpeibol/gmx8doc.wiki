@@ -1,8 +1,8 @@
 # Array
 
-Un array es una manera de poder guardar datos del mismo tipo o clase (Enteros, carácteres, booleanos, etc.). Es posible el acceso a cada elemento de un array a través de un número entero que se denomina índice (pueden existir 2 o más índices según la dimensionalidad del array).
+Un array (o tabla) es una manera de poder guardar datos del mismo tipo o clase (Enteros, carácteres, booleanos, etc.). Es posible el acceso a cada elemento de un array a través de un número entero que se denomina índice (pueden existir 2 o más índices según la dimensionalidad del array).
 
-# Declaración de una tabla
+## Declaración de una tabla
 
 [tipo](tipos_de_datos) [nombre](nombre) [[constante]](constante)
 
