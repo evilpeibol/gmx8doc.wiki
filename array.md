@@ -12,7 +12,7 @@ Un array es una manera de poder guardar datos del mismo tipo o clase (Enteros, c
 
 (o bien, si se inicializar sin definir su longitud)
 
-tipo](tipos_de_datos) [nombre](nombre) [ ] = lista de constantes
+[tipo](tipos_de_datos) [nombre](nombre) [ ] = lista de constantes
 
 También se pueden declarar tablas de varios tipos y en cualquier sección ([global](global), [local](local) o [private](private)). Para declarar una tabla debe indicarse el tipo ([int](int), [word](word), [byte](byte) o [string](string)) el nombre, la longitud entre corchetes ((símbolos [ ])) y, en caso de quererse inicializar, un símbolo de asignación ([=](asaignacion)) precediendo a la lista de constantes.
 
