@@ -17,11 +17,11 @@ Un ejemplo puede ser la energía que le queda a un proceso (puede ser una nave, 
 
 ```javascript
 program ejemplo;
-    local
-        energía=0;
-    begin
-        //...
-    end
+local
+   energía=0;
+begin
+   //...
+end
 ```
 
 Si un dato declarado como [local](local) va a utilizarse únicamente dentro de un proceso, entonces se puede definir como un dato privado (dentro de la sección [private](declaracion_de_datos_privados) de dicho proceso).
