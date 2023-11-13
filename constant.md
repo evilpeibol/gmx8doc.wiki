@@ -26,7 +26,6 @@ program ejemplo;
     end
 ```
 
-
 Una vez que se ha asignado un valor a una constante no podrá ser modificada en el programa más adelante.
 
 ---
