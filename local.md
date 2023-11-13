@@ -5,9 +5,9 @@ local
     declaración_de_dato;
 ```
 
-Esta sección de los programas es opcional, ya que es donde se declaran los datos de ámbito local, es decir, los datos que tendrán todos los procesos del programa, cada uno con sus propios valores ([como las variables locales predefinidas](variables_locales_predefinidas) [x](x) e [y](y) determinan las coordenadas de todos los procesos).
+Esta sección de los programas es opcional, ya que es donde se declaran los datos de ámbito local, es decir, los datos que tendrán todos los procesos del programa, cada uno con sus propios valores (como las [variables locales predefinidas](variables_locales_predefinidas) [x](x) e [y](y) determinan las coordenadas de todos los procesos).
 
-La sección debe comenzar obligatoriamente con la palabra reservada [LOCAL](local) seguida de una serie de [declaraciones de datos](declaraciones_de_datos) terminadas con un símbolo [;](punto_y_coma) (punto y coma).
+La sección debe comenzar obligatoriamente con la palabra reservada [local](local) seguida de una serie de [declaraciones de datos](declaraciones_de_datos) terminadas con un símbolo [;](punto_y_coma) (punto y coma).
 
 En general, se declaran como datos locales todos aquellos que se consideren informaciones importantes de los procesos, o sea, aquellos que pueda interesar consultar o modificar desde otros [procesos](process).
 
@@ -24,7 +24,7 @@ program ejemplo;
     end
 ```
 
-Si un dato declarado como [local](local) va a utilizarse únicamente dentro de un [proceso](process), entonces se puede definir como un [dato privado](private) (dentro de la sección [PRIVATE](declaracion_de_datos_privados) de dicho [proceso](process)).
+Si un dato declarado como [local](local) va a utilizarse únicamente dentro de un [proceso](process), entonces se puede definir como un [dato privado](private) (dentro de la sección [private](declaracion_de_datos_privados) de dicho [proceso](process)).
 
 ---
 
