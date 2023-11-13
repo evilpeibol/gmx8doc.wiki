@@ -14,7 +14,7 @@ Un array (o tabla) es una manera de poder guardar datos del mismo tipo o clase (
 
 [tipo](tipos_de_datos) [nombre](nombre) [ ] = lista de constantes
 
-También se pueden declarar tablas de varios tipos y en cualquier sección ([global](global), [local](local) o [private](private)). Para declarar una tabla debe indicarse el **tipo** ([int](int), [word](word), [byte](byte) o [string](string)) el **nombre**, la **longitud** entre corchetes **[ ]** y, en caso de quererse inicializar, un símbolo de asignación [=](asignacion) precediendo a la lista de constantes.
+También se pueden declarar tablas de varios tipos y en cualquier sección ([global](global), [local](local) o [private](private)). Para declarar una tabla debe indicarse el **tipo** ([int](int), [word](word), [byte](byte) o [string](string)) el **nombre**, la **longitud** entre corchetes **[ ]** y, en caso de quererse inicializar, un símbolo de asignación [**=**](asignacion) precediendo a la **lista de constantes**.
 
 **Nota:** La longitud de la tabla se expresa como el valor máximo de su índice, es decir, todas las tablas van de la posición 0 a la posición indicada entre los corchetes. Por ejemplo, una tabla declarada como mi_tabla[9], será una tabla de longitud 10 (de 10 posiciones, desde mi_tabla[0] hasta mi_tabla[9]).
 
