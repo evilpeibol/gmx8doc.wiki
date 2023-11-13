@@ -1,4 +1,4 @@
-# Definición de comentarios
+# Comentarios
 
 Un comentario es una nota aclaratoria sobre el programa. Los comentarios no son necesarios para el correcto funcionamiento del programa.
 
