@@ -13,7 +13,7 @@ Una alternativa es declarar una constante denominada, por ejemplo, máximo_vidas
 
 Esta sección establece entonces una relación de nombres que van a representar una serie de constantes numéricas.
 
-Esta sección debe comenzar obligatoriamente con la palabra reservada [CONST](const) y, a continuación, por cada constante declarada debe aparecer su nombre seguido del símbolo [=](asignacion) (símbolo de asignación) y una expresión constante (valor numérico). Tras la declaración de cada constante debe venir el símbolo [;](punto_y_coma) (punto y coma).
+Esta sección debe comenzar obligatoriamente con la palabra reservada [const](const) y, a continuación, por cada constante declarada debe aparecer su nombre seguido del símbolo [=](asignacion) (símbolo de asignación) y una expresión constante (valor numérico). Tras la declaración de cada constante debe venir el símbolo [;](punto_y_coma) (punto y coma).
 
 **Ejemplo:**
 
