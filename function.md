@@ -22,7 +22,7 @@ Por lo tanto, una función siempre puede devolver un valor con [return](return)(
 
 No se recomienda programar sólo con funciones y de forma secuencial, pero el conocer cómo se puede hacer facilitará el entendimiento de la programación DIV a programadores de otros lenguajes.
 
-Es posible hacer un programa al estilo de la programación tradicional utilizando exclusivamente los bloques [function](function), de esta forma únicamente habrá un proceso en ejecución en cada momento.
+Es posible hacer un programa al estilo de la programación tradicional utilizando exclusivamente los bloques function, de esta forma únicamente habrá un proceso en ejecución en cada momento.
 
 Al programar de esta forma, la sentencia [frame](frame) se convierte en la orden explícita de volcado a vídeo. Lógicamente, si sólo hay un proceso ejecutándose, cuando este ejecute esta orden el sistema mostrará la siguiente imagen del programa.
 
