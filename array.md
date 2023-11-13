@@ -8,7 +8,7 @@ Un array es una manera de poder guardar datos del mismo tipo o clase (Enteros, c
 
 (o bien, si se quiere inicializar la tabla)
 
-[tipo](tipos_de_datos) [nombre](nombre) [constante](constante) [ ] = lista de constantes
+[tipo](tipos_de_datos) [nombre](nombre) [[constante]](constante) = lista de constantes
 
 (o bien, si se inicializar sin definir su longitud)
 
