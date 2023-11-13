@@ -13,7 +13,7 @@
 
 |                                                     |                                                                               |
 |-----------------------------------------------------|-------------------------------------------------------------------------------|
-| [Comentarios en el programa](comentarios)           | [![](imagenes/iconos/16/comentarios.png)](comentarios)                        |
+| ## [Comentarios en el programa](comentarios)           | [![](imagenes/iconos/16/comentarios.png)](comentarios)                        |
 | [Opciones de compilación](opciones_de_compilacion)  | [![](imagenes/iconos/16/compilacion-flaticon.png)](opciones_de_compilacion)   | 
 | [Cabecera del programa](program)                    | [![](imagenes/iconos/16/cabecera-flaticon.png)](program)                      |
 | [Declaración de módulos](declaracion_de_modulos)    | [![](imagenes/iconos/16/import.png)](declaracion_de_modulos)                  |
