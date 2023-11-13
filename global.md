@@ -17,11 +17,11 @@ Una declaración de dato [global](global) definirá un único dato que podrá se
 
 ```javascript
 program ejemplo;
-    global
-        puntuación=0;
-    begin
-        //...
-    end
+global
+   puntuación=0;
+begin
+   //...
+end
 ```
 
 ---
