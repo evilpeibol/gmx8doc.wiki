@@ -143,7 +143,7 @@ Lista de funciones para el manejo de bases de datos
 
 **INT** DBTABLE_NEW(**INT** db_id, **STRING** nombre_tabla)
 
-* DB_ID valores:
+* db_id
   * el valor retornado por la función db_open()
 
 ## [dbtable_add_field](dbtable_add_field)
