@@ -6,7 +6,7 @@ SI VE ESTE SÍMBOLO ⚠️ SIGNIFICA QUE ESTA FUNCIÓN (O FUNCIONES) ESTÁN POR 
 
 ---
 
-El leguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del módulo del que forman parte.
+El leguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del mismo.
 
 # NÚCLEO
 
