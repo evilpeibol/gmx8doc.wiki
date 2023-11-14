@@ -18,7 +18,7 @@
 * [Paletas de color: Pal](tipos_archivo_soportados)
 * [Documentos de código fuente: Prg](tipos_archivo_soportados)
 * [Audio digital: Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid](tipos_archivo_soportados)
-* [Fuentes tipográficas: Fnt]
+* [Fuentes tipográficas: Fnt](tipos_archivo_soportados)
 * [Bases de datos: Sql](tipos_archivo_soportados)
 
 ## [ ![](imagenes/iconos/32/sintaxis-flaticon.png) Sintaxis de un programa](sintaxis)
