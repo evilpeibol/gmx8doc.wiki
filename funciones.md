@@ -1,6 +1,6 @@
 # Lista de funciones
 
-## NOTA
+## Nota
 
 SI VE ESTE SÍMBOLO ⚠️ SIGNIFICA QUE ESTA FUNCIÓN (O FUNCIONES) ESTÁN POR DESCRIBIR EN LA DOCUMENTACIÓN, PERO SE PUEDEN UTILIZAR.
 
@@ -8,9 +8,9 @@ SI VE ESTE SÍMBOLO ⚠️ SIGNIFICA QUE ESTA FUNCIÓN (O FUNCIONES) ESTÁN POR 
 
 El leguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del mismo.
 
-# NÚCLEO
+# Núcleo
 
-## CONSTANTES
+## Constantes
 
 Constantes del núcleo. Están dispuestas por su nombre y su valor numérico equivalente.
 
