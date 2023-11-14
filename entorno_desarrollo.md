@@ -66,7 +66,7 @@ Gemix Studio BETA 7.5 Win32
 [Enlace del foro](http://www.gemixstudio.com/forums/viewtopic.php?f=90&t=6128)
 donde se encuentra la descarga.
 
-## [**Notepad++**](http://www.gemixstudio.com/forums/download/file.php?id=6729)![](imagenes/iconos/32/notepad_plus_plus.png)
+## **Notepad++** ![](imagenes/iconos/32/notepad_plus_plus.png)
 
 Este programa ha sido creado por [Don Ho](https://notepad-plus-plus.org/author/).
 
