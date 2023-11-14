@@ -7,7 +7,7 @@
 
 ## [ ![](imagenes/iconos/32/entorno_de_desarrollo-flaticon.png) Entorno de desarrollo](entorno_desarrollo)
 
-* [Ides disponibles](entorno_desarrollo#IDES disponibles)
+* [Ides disponibles](entorno_desarrollo)
 
 
 ## [ ![](imagenes/iconos/32/archivos-flaticon.png) Tipos de archivos soportados](tipos_archivo_soportados)
