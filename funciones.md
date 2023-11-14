@@ -17,7 +17,7 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 # DBMS 
 
-⚠️ **ESTÁ POR DESCRIBIR EN LA DOCUMENTACIÓN**
+⚠️ **ESTÁ POR DESCRIBIR EN LA DOCUMENTACIÓN, PERO SE PUEDE UTILIZAR SIN NINGÚN PROBLEMA**
 
 **Sistema de gestión de bases de datos.**
 
