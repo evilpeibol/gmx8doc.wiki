@@ -2,11 +2,50 @@
 
 ## NOTA
 
-Si ves este símbolo ⚠️ significa que: ESTA FUNCIÓN O FUNCIONES ESTÁN POR DESCRIBIR EN LA DOCUMENTACIÓN, PERO SE PUEDEN UTILIZAR SIN NINGÚN PROBLEMA.
+SI VE ESTE SÍMBOLO ⚠️ SIGNIFICA QUE ESTA FUNCIÓN (O FUNCIONES) ESTÁN POR DESCRIBIR EN LA DOCUMENTACIÓN, PERO SE PUEDEN UTILIZAR.
 
 ---
 
 El leguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del módulo del que forman parte.
+
+# NÚCLEO
+
+## CONSTANTES
+
+Constantes del núcleo. Están dispuestas por su nombre y su valor numérico equivalente.
+
+| Nombre                  |Valor equivalente|
+|:------------------------|:---------------:|
+|_max_process                           |0 |
+|_extended_conditions                   |1 |
+|_simple_conditions                     |2 |
+|_case_sensitive                        |3 |
+|_ignore_errors                         |4 |
+|_free_sintax                           |5 |
+|_no_check                              |6 |
+|_no_strfix                             |7 |
+|_no_optimization                       |8 |
+|_no_range_check                        |9 |
+|_no_id_check                           |10|
+|_no_pointer_check                      |11|
+|_no_fobject_check                      |12|
+|_no_int_to_char_conversions            |13|
+|_use_cstyle_matrix                     |14|
+|_use_cstyle_operators                  |15|
+|_use_cstyle_sizeof                     |16|
+|_use_cstyle                            |17|
+|_use_always_numeric2string_conversions |18|
+|_gmxsystem_core                        |19|
+|_gmxsystem_audio                       |20|
+|_gmxsystem_graphics                    |21|
+|                                       |  |
+|gmxcore_legacy                         |1 |
+|gmxcore_modern                         |2 |
+|                                       |  |
+|gmxgraphics_legacy                     |1 |
+|gmxgraphics_modern                     |2 |
+
+# Funciones
 
 A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
@@ -16,10 +55,13 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 **INT** QSORT(**INT** nombre_estructura, **INT** nombre_campo, **INT** modo)
 
-* MODO valores: 
-  * 0 \= A-Z
-  * 1 \= Z-A
-  * 2 \= random
+modo
+
+| Valores    | Significado          |
+|:----------:|:--------------------:|
+|   0        | A-Z  (menor a mayor) |
+|   1        | Z-A  (mayor a menor) |
+|   2        | aleatorio            |
 
 # DBMS
 
@@ -29,58 +71,71 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 # Constantes
 
-Lista de constantes de DBMS:
+Lista de constantes de DBMS
 
-* dbms_sqlite
-
-* db_create
-* db_readonly
-* db_readwrite
-
-* dbquery_type_int
-* dbquery_type_double
-* dbquery_type_string
-
-* all_db
+| Nombre             |Valor equivalente|
+|:-------------------|:---------------:|
+|dbms_sqlite         |1    |
+|                    |     |
+|db_create           |1    |
+|db_readonly         |2    |
+|db_readwrite        |3    |
+|                    |     |
+|dbquery_type_int    |1    |
+|dbquery_type_double |2    |
+|dbquery_type_string |3    |
+|                    |     |
+|all_db              |0    |
 
 # Funciones
 
-Lista de funciones para el manejo de bases de datos:
+Lista de funciones para el manejo de bases de datos
 
 ## [db_open()](db_open)
 
 **INT** DB_OPEN(**STRING** db_nombre, **INT** db_administrador, **INT** modo)
 
-* DB_NOMBRE valores:
-  * el nombre de de la base de datos a abrir. 
+db_administrador
 
-* DB_ADMINISTRADOR valores:
-  * dbms_sqlite
+| Nombre            |Valor equivalente|
+|:------------------|:---------------:|
+| dbms_sqlite       | 1  |
 
-* MODO valores:
-  * db_create
-  * db_readonly
-  * db_readwrite
+modo
+
+| Nombre            |Valor equivalente|
+|:------------------|:---------------:|
+| db_create         | 1  |
+| db_readonly       | 2  |
+| db_readwrite      | 3  |
 
 ## [db_query()](db_query)
 
 **INT** DB_QUERY(**INT** db_id, **STRING** consulta, **INT** evaluación)
-		
-* DB_ID valores:
-  * valor retornado por la función db_open()
-		
-* EVALUACIÓN valores: 
-  * 0 (false) = no evaluar ahora (requiere llamar a la función dbquery_evaluate() de forma manual. Es requerido por algunas consultas).
-  * 1 (true)  = evaluar ahora. Ejecuta las consultas inmediatamente. Muy útil para algunas consultas.
+
+db_id
+
+| Valor                                      |
+|:------------------------------------------:|
+| Valor retornado por la función db_open()   |
+
+evaluación
+
+| Valor | Equivalente | Significado          |
+|:-----:|:-----------:|:---------------------|
+| 0     | false       | No evaluar ahora (requiere llamar de forma manual a la función dbquery_evaluate(). Es requerido por algunas consultas).|
+| 1     | true        | Evaluar ahora. Ejecuta las consultas inmediatamente. Muy útil para algunas consultas. |
 
 ## [db_close()](db_close)
 
-
 **INT** DB_CLOSE(**INT** db_id)
 
-* DB_ID valores:
-  * all_db (todas las bases de datos)
-  * o el valor retornado por la función db_open()
+db_id
+
+| Valor       | Equivalente | Significado          |
+|:------------|:-----------:|:---------------------|
+| all_db      | 0           | Todas las bases de datos |
+| el valor retornado por la función db_open() |   |    |
 
 # Manejo de tablas en las bases de datos
 

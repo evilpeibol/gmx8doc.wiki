@@ -27,8 +27,8 @@
 |                                                     |                                                                               |
 |-----------------------------------------------------|-------------------------------------------------------------------------------|
 | [**Comentarios en el programa**](comentarios)           | [![](imagenes/iconos/16/comentarios.png)](comentarios)                        |
-| [**Opciones de compilación**](opciones_de_compilacion)  | [![](imagenes/iconos/16/compilacion-flaticon.png)](opciones_de_compilacion)   | 
-| [**Cabecera del programa**](program)                    | [![](imagenes/iconos/16/cabecera-flaticon.png)](program)                      |
+| [**Opciones de compilación**](opciones_de_compilacion)  | [![](imagenes/iconos/16/compilacion.png)](opciones_de_compilacion)   | 
+| [**Cabecera del programa**](program)                    | [![](imagenes/iconos/16/cabecera.png)](program)                      |
 | [**Declaración de módulos**](declaracion_de_modulos)    | [![](imagenes/iconos/16/import.png)](declaracion_de_modulos)                  |
 | [**Declaración de datos globales**](global)             | [![](imagenes/iconos/16/global.png)](global)                                  |
 | [**Declaración de constantes**](constant)               | [![](imagenes/iconos/16/constant.png)](constant)                              |
@@ -45,7 +45,7 @@
 | [**Constantes predefinidas**](constantes_predefinidas)  | [![](imagenes/iconos/16/constantes_predefinidas.png)](constantes_predefinidas)|
 | [**Datos globales predefinidos**](globales_predefinidos)| [![](imagenes/iconos/16/globales_predefinidos.png)](globales_predefinidos)    |
 | [**Datos locales predefinidos**](locales_predefinidos)  | [![](imagenes/iconos/16/locales_predefinidos.png)](locales_predefinidos)      |
-| [**Códigos de teclado**](codigos_de_teclado)            | [![](imagenes/iconos/16/teclado-flaticon.png)](codigos_de_teclado)            |
+| [**Códigos de teclado**](codigos_de_teclado)            | [![](imagenes/iconos/16/teclado.png)](codigos_de_teclado)            |
 | [**Lista de funciones**](funciones)                     | [![](imagenes/iconos/16/funcion_fx-flaticon.png)](funciones)                 |
 | [**Lista de módulos**](modulos)                         | [![](imagenes/iconos/16/modules.png)](modulos)                                |
 
