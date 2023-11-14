@@ -1,6 +1,10 @@
 # Lista de funciones
 
+## NOTA
+
 Si ves este símbolo ⚠️ significa que: ESTÁ POR DESCRIBIR EN LA DOCUMENTACIÓN, PERO SE PUEDE UTILIZAR SIN NINGÚN PROBLEMA.
+
+---
 
 El leguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del módulo del que forman parte.
 
@@ -17,7 +21,9 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
   * 1 \= Z-A
   * 2 \= random
 
-# DBMS :warning:
+# DBMS
+
+:warning:
 
 **Sistema de gestión de bases de datos.**
 
