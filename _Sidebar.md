@@ -2,6 +2,9 @@
 
 ## [ ![](imagenes/iconos/32/gemix.png) Gemix Studio v0.8](home)
 
+* [¿Qué es Gemix Studio?](home)
+* [El origen de Gemix Studio](home)
+
 ## [ ![](imagenes/iconos/32/entorno_de_desarrollo-flaticon.png) Entorno de desarrollo](entorno_desarrollo)
 
 ## [ ![](imagenes/iconos/32/archivos-flaticon.png) Tipos de archivos soportados](tipos_archivo_soportados)
