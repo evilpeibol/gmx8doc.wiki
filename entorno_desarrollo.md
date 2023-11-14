@@ -21,10 +21,6 @@ aunque puede emplear el que más le convenga.
 
 # IDES disponibles
 
- 
-    
-  
-
 | **GemixEditor** ![](imagenes/iconos/16/gemix.png) |                                                       |
 |:--------------------------------------------------|:------------------------------------------------------|
 | ![](imagenes/iconos/16/linux-flaticon.png)        | ![](imagenes/iconos/16/windows-flaticon.png) Windows  |
