@@ -15,7 +15,9 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
   * 1 \= Z-A
   * 2 \= random
 
-# DBMS [x]
+# DBMS
+
+**POR DESCRIBIR**
 
 **Sistema de gestión de bases de datos.**
 
