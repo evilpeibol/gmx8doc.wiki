@@ -2,7 +2,7 @@
 
 ## Definición
 
-**INT** QSRT(**INT** estructura, *INT** campo, **INT** modo)
+**INT** QSRT(**INT** estructura, **INT** campo, **INT** modo)
 
 ## Parámetros
 
