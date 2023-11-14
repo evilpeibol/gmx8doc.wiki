@@ -13,11 +13,11 @@ compiler_options _max_process=64,_no_id_check;
 program nombre_del_programa;
 ```
 
-# Los nombres y las palabras reservadas
+## Los nombres y las palabras reservadas
 
 Los nombres y las palabras reservadas no diferencian entre mayúsculas y minúsculas, por lo que son válidas [PROGRAM, program, Program](program), ...
 
-## Ejemplo :capital_abcd:
+### Ejemplo :capital_abcd:
 
 ```javascript
 // -------------------
@@ -30,13 +30,13 @@ BEGIN
 END
 ```
 
-# Todo cambia con _case_sensitive
+## Todo cambia con _case_sensitive
 
 [compiler_options](compiler_options) permite hacer cambios en el funcionamiento del compilador, si se usa la opción [_case_sensitive](case_sensitive) el código anterior no funcionará; en su lugar habrá que emplear el siguiente código (ya que los nombres y palabras reservadas si diferenciarán entre mayúsculas y minúsculas.
 
 Con `_case_sensitive` activado **los nombres y palabras reservadas deberán ser escritas siempre en minúscula**.
 
-## Ejemplo :abcd:
+### Ejemplo :abcd:
 
 :white_check_mark: Válido para [_case_sensitive](case_sensitive) :white_check_mark:
 
