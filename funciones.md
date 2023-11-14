@@ -55,7 +55,7 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 **INT** QSORT(**INT** nombre_estructura, **INT** nombre_campo, **INT** modo)
 
-modo
+* modo
 
 | Valores    | Significado          |
 |:----------:|:--------------------:|
@@ -95,13 +95,13 @@ Lista de funciones para el manejo de bases de datos
 
 **INT** DB_OPEN(**STRING** db_nombre, **INT** db_administrador, **INT** modo)
 
-db_administrador
+* db_administrador
 
 | Nombre            |Valor equivalente|
 |:------------------|:---------------:|
 | dbms_sqlite       | 1  |
 
-modo
+* modo
 
 | Nombre            |Valor equivalente|
 |:------------------|:---------------:|
@@ -113,13 +113,13 @@ modo
 
 **INT** DB_QUERY(**INT** db_id, **STRING** consulta, **INT** evaluación)
 
-db_id
+* db_id
 
 | Valor                                      |
 |:------------------------------------------:|
 | Valor retornado por la función db_open()   |
 
-evaluación
+* evaluación
 
 | Valor | Equivalente | Significado          |
 |:-----:|:-----------:|:---------------------|
@@ -130,7 +130,7 @@ evaluación
 
 **INT** DB_CLOSE(**INT** db_id)
 
-db_id
+* db_id
 
 | Valor       | Equivalente | Significado          |
 |:------------|:-----------:|:---------------------|
