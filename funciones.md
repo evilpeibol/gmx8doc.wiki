@@ -12,11 +12,11 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 # Algoritmos
 
-### [qsort()](qsort)
+## [qsort()](qsort)
 
 **INT** QSORT(**INT** nombre_estructura, **INT** nombre_campo, **INT** modo)
 
-* MODO valores:
+* MODO valores: 
   * 0 \= A-Z
   * 1 \= Z-A
   * 2 \= random
@@ -27,14 +27,282 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 **Sistema de gestión de bases de datos.**
 
-### [db_open()](db_open)
+# Constantes
+
+Lista de constantes de DBMS:
+
+* dbms_sqlite
+
+* db_create
+* db_readonly
+* db_readwrite
+
+* dbquery_type_int
+* dbquery_type_double
+* dbquery_type_string
+
+* all_db
+
+# Funciones
+
+Lista de funciones para el manejo de bases de datos:
+
+## [db_open()](db_open)
 
 **INT** DB_OPEN(**STRING** db_nombre, **INT** db_administrador, **INT** modo)
 
+* DB_NOMBRE valores:
+  * el nombre de de la base de datos a abrir. 
+
 * DB_ADMINISTRADOR valores:
-  * dbms_sqlite	(1)
+  * dbms_sqlite
 
 * MODO valores:
-  * db_create	(1)
-  * db_readonly	(2)
-  * db_readwrite	(3)
+  * db_create
+  * db_readonly
+  * db_readwrite
+
+## [db_query()](db_query)
+
+**INT** DB_QUERY(**INT** db_id, **STRING** consulta, **INT** evaluación)
+		
+* DB_ID valores:
+  * valor retornado por la función db_open()
+		
+* EVALUACIÓN valores: 
+  * 0 (false) = no evaluar ahora (requiere llamar a la función dbquery_evaluate() de forma manual. Es requerido por algunas consultas).
+  * 1 (true)  = evaluar ahora. Ejecuta las consultas inmediatamente. Muy útil para algunas consultas.
+
+## [db_close()](db_close)
+
+
+**INT** DB_CLOSE(**INT** db_id)
+
+* DB_ID valores:
+  * all_db (todas las bases de datos)
+  * o el valor retornado por la función db_open()
+
+# Manejo de tablas en las bases de datos
+
+## [dbtable_new()](dbtable_new)
+
+**INT** DBTABLE_NEW(**INT** db_id, **STRING** nombre_tabla)
+
+* DB_ID valores:
+  * el valor retornado por la función db_open()
+
+## [dbtable_add_field](dbtable_add_field)
+
+**INT** DBTABLE_ADD_FIELD(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_campo, **STRING** campo_tipo, **STRING** valor_por_defecto, **INT** no_nulo)
+
+* DB_ID valores:
+  * valor retornado por la función db_open()
+
+* NO_NULO valores:
+  * 0 = puede ser nulo
+  * 1 = debe ser no nulo
+
+## [dbtable_insert_record](dbtable_insert_record)
+
+**INT** DBTABLE_INSERT_RECORD(**INT** db_id, **STRING** nombre_tabla, **STRING** campos, **STRING** valores_de_campos)
+
+* DB_ID valores:
+  * valores retornados por la función db_open()
+  
+* CAMPOS valores:
+  * lista de nombres_de_campos separados por comas
+    * (**ejemplo 1:** "Nombre, Apellido")
+    * (**ejemplo 2:** "")
+  
+* VALORES_DE_CAMPOS valores:
+  * lista de valores_de_campos encerrados en '' y separados por comas
+    *  (**ejemplo:** "'Gemix', 'Studio', '1.0'"), si los campos son **""**, la lista debe ser igual al número de campos que hay en la tabla. 
+
+## [dbtable_delete_record](dbtable_delete_record)
+
+**INT** DBTABLE_DELETE_RECORD(**INT** db_id, **STRING** nombre_tabla, **UINT32** regsitro)
+
+* DB_ID valores:
+  * valor retornado por la función db_open()
+
+* REGISTRO valores:
+  * all_table_record ( todo el registro de datos de la tabla)
+  *  1 como valor retornado por la función dbtable_get_numrecords()
+
+## [dbtable_get_numrecords](dbtable_get_numrecords)
+
+**INT** DBTABLE_GET_NUMRECORDS(**INT** db_id, **STRING** nombre_tabla)
+
+* DB_ID valores:
+	 * valor retornado por la función db_open()
+
+## [dbtable_get_query](dbtable_get_query)
+
+**INT** DBTABLE_GET_QUERY(**INT** db_id, **STRING** nombre_tabla)
+
+* DB_ID valores:
+  * valor retornado por la función db_open()
+
+
+## [dbtable_import](dbtable_import)
+
+**INT** DBTABLE_IMPORT(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_archivo, **STRING** símbolo_separador)
+
+* DB_ID valores:		  
+  * valor retornado por la función db_open()
+
+## [dbtable_export](dbtable_export)
+
+**INT** DBTABLE_EXPORT(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_campo, **STRING** símbolo_separador)
+
+* DB_ID valores:		  
+  * valor retornado por la función db_open()
+
+## [dbtable_delete](dbtable_delete)
+
+**INT** DBTABLE_DELETE(**INT** db_id, **STRING** nombre_tabla)
+
+* DB_ID valores:		  
+  * valor retornado por la función db_open()
+
+# Manejo de consultas en las bases de datos
+
+## [dbquery_evaluate](db_query_evaluate)
+
+**INT** DBQUERY_EVALUATE(**INT** consulta_id)
+
+* CONSULTA_ID valores:
+  * valor retornado por la función db_query() o la funcion dbtable_get_query()
+
+## [dbquery_get_numfields](dbquery_get_numfields)
+
+
+**INT** DBQUERY_GET_NUMFIELDS(**INT** consulta_id)
+
+* CONSULTA_ID valores:
+  * valor retornado por la función db_query() o la función dbtable_get_query()
+
+## [dbquery_get_type](dbquery_get_type)
+
+**INT** DBQUERY_GET_TYPE(**INT** consulta_id, **INT** columna)
+
+* CONSULTA_ID valores:
+  * valor retornado por la función db_query() o la función dbtable_get_query()
+  
+* COLUMNA valores:
+  * desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1
+
+## [dbquery_get_value](dbquery_get_value)
+
+**INT** DBQUERY_GET_VALUE(**INT** consulta_id, **INT** columna, **INT32**  *valor)
+
+**INT** DBQUERY_GET_VALUE(**INT** consulta_id, **INT** columna, **INT64**  *valor) _-> (overload 1)_
+
+**INT** DBQUERY_GET_VALUE(**INT** consulta_id, **INT** column, **REAL64** *valor) _-> (overload 2)_
+
+**INT** DBQUERY_GET_VALUE(**INT** consulta_id, **INT** columna, **STRING** *valor) _-> (overload 3)_
+
+* CONSULTA_ID valores:
+  * valores retornados por la función db_query() o la función dbtable_get_query()
+  
+* COLUMNA valores:
+  * desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1
+
+# Memoria dinámica
+
+:warning:
+
+# Constantes
+
+Lista de constantes del manejo de la memoria dinámica:
+	
+* all_free
+
+# Funciones
+
+Lista de funciones para el manejo de memoria dinámica:
+
+## [encode](encode)
+
+**INT** ENCODE(**VOID** *información, **INT** tamaño, **STRING** clave)
+
+## [free](free)
+
+**INT** FREE(**VOID** *manejador_de_memoria)
+
+* MANEJADOR_DE_MEMORIA valores:
+  * all_free
+  * o el manejador_de_memoria retornado por la función malloc()
+
+## [malloc](malloc)
+
+**VOID** *MALLOC(**INT** elementos)
+
+## [memory_new](memory_new)
+
+**VOID** *MEMORY_NEW(**INT** tamaño)
+
+## [memory_clear](memory_clear)
+
+**INT** MEMORY_CLEAR(**VOID** *objetivo, **UINT** tamaño)
+
+## [memory_compare](memory_compare)
+
+**INT** MEMORY_COMPARE(**VOID** *objetivo, **VOID** *procedencia, **UINT** tamaño)
+
+## [memory_copy](memory_copy) 
+
+**INT** MEMORY_COPY(**VOID** *destino, **VOID** *procedencia, **UINT** tamaño)
+	
+## [memory_copyto](memory_copyto) 
+
+**INT** MEMORY_COPYTO(**VOID** *destino, **VOID** *procedencia, **INT** caracter, **UINT** tamaño)
+
+## [memory_find](memory_find)
+
+**VOID** *MEMORY_FIND(**VOID** *destino, **VOID** *procedencia, **UINT** tamaño)
+
+## [memory_move](memory_move)
+
+**INT** MEMORY_MOVE(**VOID** *destino, **VOID** *procedencia, **UINT** tamaño)
+
+## [memory_set](memory_set)
+
+**INT** MEMORY_SET(**BOOL**   *destino, **BOOL** valor, **UINT** tamaño)
+
+**INT** MEMORY_SET(**INT8** *destino, **INT** valor, **UINT** tamaño) _-> (overload 1)_
+
+**INT** MEMORY_SET(**INT16**  *destino, **INT** valor, **UINT** tamaño) _-> (overload 2)_
+
+**INT** MEMORY_SET(**INT32**  *destino, **INT** valor, **UINT** tamaño) _-> (overload 3)_
+
+**INT** MEMORY_SET(**INT64**  *destino, **INT** valor, **UINT** tamaño) _-> (overload 4)_
+
+**INT** MEMORY_SET(**UINT8**  *destino, **UINT** valor, **UINT** tamaño) _-> (overload 5)_
+
+**INT** MEMORY_SET(**UINT16** *destino, **UINT** valor, **UINT** tamaño) _-> (overload 6)_
+
+**INT** MEMORY_SET(**UINT32** *destino, **UINT** valor, **UINT** tamaño) _-> (overload 7)_
+
+**INT** MEMORY_SET(**UINT64** *destino, **UINT** valor, **UINT** tamaño) _-> (overload 8)_
+
+**INT** MEMORY_SET(**REAL32** *destino, **REAL32** valor, **UINT** tamaño) _-> (overload 9)_
+
+**INT** MEMORY_SET(**REAL64** *destino, **REAL64** valor, **UINT** tamaño) _-> (overload 10)_
+
+**INT** MEMORY_SET(**VOID** *destino, **INT** valor, **UINT** tamaño) _-> (overload 11)_
+
+## [memory_delete](memory_delete)
+
+**INT** MEMORY_DELETE(**VOID** *manejador_de_memoria)
+
+* MANEJADOR_DE_MEMORIA valores:
+  * manejador_de_memoria retornado por la función memory_new()
+
+## [memory_free](memory_free)
+
+**INT** MEMORY_FREE()
+	
+## [memory_system](memory_system)
+
+**INT** MEMORY_SYSTEM()

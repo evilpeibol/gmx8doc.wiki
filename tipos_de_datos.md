@@ -40,6 +40,12 @@
 
 **r64vec4** -
 
+**uint** -
+
+**uint32** -
+
+**void** -
+
 **word** - Datos numéricos enteros entre 0 y 65535 (enteros de 16 bit sin signo).
 
 **byte** - Datos numéricos enteros entre 0 y 255 (enteros de 8 bit sin signo).
