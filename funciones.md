@@ -51,7 +51,7 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 # Algoritmos
 
-## [qsort()](qsort)
+## [qsort](qsort)
 
 **INT** QSORT(**INT** nombre_estructura, **INT** nombre_campo, **INT** modo)
 
@@ -91,7 +91,7 @@ Lista de constantes de DBMS
 
 Lista de funciones para el manejo de bases de datos
 
-## [db_open()](db_open)
+## [db_open](db_open)
 
 **INT** DB_OPEN(**STRING** db_nombre, **INT** db_administrador, **INT** modo)
 
@@ -109,7 +109,7 @@ modo
 | db_readonly       | 2  |
 | db_readwrite      | 3  |
 
-## [db_query()](db_query)
+## [db_query](db_query)
 
 **INT** DB_QUERY(**INT** db_id, **STRING** consulta, **INT** evaluación)
 
@@ -126,7 +126,7 @@ evaluación
 | 0     | false       | No evaluar ahora (requiere llamar de forma manual a la función dbquery_evaluate(). Es requerido por algunas consultas).|
 | 1     | true        | Evaluar ahora. Ejecuta las consultas inmediatamente. Muy útil para algunas consultas. |
 
-## [db_close()](db_close)
+## [db_close](db_close)
 
 **INT** DB_CLOSE(**INT** db_id)
 
@@ -139,7 +139,7 @@ db_id
 
 # Manejo de tablas en las bases de datos
 
-## [dbtable_new()](dbtable_new)
+## [dbtable_new](dbtable_new)
 
 **INT** DBTABLE_NEW(**INT** db_id, **STRING** nombre_tabla)
 
