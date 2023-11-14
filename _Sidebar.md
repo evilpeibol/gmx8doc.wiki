@@ -7,7 +7,7 @@
 
 ## [ ![](imagenes/iconos/32/entorno_de_desarrollo-flaticon.png) Entorno de desarrollo](entorno_desarrollo)
 
-* [Ides disponibles](entorno_desarrollo)
+* [Ides disponibles](entorno_desarrollo) ![](imagenes/iconos/16/windows-flaticon.png)
 * [Compiladores](entorno_desarrollo)
 * [Map editor](entorno_desarrollo)
 * [Fpg editor](entorno_desarrollo)
