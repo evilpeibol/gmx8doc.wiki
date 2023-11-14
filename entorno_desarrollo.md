@@ -72,7 +72,7 @@ Este programa ha sido creado por [Don Ho](https://notepad-plus-plus.org/author/)
 
 Aunque no ha sido diseñado específicamente para este lenguaje de programación, ha sido adaptado para que sea lo más compatible posible con el mismo. En este compendio se ha incluido: Notepad++, el compilador, y, un conjunto de herramientas -en parte diseñadas por la propia comunidad de Gemix. Este paquete ha sido denominado: **Notepad++,Gemix:ToolsB7.5,Core B7.5update3,Docs**.
 
-## [Notepad++ Gemix:ToolsB7.5,Core B7.5update3,Docs](https://www.mediafire.com/file/3zcdc22efdibawe/GS-7.5u3%252BNotp%252BDocs%252BPhoton%252BHiper3D%252BLogo%252BFullTests%252BTools__SimulatorOne_Alicia.rar/file)
+## Notepad++ Gemix:ToolsB7.5,Core B7.5update3,Docs
 
 Creado por
 [SimulatorOne](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=1040).
