@@ -14,7 +14,7 @@
 
 ## Retorna
 
-**INT** - 
+**int** - 
 
 ## Descripción
 
