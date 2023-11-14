@@ -46,7 +46,7 @@
 | [**Datos globales predefinidos**](globales_predefinidos)| [![](imagenes/iconos/16/globales_predefinidos.png)](globales_predefinidos)    |
 | [**Datos locales predefinidos**](locales_predefinidos)  | [![](imagenes/iconos/16/locales_predefinidos.png)](locales_predefinidos)      |
 | [**Códigos de teclado**](codigos_de_teclado)            | [![](imagenes/iconos/16/teclado-flaticon.png)](codigos_de_teclado)            |
-| [**Lista de funciones**](funciones)                     | [![](imagenes/iconos/16/funcion_fx-flaticon.png)](funciones) (2)                 |
+| [**Lista de funciones**](funciones)                     | [![](imagenes/iconos/16/funcion_fx-flaticon.png)](funciones)                 |
 | [**Lista de módulos**](modulos)                         | [![](imagenes/iconos/16/modules.png)](modulos)                                |
 
 ## ![](imagenes/iconos/16/definicion-flaticon.png) [Definiciones](definiciones)
