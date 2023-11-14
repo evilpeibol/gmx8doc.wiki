@@ -1,10 +1,8 @@
-# PROGRAM
-
-## Cabecera del programa ![](imagenes/iconos/32/cabecera.png)
-
-`program nombre;`
+# Cabecera del programa ![](imagenes/iconos/32/cabecera.png)
 
 Todos los programas deben comenzar con la palabra reservada [program](program) seguida del [nombre](nombre) y un símbolo [;](punto_y_coma) (punto y coma).
+
+`program nombre;`
 
 Esta cabecera es obligatoria en todos los programas. Antes de la misma, únicamente pueden aparecer las [opciones de compilación](opciones_de_compilacion) `compiler_options`.
 
