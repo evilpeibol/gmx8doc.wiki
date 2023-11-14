@@ -33,7 +33,7 @@ aunque puede emplear el que más le convenga.
 
 
 
-## [**GemixEditor**](http://www.gemixstudio.com/forums/download/file.php?id=6729)![](imagenes/iconos/32/gemix.png)
+## **GemixEditor**![](imagenes/iconos/32/gemix.png)
 
 Creado por [TYCO](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=56).
 
