@@ -8,9 +8,7 @@
 ## [ ![](imagenes/iconos/32/entorno_de_desarrollo-flaticon.png) Entorno de desarrollo](entorno_desarrollo)
 
 * [Ides disponibles](entorno_desarrollo)
-* [Map editor](entorno_desarrollo)
-* [Fpg editor](entorno_desarrollo)
-* [Fnt editor](entorno_desarrollo)
+* [MAP editor, FPG editor, FNT editor](entorno_desarrollo)
 
 ## [ ![](imagenes/iconos/32/archivos-flaticon.png) Tipos de archivos soportados](tipos_archivo_soportados)
 
