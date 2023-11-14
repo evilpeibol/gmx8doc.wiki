@@ -216,7 +216,7 @@ Lista de funciones para el manejo de bases de datos:
 
 Lista de constantes del manejo de la memoria dinámica:
 	
-* all_free
+* all_free (en español, todo_libre)
 
 # Funciones
 
@@ -231,7 +231,7 @@ Lista de funciones para el manejo de memoria dinámica:
 **INT** FREE(**VOID** *manejador_de_memoria)
 
 * MANEJADOR_DE_MEMORIA valores:
-  * all_free
+  * all_free (en español, todo_libre)
   * o el manejador_de_memoria retornado por la función malloc()
 
 ## [malloc](malloc)
