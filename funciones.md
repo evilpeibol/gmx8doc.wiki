@@ -6,7 +6,7 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 # Algoritmos
 
-### [QSORT()](qsort)
+### [qsort()](qsort)
 
 **INT** QSORT(**INT** nombre_estructura, **INT** nombre_campo, **INT** modo)
 
@@ -19,7 +19,7 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 **Sistema de gestión de bases de datos.**
 
-### [DB_OPEN()](db_open)
+### [db_open()](db_open)
 
 **INT** DB_OPEN(**STRING** db_nombre, **INT** db_administrador, **INT** modo)
 
