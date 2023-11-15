@@ -12,7 +12,7 @@
 
 * ![](imagenes/iconos/16/evilpeibol.png) [**evilpeibol**: foro de Gemix Studio](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390)
 
-## CC BY 4.0 Deed
+# CC BY 4.0 Deed
 
 ### Usted es libre de:
 
