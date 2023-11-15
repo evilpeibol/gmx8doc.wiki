@@ -57,7 +57,7 @@
 
 ## [![](imagenes/iconos/16/gemix.png) Foro de Gemix Studio](http://www.gemixstudio.com/forums)
 
-### ![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN
+### ![](imagenes/iconos/16/informacion.png) [DOCUMENTACIÓN](documentacion)
 
 2023-2024
 
