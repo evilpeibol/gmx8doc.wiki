@@ -22,7 +22,7 @@
 
 La licenciante no puede revocar estas libertades en tanto usted siga los términos de la licencia
 
-**Bajo los siguientes términos:**
+### Bajo los siguientes términos:
 
 **Atribución** - Usted debe dar[ crédito de manera adecuada ](https://creativecommons.org/licenses/by/4.0/deed.es#), brindar un enlace a la licencia, e[ indicar si se han realizado cambios ](https://creativecommons.org/licenses/by/4.0/deed.es#). Puede hacerlo en cualquier forma razonable, pero no de forma tal que sugiera que usted o su uso tienen el apoyo de la licenciante.
 
