@@ -2,6 +2,11 @@
 
 # ¿Qué es Gemix Studio?
 
+``attention``
+=============
+
+.. attention::
+
 También llamado **Gemix**:
 
 Lenguaje de programación orientado a la creación de videojuegos, creado por el programador [CicTec](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53). Es una continuación de Div Games Studio.
