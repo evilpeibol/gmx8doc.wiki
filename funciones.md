@@ -109,7 +109,7 @@ Lista de funciones para el manejo de bases de datos
 | db_readonly       | 2  |
 | db_readwrite      | 3  |
 
-## [db_query](db_query)
+## [db_query()](db_query)
 
 **INT** DB_QUERY(**INT** db_id, **STRING** consulta, **INT** evaluación)
 
