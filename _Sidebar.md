@@ -63,7 +63,7 @@
 
 **Tipo de licencia:** [CC BY 4.0 Deed](https://creativecommons.org/licenses/by/4.0/deed.es)
 
-![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**: github](https://github.com/evilpeibol)
+![](imagenes/iconos/16/evilpeibol.png) [**evilpeibol**: github](https://github.com/evilpeibol)
 
 ![](imagenes/iconos/16/evilpeibol.png) [**evilpeibol**: foro de Gemix Studio](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390)
 
