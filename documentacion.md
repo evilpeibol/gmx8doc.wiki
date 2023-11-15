@@ -1,4 +1,4 @@
-# ![](imagenes/iconos/32/informacion.png) DOCUMENTACIÓN
+# ![](imagenes/iconos/32/informacion.png) Documentación
 
 2023-2024
 
