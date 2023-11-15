@@ -8,9 +8,9 @@
 
 ## DOC - Creada por
  
-![](imagenes/iconos/16/evilpeibol.png) [**evilpeibol**: github](https://github.com/evilpeibol)
+* ![](imagenes/iconos/16/evilpeibol.png) [**evilpeibol**: github](https://github.com/evilpeibol)
 
-![](imagenes/iconos/16/evilpeibol.png) [**evilpeibol**: foro de Gemix Studio](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390)
+* ![](imagenes/iconos/16/evilpeibol.png) [**evilpeibol**: foro de Gemix Studio](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390)
 
 ## CC BY 4.0 Deed
 
