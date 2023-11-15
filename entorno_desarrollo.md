@@ -15,9 +15,6 @@ NOTA:
 * Recuerde que debe estar registrado como usuario del [foro](http://www.gemixstudio.com) para poder descargar archivos del mismo.
 
 **Existen dos editores disponibles en el foro.** No son soportados de manera oficial, pero si están recomendados.
- 
-Está sugerido que se utilice [GemixEditor](gemix_editor), por su sencillez;
-aunque puede emplear el que más le convenga.
 
 # IDES disponibles
 
