@@ -15,12 +15,12 @@
 
 ## [ ![](imagenes/iconos/32/archivos-flaticon.png) Tipos de archivos soportados](tipos_archivo_soportados)
 
-* Imágenes: Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga
-* Paletas de color: Pal
-* Documentos de código fuente: Prg
-* Audio digital: Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid
-* Fuentes tipográficas: Fnt
-* Bases de datos: Sql
+* **Imágenes:** Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga
+* **Paletas de color:** Pal
+* **Documentos de código fuente:** Prg
+* **Audio digital:** Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid
+* **Fuentes tipográficas:** Fnt
+* **Bases de datos:** Sql
 
 ## [ ![](imagenes/iconos/32/sintaxis-flaticon.png) Sintaxis de un programa](sintaxis)
 
