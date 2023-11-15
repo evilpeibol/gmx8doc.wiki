@@ -2,25 +2,25 @@
 
 ## [ ![](imagenes/iconos/32/gemix.png) Gemix Studio v0.8](home)
 
-* [¿Qué es Gemix Studio?](home)
-* [El origen de Gemix Studio](home)
+* ¿Qué es Gemix Studio?
+* El origen de Gemix Studio
 
 ## [ ![](imagenes/iconos/32/entorno_de_desarrollo-flaticon.png) Entorno de desarrollo](entorno_desarrollo)
 
-* [Ides disponibles](entorno_desarrollo) ![](imagenes/iconos/16/windows-flaticon.png)
-* [Compiladores](entorno_desarrollo) ![](imagenes/iconos/16/windows-flaticon.png) ![](imagenes/iconos/16/linux-flaticon.png)
-* [Map editor](entorno_desarrollo) ![](imagenes/iconos/16/windows-flaticon.png)
-* [Fpg editor](entorno_desarrollo) ![](imagenes/iconos/16/windows-flaticon.png)
-* [Fnt editor](entorno_desarrollo) ![](imagenes/iconos/16/windows-flaticon.png)
+* Ides disponibles ![](imagenes/iconos/16/windows-flaticon.png)
+* Compiladores ![](imagenes/iconos/16/windows-flaticon.png) ![](imagenes/iconos/16/linux-flaticon.png)
+* Map editor ![](imagenes/iconos/16/windows-flaticon.png)
+* Fpg editor ![](imagenes/iconos/16/windows-flaticon.png)
+* Fnt editor ![](imagenes/iconos/16/windows-flaticon.png)
 
 ## [ ![](imagenes/iconos/32/archivos-flaticon.png) Tipos de archivos soportados](tipos_archivo_soportados)
 
-* [Imágenes: Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga](tipos_archivo_soportados)
-* [Paletas de color: Pal](tipos_archivo_soportados)
-* [Documentos de código fuente: Prg](tipos_archivo_soportados)
-* [Audio digital: Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid](tipos_archivo_soportados)
-* [Fuentes tipográficas: Fnt](tipos_archivo_soportados)
-* [Bases de datos: Sql](tipos_archivo_soportados)
+* Imágenes: Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga
+* Paletas de color: Pal
+* Documentos de código fuente: Prg
+* Audio digital: Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid
+* Fuentes tipográficas: Fnt
+* Bases de datos: Sql
 
 ## [ ![](imagenes/iconos/32/sintaxis-flaticon.png) Sintaxis de un programa](sintaxis)
 
