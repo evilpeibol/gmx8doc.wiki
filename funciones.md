@@ -51,7 +51,7 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 # Algoritmos
 
-## [qsort](qsort)
+## [qsort()](qsort)
 
 **INT** QSORT(**INT** nombre_estructura, **INT** nombre_campo, **INT** modo)
 
@@ -91,7 +91,7 @@ Lista de constantes de DBMS
 
 Lista de funciones para el manejo de bases de datos
 
-## [db_open](db_open)
+## [db_open()](db_open)
 
 **INT** DB_OPEN(**STRING** db_nombre, **INT** db_administrador, **INT** modo)
 
@@ -126,7 +126,7 @@ Lista de funciones para el manejo de bases de datos
 | 0     | false       | No evaluar ahora (requiere llamar de forma manual a la función dbquery_evaluate(). Es requerido por algunas consultas).|
 | 1     | true        | Evaluar ahora. Ejecuta las consultas inmediatamente. Muy útil para algunas consultas. |
 
-## [db_close](db_close)
+## [db_close()](db_close)
 
 **INT** DB_CLOSE(**INT** db_id)
 
@@ -139,14 +139,14 @@ Lista de funciones para el manejo de bases de datos
 
 # Manejo de tablas en las bases de datos
 
-## [dbtable_new](dbtable_new)
+## [dbtable_new()](dbtable_new)
 
 **INT** DBTABLE_NEW(**INT** db_id, **STRING** nombre_tabla)
 
 * db_id
   * el valor retornado por la función db_open()
 
-## [dbtable_add_field](dbtable_add_field)
+## [dbtable_add_field()](dbtable_add_field)
 
 **INT** DBTABLE_ADD_FIELD(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_campo, **STRING** campo_tipo, **STRING** valor_por_defecto, **INT** no_nulo)
 
@@ -157,7 +157,7 @@ Lista de funciones para el manejo de bases de datos
   * 0 = puede ser nulo
   * 1 = debe ser no nulo
 
-## [dbtable_insert_record](dbtable_insert_record)
+## [dbtable_insert_record()](dbtable_insert_record)
 
 **INT** DBTABLE_INSERT_RECORD(**INT** db_id, **STRING** nombre_tabla, **STRING** campos, **STRING** valores_de_campos)
 
@@ -173,7 +173,7 @@ Lista de funciones para el manejo de bases de datos
   * lista de valores_de_campos encerrados en '' y separados por comas
     *  (**ejemplo:** "'Gemix', 'Studio', '1.0'"), si los campos son **""**, la lista debe ser igual al número de campos que hay en la tabla. 
 
-## [dbtable_delete_record](dbtable_delete_record)
+## [dbtable_delete_record()](dbtable_delete_record)
 
 **INT** DBTABLE_DELETE_RECORD(**INT** db_id, **STRING** nombre_tabla, **UINT32** regsitro)
 
@@ -184,14 +184,14 @@ Lista de funciones para el manejo de bases de datos
   * all_table_record ( todo el registro de datos de la tabla)
   *  1 como valor retornado por la función dbtable_get_numrecords()
 
-## [dbtable_get_numrecords](dbtable_get_numrecords)
+## [dbtable_get_numrecords()](dbtable_get_numrecords)
 
 **INT** DBTABLE_GET_NUMRECORDS(**INT** db_id, **STRING** nombre_tabla)
 
 * DB_ID valores:
 	 * valor retornado por la función db_open()
 
-## [dbtable_get_query](dbtable_get_query)
+## [dbtable_get_query()](dbtable_get_query)
 
 **INT** DBTABLE_GET_QUERY(**INT** db_id, **STRING** nombre_tabla)
 
@@ -199,21 +199,21 @@ Lista de funciones para el manejo de bases de datos
   * valor retornado por la función db_open()
 
 
-## [dbtable_import](dbtable_import)
+## [dbtable_import()](dbtable_import)
 
 **INT** DBTABLE_IMPORT(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_archivo, **STRING** símbolo_separador)
 
 * DB_ID valores:		  
   * valor retornado por la función db_open()
 
-## [dbtable_export](dbtable_export)
+## [dbtable_export()](dbtable_export)
 
 **INT** DBTABLE_EXPORT(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_campo, **STRING** símbolo_separador)
 
 * DB_ID valores:		  
   * valor retornado por la función db_open()
 
-## [dbtable_delete](dbtable_delete)
+## [dbtable_delete()](dbtable_delete)
 
 **INT** DBTABLE_DELETE(**INT** db_id, **STRING** nombre_tabla)
 
@@ -222,14 +222,14 @@ Lista de funciones para el manejo de bases de datos
 
 # Manejo de consultas en las bases de datos
 
-## [dbquery_evaluate](db_query_evaluate)
+## [dbquery_evaluate()](db_query_evaluate)
 
 **INT** DBQUERY_EVALUATE(**INT** consulta_id)
 
 * CONSULTA_ID valores:
   * valor retornado por la función db_query() o la funcion dbtable_get_query()
 
-## [dbquery_get_numfields](dbquery_get_numfields)
+## [dbquery_get_numfields()](dbquery_get_numfields)
 
 
 **INT** DBQUERY_GET_NUMFIELDS(**INT** consulta_id)
@@ -237,7 +237,7 @@ Lista de funciones para el manejo de bases de datos
 * CONSULTA_ID valores:
   * valor retornado por la función db_query() o la función dbtable_get_query()
 
-## [dbquery_get_type](dbquery_get_type)
+## [dbquery_get_type()](dbquery_get_type)
 
 **INT** DBQUERY_GET_TYPE(**INT** consulta_id, **INT** columna)
 
@@ -247,7 +247,7 @@ Lista de funciones para el manejo de bases de datos
 * COLUMNA valores:
   * desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1
 
-## [dbquery_get_value](dbquery_get_value)
+## [dbquery_get_value()](dbquery_get_value)
 
 **INT** DBQUERY_GET_VALUE(**INT** consulta_id, **INT** columna, **INT32**  *valor)
 
@@ -277,11 +277,11 @@ Lista de constantes del manejo de la memoria dinámica:
 
 Lista de funciones para el manejo de memoria dinámica:
 
-## [encode](encode)
+## [encode()](encode)
 
 **INT** ENCODE(**VOID** *información, **INT** tamaño, **STRING** clave)
 
-## [free](free)
+## [free()](free)
 
 **INT** FREE(**VOID** *manejador_de_memoria)
 
@@ -289,39 +289,39 @@ Lista de funciones para el manejo de memoria dinámica:
   * all_free (en español, todo_libre)
   * o el manejador_de_memoria retornado por la función malloc()
 
-## [malloc](malloc)
+## [malloc()](malloc)
 
 **VOID** *MALLOC(**INT** elementos)
 
-## [memory_new](memory_new)
+## [memory_new()](memory_new)
 
 **VOID** *MEMORY_NEW(**INT** tamaño)
 
-## [memory_clear](memory_clear)
+## [memory_clear()](memory_clear)
 
 **INT** MEMORY_CLEAR(**VOID** *objetivo, **UINT** tamaño)
 
-## [memory_compare](memory_compare)
+## [memory_compare()](memory_compare)
 
 **INT** MEMORY_COMPARE(**VOID** *objetivo, **VOID** *procedencia, **UINT** tamaño)
 
-## [memory_copy](memory_copy) 
+## [memory_copy()](memory_copy) 
 
 **INT** MEMORY_COPY(**VOID** *destino, **VOID** *procedencia, **UINT** tamaño)
 	
-## [memory_copyto](memory_copyto) 
+## [memory_copyto()](memory_copyto) 
 
 **INT** MEMORY_COPYTO(**VOID** *destino, **VOID** *procedencia, **INT** caracter, **UINT** tamaño)
 
-## [memory_find](memory_find)
+## [memory_find()](memory_find)
 
 **VOID** *MEMORY_FIND(**VOID** *destino, **VOID** *procedencia, **UINT** tamaño)
 
-## [memory_move](memory_move)
+## [memory_move()](memory_move)
 
 **INT** MEMORY_MOVE(**VOID** *destino, **VOID** *procedencia, **UINT** tamaño)
 
-## [memory_set](memory_set)
+## [memory_set()](memory_set)
 
 **INT** MEMORY_SET(**BOOL**   *destino, **BOOL** valor, **UINT** tamaño)
 
@@ -347,17 +347,17 @@ Lista de funciones para el manejo de memoria dinámica:
 
 **INT** MEMORY_SET(**VOID** *destino, **INT** valor, **UINT** tamaño) _-> (overload 11)_
 
-## [memory_delete](memory_delete)
+## [memory_delete()](memory_delete)
 
 **INT** MEMORY_DELETE(**VOID** *manejador_de_memoria)
 
 * MANEJADOR_DE_MEMORIA valores:
   * manejador_de_memoria retornado por la función memory_new()
 
-## [memory_free](memory_free)
+## [memory_free()](memory_free)
 
 **INT** MEMORY_FREE()
 	
-## [memory_system](memory_system)
+## [memory_system()](memory_system)
 
 **INT** MEMORY_SYSTEM()
