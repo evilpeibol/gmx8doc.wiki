@@ -59,7 +59,7 @@
 
 ### ![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN
 
-2023-2024.
+2023-2024
 
 **Tipo de licencia:** [CC BY 4.0 Deed](https://creativecommons.org/licenses/by/4.0/deed.es)
 
