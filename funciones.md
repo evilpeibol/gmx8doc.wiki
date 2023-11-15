@@ -1,18 +1,14 @@
 # Lista de funciones
 
-## Nota
-
 SI VE ESTE SÍMBOLO ⚠️ SIGNIFICA QUE ESTA FUNCIÓN (O FUNCIONES) ESTÁN POR DESCRIBIR EN LA DOCUMENTACIÓN, PERO SE PUEDEN UTILIZAR.
 
 ---
 
-El leguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del mismo.
+El lenguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del mismo.
 
-# Núcleo
+## Constantes del núcleo
 
-## Constantes
-
-Constantes del núcleo. Están dispuestas por su nombre y su valor numérico equivalente.
+Están dispuestas por su nombre y su valor numérico equivalente.
 
 | Nombre                  |Valor equivalente|
 |:------------------------|:---------------:|
@@ -45,11 +41,9 @@ Constantes del núcleo. Están dispuestas por su nombre y su valor numérico equ
 |gmxgraphics_legacy                     |1 |
 |gmxgraphics_modern                     |2 |
 
-# Funciones
+---
 
-A continuación se muestran las [funciones](funcion) ordenadas por categorías.
-
-# Algoritmos
+## Algoritmos
 
 ## [qsort()](qsort)
 
@@ -59,19 +53,17 @@ A continuación se muestran las [funciones](funcion) ordenadas por categorías.
 
 | Valores    | Significado          |
 |:----------:|:--------------------:|
-|   0        | A-Z  (menor a mayor) |
-|   1        | Z-A  (mayor a menor) |
-|   2        | aleatorio            |
+|   0        | A-Z (menor a mayor) |
+|   1        | Z-A (mayor a menor) |
+|   2        | Aleatorio            |
 
-# DBMS
+## DBMS
 
 :warning:
 
 **Sistema de gestión de bases de datos.**
 
-# Constantes
-
-Lista de constantes de DBMS
+## Lista de constantes de DBMS
 
 | Nombre             |Valor equivalente|
 |:-------------------|:---------------:|
@@ -87,7 +79,7 @@ Lista de constantes de DBMS
 |                    |     |
 |all_db              |0    |
 
-# Funciones
+## Funciones
 
 Lista de funciones para el manejo de bases de datos
 
@@ -99,15 +91,15 @@ Lista de funciones para el manejo de bases de datos
 
 | Nombre            |Valor equivalente|
 |:------------------|:---------------:|
-| dbms_sqlite       | 1  |
+| dbms_sqlite       | 1               |
 
 * modo
 
 | Nombre            |Valor equivalente|
 |:------------------|:---------------:|
-| db_create         | 1  |
-| db_readonly       | 2  |
-| db_readwrite      | 3  |
+| db_create         | 1               |
+| db_readonly       | 2               |
+| db_readwrite      | 3               |
 
 ## [db_query()](db_query)
 
@@ -135,61 +127,83 @@ Lista de funciones para el manejo de bases de datos
 | Valor       | Equivalente | Significado          |
 |:------------|:-----------:|:---------------------|
 | all_db      | 0           | Todas las bases de datos |
-| el valor retornado por la función db_open() |   |    |
+| El valor retornado por la función db_open() |   |    |
 
-# Manejo de tablas en las bases de datos
+## Manejo de tablas en las bases de datos
 
 ## [dbtable_new()](dbtable_new)
 
 **INT** DBTABLE_NEW(**INT** db_id, **STRING** nombre_tabla)
 
 * db_id
-  * el valor retornado por la función db_open()
+
+| Valor                                      |
+|:------------------------------------------:|
+| Valor retornado por la función db_open()   |
 
 ## [dbtable_add_field()](dbtable_add_field)
 
 **INT** DBTABLE_ADD_FIELD(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_campo, **STRING** campo_tipo, **STRING** valor_por_defecto, **INT** no_nulo)
 
-* DB_ID valores:
-  * valor retornado por la función db_open()
+* db_id
 
-* NO_NULO valores:
-  * 0 = puede ser nulo
-  * 1 = debe ser no nulo
+| Valor                                      |
+|:------------------------------------------:|
+| Valor retornado por la función db_open()   |
+
+* no_nulo
+
+|Valor   | Significado     |
+|:------:|:----------------|
+| 0      | puede ser nulo  |
+| 1      | debe ser nulo   |
 
 ## [dbtable_insert_record()](dbtable_insert_record)
 
 **INT** DBTABLE_INSERT_RECORD(**INT** db_id, **STRING** nombre_tabla, **STRING** campos, **STRING** valores_de_campos)
 
-* DB_ID valores:
-  * valores retornados por la función db_open()
+* db_id
+
+| Valor                                      |
+|:------------------------------------------:|
+| Valor retornado por la función db_open()   |
   
-* CAMPOS valores:
-  * lista de nombres_de_campos separados por comas
-    * (**ejemplo 1:** "Nombre, Apellido")
-    * (**ejemplo 2:** "")
-  
-* VALORES_DE_CAMPOS valores:
-  * lista de valores_de_campos encerrados en '' y separados por comas
-    *  (**ejemplo:** "'Gemix', 'Studio', '1.0'"), si los campos son **""**, la lista debe ser igual al número de campos que hay en la tabla. 
+* campos
+
+| Valor                                       | Ejemplo            |
+|:--------------------------------------------|:-------------------|
+| Lista nombres_de_campos separados por comas | "Nombre, Apellido" |
+|                                             |  ""                |
+
+* valores_de_campos
+
+| Valor                           | Ejemplo               |
+|:--------------------------------|:----------------------|
+| Lista de valores_de_campos encerrados en ' ' y separados por comas | "'Gemix', 'Studio', '1.0'". Si los campos son "", la lista debe ser igual al número de campos que hay en la tabla. |
 
 ## [dbtable_delete_record()](dbtable_delete_record)
 
 **INT** DBTABLE_DELETE_RECORD(**INT** db_id, **STRING** nombre_tabla, **UINT32** regsitro)
 
-* DB_ID valores:
-  * valor retornado por la función db_open()
+* db_id
 
-* REGISTRO valores:
-  * all_table_record ( todo el registro de datos de la tabla)
-  *  1 como valor retornado por la función dbtable_get_numrecords()
+| Valor                                      |
+|:------------------------------------------:|
+| Valor retornado por la función db_open()   |
+
+* registro
+
+| Valor            | Equivalente   | Significado    |
+|:-----------------|:-------------:|:---------------|
+| all_table_record | 0             | Todo el registro de datos de la tabla |
+|                  | 1             | Valor retornado por la función dbtable_get_numrecords() |
 
 ## [dbtable_get_numrecords()](dbtable_get_numrecords)
 
 **INT** DBTABLE_GET_NUMRECORDS(**INT** db_id, **STRING** nombre_tabla)
 
 * DB_ID valores:
-	 * valor retornado por la función db_open()
+  * valor retornado por la función db_open()
 
 ## [dbtable_get_query()](dbtable_get_query)
 
@@ -198,29 +212,28 @@ Lista de funciones para el manejo de bases de datos
 * DB_ID valores:
   * valor retornado por la función db_open()
 
-
 ## [dbtable_import()](dbtable_import)
 
 **INT** DBTABLE_IMPORT(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_archivo, **STRING** símbolo_separador)
 
-* DB_ID valores:		  
+* DB_ID valores:
   * valor retornado por la función db_open()
 
 ## [dbtable_export()](dbtable_export)
 
 **INT** DBTABLE_EXPORT(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_campo, **STRING** símbolo_separador)
 
-* DB_ID valores:		  
+* DB_ID valores:
   * valor retornado por la función db_open()
 
 ## [dbtable_delete()](dbtable_delete)
 
 **INT** DBTABLE_DELETE(**INT** db_id, **STRING** nombre_tabla)
 
-* DB_ID valores:		  
+* DB_ID valores:
   * valor retornado por la función db_open()
 
-# Manejo de consultas en las bases de datos
+## Manejo de consultas en las bases de datos
 
 ## [dbquery_evaluate()](db_query_evaluate)
 
@@ -230,7 +243,6 @@ Lista de funciones para el manejo de bases de datos
   * valor retornado por la función db_query() o la funcion dbtable_get_query()
 
 ## [dbquery_get_numfields()](dbquery_get_numfields)
-
 
 **INT** DBQUERY_GET_NUMFIELDS(**INT** consulta_id)
 
@@ -263,17 +275,17 @@ Lista de funciones para el manejo de bases de datos
 * COLUMNA valores:
   * desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1
 
-# Memoria dinámica
+## Memoria dinámica
 
 :warning:
 
-# Constantes
+## Constantes
 
 Lista de constantes del manejo de la memoria dinámica:
-	
-* all_free (en español, todo_libre)
 
-# Funciones
+* all_free 0 (en español, todo_libre)
+
+## Funciones de memoria dinámica
 
 Lista de funciones para el manejo de memoria dinámica:
 
@@ -286,7 +298,7 @@ Lista de funciones para el manejo de memoria dinámica:
 **INT** FREE(**VOID** *manejador_de_memoria)
 
 * MANEJADOR_DE_MEMORIA valores:
-  * all_free (en español, todo_libre)
+  * all_free 0 (en español, todo_libre)
   * o el manejador_de_memoria retornado por la función malloc()
 
 ## [malloc()](malloc)
@@ -303,23 +315,23 @@ Lista de funciones para el manejo de memoria dinámica:
 
 ## [memory_compare()](memory_compare)
 
-**INT** MEMORY_COMPARE(**VOID** *objetivo, **VOID** *procedencia, **UINT** tamaño)
+**INT** MEMORY_COMPARE(**VOID** *objetivo, **VOID** \*procedencia, **UINT** tamaño)
 
-## [memory_copy()](memory_copy) 
+## [memory_copy()](memory_copy)
 
-**INT** MEMORY_COPY(**VOID** *destino, **VOID** *procedencia, **UINT** tamaño)
-	
-## [memory_copyto()](memory_copyto) 
+**INT** MEMORY_COPY(**VOID** *destino, **VOID** \*procedencia, **UINT** tamaño)
 
-**INT** MEMORY_COPYTO(**VOID** *destino, **VOID** *procedencia, **INT** caracter, **UINT** tamaño)
+## [memory_copyto()](memory_copyto)
+
+**INT** MEMORY_COPYTO(**VOID** *destino, **VOID** \*procedencia, **INT** carácter, **UINT** tamaño)
 
 ## [memory_find()](memory_find)
 
-**VOID** *MEMORY_FIND(**VOID** *destino, **VOID** *procedencia, **UINT** tamaño)
+**VOID** *MEMORY_FIND(**VOID** \*destino, **VOID** \*procedencia, **UINT** tamaño)
 
 ## [memory_move()](memory_move)
 
-**INT** MEMORY_MOVE(**VOID** *destino, **VOID** *procedencia, **UINT** tamaño)
+**INT** MEMORY_MOVE(**VOID** \*destino, **VOID** \*procedencia, **UINT** tamaño)
 
 ## [memory_set()](memory_set)
 
@@ -357,7 +369,7 @@ Lista de funciones para el manejo de memoria dinámica:
 ## [memory_free()](memory_free)
 
 **INT** MEMORY_FREE()
-	
+
 ## [memory_system()](memory_system)
 
 **INT** MEMORY_SYSTEM()
