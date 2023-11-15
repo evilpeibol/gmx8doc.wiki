@@ -59,9 +59,10 @@
 
 ### ![](imagenes/iconos/16/informacion.png) DOCUMENTACIÓN
 
-![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390) 2023-2024.
-
 **Tipo de licencia:** [CC BY 4.0 Deed](https://creativecommons.org/licenses/by/4.0/deed.es)
+
+![](imagenes/iconos/16/evilpeibol.png) [**_evilpeibol_**](https://github.com/evilpeibol)
+[evilpeibol en Gemix Studio](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=390) 2023-2024.
 
 ---
 
