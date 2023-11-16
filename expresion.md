@@ -13,7 +13,7 @@ Como valores se pueden utilizar únicamente números enteros dentro del rango (m
 
 Estas expresiones serán evaluadas cuando se ejecute la sentencia que las contiene dentro del programa.
 
-### Operandos para utilizar en una expresión
+## Operandos para utilizar en una expresión
 
 - [Constantes](constante).
 - Valores numéricos.
@@ -57,10 +57,16 @@ Pulse sobre [Evaluación de una expresión](expresion) para ver el orden en el q
 
 ### Algunos ejemplos de expresiones válidas
 
-* -33
-* 44-2*22
-* id
-* x+1
-* (angle*3)/2-pi/2
-* (x+y)/2
-* abs(x-y)*3-pow(x, 2)
+-33
+
+44-2*22
+
+id
+
+x+1
+
+(angle*3)/2-pi/2
+
+(x+y)/2
+
+abs(x-y)*3-pow(x, 2)

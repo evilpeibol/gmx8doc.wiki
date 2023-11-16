@@ -1,4 +1,4 @@
-# Cabecera del programa ![](imagenes/iconos/32/cabecera.png)
+# Cabecera del programa
 
 Todos los programas deben comenzar con la palabra reservada [program](program) seguida del [nombre](nombre) y un símbolo [;](punto_y_coma) (punto y coma).
 
@@ -6,8 +6,9 @@ Todos los programas deben comenzar con la palabra reservada [program](program) s
 
 Esta cabecera es obligatoria en todos los programas. Antes de la misma, únicamente pueden aparecer las [opciones de compilación](opciones_de_compilacion) `compiler_options`.
 
-### Ejemplo
-```javascript
+Ejemplo
+
+```gemix
 compiler_options _max_process=64,_no_id_check;
 
 program nombre_del_programa;
