@@ -423,3 +423,34 @@ manejador_de_memoria
 | seek_end                | 2     |
 
 ### Variables para el manejo de archivos
+
+| Nombre | Valores | Equivalente|
+|:-------|:--------|:-----------|
+| **int** unit_size | = 4 |     |
+|        | byte_unit| 1         |
+|        | int_unit |	4         |
+
+```gemix
+struct dirinfo
+	  INT      files   (= 0)
+	  STRING **name    (= NULL)
+END
+```
+	  
+```gemix
+STRUCT fileinfo
+	  STRING fullpath[1024]	(= NULL)
+	  INT drive			(= 0)
+	  STRING dir[255]		(= NULL)
+	  STRING name[255]		(= NULL)
+	  STRING ext[255]		(= NULL)
+	  INT size			(= 0)
+	  INT day			(= 0)
+	  INT month			(= 0)
+	  INT year			(= 0)
+	  INT hour			(= 0)
+	  INT min			(= 0)
+	  INT sec			(= 0)
+	  INT attrib			(= 0)
+END
+```
