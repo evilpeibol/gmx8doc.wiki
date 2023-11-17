@@ -1,4 +1,4 @@
-# BYTE
+# Byte
 
 **WORD** - Datos numéricos enteros entre 0 y 65535 (enteros de 16 bit sin signo).
 

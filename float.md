@@ -1,4 +1,4 @@
-# FLOAT
+# Float
 
 **FLOAT** - Datos numéricos con decimales entre 3.4E-38 y 3.4E+38 (decimales de 32 bit).
 

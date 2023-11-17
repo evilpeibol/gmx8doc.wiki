@@ -1,8 +1,8 @@
-# FNT
+# Fnt
 
 Contiene archivos de imágenes que componen la estructura de un tipo de fuente, empleada para texto.
 
-**Vista previa de una fuente tipográfica FNT:**
+## Vista previa de una fuente tipográfica fnt
 
 !["Imagen de ejemplo de una fuente hecha con Fnt editor"](imagenes/entorno/fnt-ejemplo.png)
 

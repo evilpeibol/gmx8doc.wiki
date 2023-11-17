@@ -1,6 +1,6 @@
 # ![Gemix Studio](imagenes/logos/gemix_logo.png)
 
-## AGRADECIMIENTOS
+## Agradecimientos
 
 !["Imagen de CicTec"](imagenes/iconos/32/gemix.png) [**CicTec**](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53)
 

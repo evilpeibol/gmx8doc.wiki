@@ -20,37 +20,43 @@ También se pueden declarar tablas de varios tipos y en cualquier sección ([glo
 
 ### Varios ejemplos de declaración de tablas
 
-```javascript
+Tabla **[int](int)** de 4 elementos (de Mitabla[0] a Mitabla[3])
+
+```gemix
 Mitabla[3];
 ```
-- Tabla **[int](int)** de 4 elementos (de Mitabla[0] a Mitabla[3]).
 
-```javascript
+Tabla **[int](int)** de 5 elementos (de tab[0] a tab[4])
+  
+```gemix
 int tab[]=1,2,3,4,5;
 ```
-- Tabla **[int](int)** de 5 elementos (de tab[0] a tab[4]).
 
-```javascript
+Tabla **[word](word)** de 2 elementos
+
+```gemix
 word tword[1];
 ```
-- Tabla **[word](word)** de 2 elementos.
 
-```javascript
+Tabla **[byte](byte)** de 4 elementos (inicializada a 11,22,0,0)
+
+```gemix
 byte tbyte[3]=11,22;
 ```
-- Tabla **[byte](byte)** de 4 elementos (inicializada a 11,22,0,0).
 
-```javascript
+Cadena de texto de hasta 256 caracteres (inicializada a "")
+
+```gemix
 string p;
 ```
-- Cadena de texto de hasta 256 caracteres (inicializada a "").
 
-```javascript
+Cadena de texto de hasta 33 caracteres (inicializada a "hola")
+
+```gemix
 string q[32]= "hola";
-``` 
-- Cadena de texto de hasta 33 caracteres (inicializada a "hola").
+```
 
-### Consideraciones sobre las tablas
+## Consideraciones sobre las tablas
 
 1. Si no se indica el tipo de la tabla, esta será de tipo [int](int).
 2. Si se inicializa la tabla (con una lista de constantes), puede omitirse la longitud entre corchetes.
@@ -62,11 +68,11 @@ Se permite acceder al elemento 0 simplemente con el nombre de la tabla, como si 
 
 **Nota:** No será posible obtener el [offset](offset) de un elemento de una tabla [bute](byte), [word](word) o [string](string) (como `offset byte[1]`), para acceder a este elemento externamente se deberá utilizar, en todo caso, los datos de tipo [pointer](pointer).
 
-### Las tablas multidimensionales.
+## Las tablas multidimensionales
 
 Se pueden declarar tablas [int](int), [word](word) o [byte](byte) de 1, 2 o 3 dimensiones. Tanto la declaración de estas como el acceso a las mismas se debe hacer separando las dimensiones con comas. Por ejemplo, la siguiente declaración:
 
- ```javascript
+ ```gemix
  byte tabla[255,255];
  ```
 

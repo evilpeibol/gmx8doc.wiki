@@ -1,50 +1,50 @@
-# Sentencia CONTINUE
+# Continue
 
-Una sentencia [CONTINUE](continue) dentro de un bucle forzará al programa a finalizar la iteración actual del mismo y comenzar la siguiente.
+Una sentencia continue dentro de un bucle forzará al programa a finalizar la iteración actual del mismo y comenzar la siguiente.
 
-Se denomina iteración a cada ejecución del grupo de sentencias interior a un bucle (las sentencias entre un [LOOP](loop) y su [END](end), por ejemplo).
+Se denomina iteración a cada ejecución del grupo de sentencias interior a un bucle (las sentencias entre un [loop](loop) y su [end](end), por ejemplo).
 
 No se puede poner esta sentencia más que dentro de los siguientes bucles:
 
-`LOOP ... END`
+`loop ... end`
 
-* Un [CONTINUE](continue) dentro de este bucle saltará al [LOOP](loop).
+Un continue dentro de este bucle saltará al [loop](loop).
 
-`FROM .. TO .. STEP .. ... END`
+`from .. to .. step .. ... end`
 
-* Un [CONTINUE](continue) dentro de este bucle realizará el incremento ([STEP](step)) y, si no se ha pasado el valor indicado en el [TO](to), continuará el programa al inicio del bucle.
+Un continue dentro de este bucle realizará el incremento ([step](step)) y, si no se ha pasado el valor indicado en el [to](to), continuará el programa al inicio del bucle.
 
-`REPEAT ... UNTIL (..)`
+`repeat ... until (..)`
 
-* Un [CONTINUE](continue) dentro de este bucle saltará al [UNTIL](until).
+Un continue dentro de este bucle saltará al [until](until).
 
-`WHILE ( .. ) ... END`
+`while ( .. ) ... end`
 
-* Un [CONTINUE](continue) dentro de este bucle saltará al [WHILE](while).
+Un continue dentro de este bucle saltará al [while](while).
 
-`FOR ( .. ; .. ; .. ) ... END`
+`for ( .. ; .. ; .. ) ... end`
 
-Un [CONTINUE](continue) dentro de este bucle realizará el incremento y la comparación; si ésta última resulta cierta continuará el programa al inicio del bucle, si resulta falsa el programa continuará tras el [END](end) del [FOR](for).
+Un continue dentro de este bucle realizará el incremento y la comparación; si ésta última resulta cierta continuará el programa al inicio del bucle, si resulta falsa el programa continuará tras el [end](end) del [for](for).
 
-En caso de haber varios bucles anidados (unos dentro de otros) la sentencia [CONTINUE](continue) tendrá efecto únicamente en el bucle más interior de ellos.
+En caso de haber varios bucles anidados (unos dentro de otros) la sentencia continue tendrá efecto únicamente en el bucle más interior de ellos.
 
-**Ejemplo:**
+## Ejemplo
 
-```javascript
-PROGRAM ejemplo;
-    BEGIN
-        FOR (x=0, y=0;x<10;x++)
-            IF (x<5) CONTINUE; END
+```gemix copy
+program ejemplo;
+    begin
+        for (x=0, y=0;x<10;x++)
+            if (x<5) continue; end
             y++;
-        END
-    END
+        end
+    end
 ```
 
-En este ejemplo, tras ejecutarse el bucle completo, x valdrá 10 e y valdrá 5, pues mientras x es menor que 5 la sentencia [CONTINUE](continue) impide que se ejecute la sentencia y++;.
+En este ejemplo, tras ejecutarse el bucle completo, x valdrá 10 e y valdrá 5, pues mientras x es menor que 5 la sentencia continue impide que se ejecute la sentencia y++;.
 
-**Importante**
+## Importante
 
-La sentencia [CONTINUE](continue) no es válida dentro de sentencias [IF](if), ni [SWITCH](switch) (ni las secciones [CASE](case) de esta sentencia), ni sentencias [CLONE](clone) (ya que estas sentencias no implementan bucles y, por tanto, no realizan iteraciones).
+La sentencia continue no es válida dentro de sentencias [if](if), ni [switch](switch) (ni las secciones [case](case) de esta sentencia), ni sentencias [clone](clone) (ya que estas sentencias no implementan bucles y, por tanto, no realizan iteraciones).
 
 ---
 

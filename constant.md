@@ -1,6 +1,6 @@
 # Declaración de constantes
 
-```javascript
+```gemix
 const
    nombre_de_la_constante;
 ```
@@ -15,9 +15,9 @@ Esta sección establece entonces una relación de nombres que van a representar 
 
 Esta sección debe comenzar obligatoriamente con la palabra reservada [const](const) y, a continuación, por cada constante declarada debe aparecer su nombre seguido del símbolo [=](asignacion) (símbolo de asignación) y una expresión constante (valor numérico). Tras la declaración de cada constante debe venir el símbolo [;](punto_y_coma) (punto y coma).
 
-**Ejemplo:**
+## Ejemplo
 
-```javascript
+```gemix
 program ejemplo;
 const
    máximo_vidas=3;

@@ -25,7 +25,7 @@ Estas expresiones serán evaluadas cuando se ejecute la sentencia que las contie
 
 ### Operadores para utilizar en una expresión
 
-| OPERADOR | SINÓNIMO |        |
+| Operador | Sinónimo |        |
 |:--------:|:--------:|--------|
 | +        |          | Suma   |
 | -        |          | Resta (o negación de signo) |
@@ -57,16 +57,16 @@ Pulse sobre [Evaluación de una expresión](expresion) para ver el orden en el q
 
 ### Algunos ejemplos de expresiones válidas
 
--33
+`-33`
 
-44-2*22
+`44-2*22`
 
-id
+`id`
 
-x+1
+`x+1`
 
-(angle*3)/2-pi/2
+`(angle*3)/2-pi/2`
 
-(x+y)/2
+`(x+y)/2`
 
-abs(x-y)*3-pow(x, 2)
+`abs(x-y)*3-pow(x, 2)`

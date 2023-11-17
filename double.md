@@ -1,4 +1,4 @@
-# DOUBLE
+# Double
 
 **DOUBLE** - Datos numéricos con decimales de precisión doble entre 1.7E-308 a 1.7E+308 (decimales de 64 bit).
 

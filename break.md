@@ -1,8 +1,6 @@
-# Sentencia BREAK
+# Break
 
-Una sentencia BREAK dentro de un bucle lo finalizará de forma inmediata, continuando el programa por la sentencia siguiente a dicho bucle. No se puede poner esta sentencia más que dentro de los 
-siguientes bucles:
-
+Una sentencia break dentro de un bucle lo finalizará de forma inmediata, continuando el programa por la sentencia siguiente a dicho bucle. No se puede poner esta sentencia más que dentro de los siguientes bucles:
 
 * [loop](loop) ... [end](end)
 
@@ -14,33 +12,32 @@ siguientes bucles:
 
 * [for](for) ( .. ; .. ; .. ) ... [end](end)
 
+Un [break](break) provocará que el programa continúe ejecutándose tras el [end](end) o [until](until) del bucle más cercano a la sentencia.
 
-Un [BREAK](break) provocará que el programa continúe ejecutándose tras el [END](end) o [UNTIL](until) del bucle más cercano a la sentencia.
+En caso de haber varios bucles anidados (unos dentro de otros) la sentencia [break](break) saldrá únicamente del bucle más interior de ellos.
 
-En caso de haber varios bucles anidados (unos dentro de otros) la sentencia [BREAK](break) saldrá únicamente del bucle más interior de ellos.
+## Ejemplo
 
-**Ejemplo:**
-
-```javascript
-PROGRAM ejemplo_break;
-    BEGIN
-        LOOP
-            REPEAT
-                IF (key(_esc)) BREAK; END
-                //...
-            UNTIL (x==0);
-        //...
-        END
-    END
+```gemix copy
+program ejemplo_break;
+begin
+    loop
+        repeat
+            if (key(_esc)) break; end
+            // ...
+        until (x==0);
+    // ...
+    end
+end
 ```
 
-En este ejemplo la sentencia BREAK saldrá del [REPEAT](repeat) ... [UNTIL](until) (cuando se pulse la tecla ESC), pero no del [LOOP](loop) ... [END](end).
+En este ejemplo la sentencia break saldrá del [repeat](repeat) ... [until](until) (cuando se pulse la tecla ESC), pero no del [loop](loop) ... [end](end).
 
 Importante
 
-La sentencia [BREAK](break) no es válida para finalizar sentencias IF, ni [SWITCH](switch) (ni las secciones [CASE](case) de esta sentencia), ni sentencias [CLONE](clone).
+La sentencia [break](break) no es válida para finalizar sentencias if, ni [switch](switch) (ni las secciones [case](case) de esta sentencia), ni sentencias [clone](clone).
 
-[BREAK](break) sólo puede finalizar las sentencias que implementan un bucle.
+[break](break) sólo puede finalizar las sentencias que implementan un bucle.
 
 ---
 

@@ -69,7 +69,6 @@ Constantes de gestión de bases de datos.
 |                    |     |
 |all_db              |0    |
 
-
 ## Manejo de bases de datos
 
 ### [db_open()](db_open)
@@ -428,29 +427,29 @@ manejador_de_memoria
 |:-------|:--------|:-----------|
 | **int** unit_size | = 4 |     |
 |        | byte_unit| 1         |
-|        | int_unit |	4         |
+|        | int_unit | 4         |
 
 ```gemix
 struct dirinfo
-	  INT      files   (= 0)
-	  STRING **name    (= NULL)
-END
+   int files (= 0)
+   string **name (= nulo)
+end
 ```
-	  
+
 ```gemix
-STRUCT fileinfo
-	  STRING fullpath[1024]	(= NULL)
-	  INT drive			(= 0)
-	  STRING dir[255]		(= NULL)
-	  STRING name[255]		(= NULL)
-	  STRING ext[255]		(= NULL)
-	  INT size			(= 0)
-	  INT day			(= 0)
-	  INT month			(= 0)
-	  INT year			(= 0)
-	  INT hour			(= 0)
-	  INT min			(= 0)
-	  INT sec			(= 0)
-	  INT attrib			(= 0)
-END
+struct fileinfo
+    string fullpath[1024] (= NULL)
+    drive                 (= 0)
+    string dir[255]       (= NULL)
+    string name[255]      (= NULL)
+    string ext[255]       (= NULL)
+    int size              (= 0)
+    int day               (= 0)
+    int month             (= 0)
+    int year              (= 0)
+    int hour              (= 0)
+    int min               (= 0)
+    int sec               (= 0)
+    int attrib            (= 0)
+end
 ```
