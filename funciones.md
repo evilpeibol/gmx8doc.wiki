@@ -41,7 +41,7 @@ Están dispuestas por su nombre y su valor numérico equivalente.
 
 ### [qsort()](qsort)
 
-**INT** QSORT(**INT** nombre_estructura, **INT** nombre_campo, **INT** modo)
+**int** qsort(**int** nombre_estructura, **int** nombre_campo, **int** modo)
 
 modo
 
@@ -74,7 +74,7 @@ Constantes de gestión de bases de datos.
 
 ### [db_open()](db_open)
 
-**INT** DB_OPEN(**STRING** db_nombre, **INT** db_administrador, **INT** modo)
+**int** db_open(**string** db_nombre, **int** db_administrador, **int** modo)
 
 db_administrador
 
@@ -92,7 +92,7 @@ modo
 
 ### [db_query()](db_query)
 
-**INT** DB_QUERY(**INT** db_id, **STRING** consulta, **INT** evaluación)
+**int** db_query(**int** db_id, **string** consulta, **int** evaluación)
 
 db_id
 
@@ -109,7 +109,7 @@ evaluación
 
 ### [db_close()](db_close)
 
-**INT** DB_CLOSE(**INT** db_id)
+**int** db_close(**int** db_id)
 
 db_id
 
@@ -122,7 +122,7 @@ db_id
 
 ### [dbtable_new()](dbtable_new)
 
-**INT** DBTABLE_NEW(**INT** db_id, **STRING** nombre_tabla)
+**int** dbtable_new(**int** db_id, **string** nombre_tabla)
 
 db_id
 
@@ -132,7 +132,7 @@ db_id
 
 ### [dbtable_add_field()](dbtable_add_field)
 
-**INT** DBTABLE_ADD_FIELD(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_campo, **STRING** campo_tipo, **STRING** valor_por_defecto, **INT** no_nulo)
+**int** dbtable_add_field(**int** db_id, **string** nombre_tabla, **string** nombre_campo, **string** campo_tipo, **string** valor_por_defecto, **int** no_nulo)
 
 db_id
 
@@ -149,7 +149,7 @@ no_nulo
 
 ### [dbtable_insert_record()](dbtable_insert_record)
 
-**INT** DBTABLE_INSERT_RECORD(**INT** db_id, **STRING** nombre_tabla, **STRING** campos, **STRING** valores_de_campos)
+**int** dbtable_insert_record(**int** db_id, **string** nombre_tabla, **string** campos, **string** valores_de_campos)
 
 db_id
 
@@ -172,7 +172,7 @@ valores_de_campos
 
 ### [dbtable_delete_record()](dbtable_delete_record)
 
-**INT** DBTABLE_DELETE_RECORD(**INT** db_id, **STRING** nombre_tabla, **UINT32** regsitro)
+**int** dbtable_delete_record(**int** db_id, **string** nombre_tabla, **uint32** regsitro)
 
 db_id
 
@@ -189,7 +189,7 @@ registro
 
 ### [dbtable_get_numrecords()](dbtable_get_numrecords)
 
-**INT** DBTABLE_GET_NUMRECORDS(**INT** db_id, **STRING** nombre_tabla)
+**int** dbtable_get_numrecords(**int** db_id, **string** nombre_tabla)
 
 db_id
 
@@ -199,7 +199,7 @@ db_id
 
 ### [dbtable_get_query()](dbtable_get_query)
 
-**INT** DBTABLE_GET_QUERY(**INT** db_id, **STRING** nombre_tabla)
+**int** dbtable_get_query(**int** db_id, **string** nombre_tabla)
 
 db_id
 
@@ -209,7 +209,7 @@ db_id
 
 ### [dbtable_import()](dbtable_import)
 
-**INT** DBTABLE_IMPORT(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_archivo, **STRING** símbolo_separador)
+**int** dbtable_import(**int** db_id, **string** nombre_tabla, **string** nombre_archivo, **string** símbolo_separador)
 
 db_id
 
@@ -219,7 +219,7 @@ db_id
 
 ### [dbtable_export()](dbtable_export)
 
-**INT** DBTABLE_EXPORT(**INT** db_id, **STRING** nombre_tabla, **STRING** nombre_campo, **STRING** símbolo_separador)
+**int** dbtable_export(**int** db_id, **string** nombre_tabla, **string** nombre_campo, **string** símbolo_separador)
 
 db_id
 
@@ -229,7 +229,7 @@ db_id
 
 ### [dbtable_delete()](dbtable_delete)
 
-**INT** DBTABLE_DELETE(**INT** db_id, **STRING** nombre_tabla)
+**int** dbtable_delete(**int** db_id, **string** nombre_tabla)
 
 db_id
 
@@ -241,7 +241,7 @@ db_id
 
 ### [dbquery_evaluate()](db_query_evaluate)
 
-**INT** DBQUERY_EVALUATE(**INT** consulta_id)
+**int** dbquery_evaluate(**int** consulta_id)
 
 consulta_id
 
@@ -253,7 +253,7 @@ db_id
 
 ### [dbquery_get_numfields()](dbquery_get_numfields)
 
-**INT** DBQUERY_GET_NUMFIELDS(**INT** consulta_id)
+**int** dbquery_get_numfields(**int** consulta_id)
 
 db_id
 
@@ -263,7 +263,7 @@ db_id
 
 ### [dbquery_get_type()](dbquery_get_type)
 
-**INT** DBQUERY_GET_TYPE(**INT** consulta_id, **INT** columna)
+**int** dbquery_get_type(**int** consulta_id, **int** columna)
 
 consulta_id
 
@@ -279,13 +279,13 @@ columna
 
 ### [dbquery_get_value()](dbquery_get_value)
 
-**INT** DBQUERY_GET_VALUE(**INT** consulta_id, **INT** columna, **INT32**  *valor)
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **int32**  *valor)
 
-**INT** DBQUERY_GET_VALUE(**INT** consulta_id, **INT** columna, **INT64**  *valor) _-> (overload 1)_
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **int64**  *valor) _-> (overload 1)_
 
-**INT** DBQUERY_GET_VALUE(**INT** consulta_id, **INT** column, **REAL64** *valor) _-> (overload 2)_
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **real64** *valor) _-> (overload 2)_
 
-**INT** DBQUERY_GET_VALUE(**INT** consulta_id, **INT** columna, **STRING** *valor) _-> (overload 3)_
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **string** *valor) _-> (overload 3)_
 
 consulta_id
 
@@ -313,11 +313,11 @@ Lista de funciones para el manejo de la memoria dinámica.
 
 ### [encode()](encode)
 
-**INT** ENCODE(**VOID** \*información, **INT** tamaño, **STRING** clave)
+**int** encode(**void** \*información, **int** tamaño, **string** clave)
 
 ### [free()](free)
 
-**INT** FREE(**VOID** *manejador_de_memoria)
+**int** free(**void** *manejador_de_memoria)
 
 manejador_de_memoria
 
@@ -328,65 +328,65 @@ manejador_de_memoria
 
 ### [malloc()](malloc)
 
-**VOID** *MALLOC(**INT** elementos)
+**void** \*malloc(**int** elementos)
 
 ### [memory_new()](memory_new)
 
-**VOID** *MEMORY_NEW(**INT** tamaño)
+**void** \*memory_new(**int** tamaño)
 
 ### [memory_clear()](memory_clear)
 
-**INT** MEMORY_CLEAR(**VOID** \*objetivo, **UINT** tamaño)
+**int** memory_clear(**void** \*objetivo, **uint** tamaño)
 
 ### [memory_compare()](memory_compare)
 
-**INT** MEMORY_COMPARE(**VOID** *objetivo, **VOID** \*procedencia, **UINT** tamaño)
+**int** memory_compare(**void** *objetivo, **void** \*procedencia, **uint** tamaño)
 
 ### [memory_copy()](memory_copy)
 
-**INT** MEMORY_COPY(**VOID** *destino, **VOID** \*procedencia, **UINT** tamaño)
+**int** memory_copy(**void** *destino, **void** \*procedencia, **uint** tamaño)
 
 ### [memory_copyto()](memory_copyto)
 
-**INT** MEMORY_COPYTO(**VOID** \*destino, **VOID** \*procedencia, **INT** carácter, **UINT** tamaño)
+**int** memory_copyto(**void** \*destino, **void** \*procedencia, **int** carácter, **uint** tamaño)
 
 ### [memory_find()](memory_find)
 
-**VOID** *MEMORY_FIND(**VOID** \*destino, **VOID** \*procedencia, **UINT** tamaño)
+**void** \*memory_find(**void** \*destino, **void** \*procedencia, **uint** tamaño)
 
 ### [memory_move()](memory_move)
 
-**INT** MEMORY_MOVE(**VOID** \*destino, **VOID** \*procedencia, **UINT** tamaño)
+**int** memory_move(**void** \*destino, **void** \*procedencia, **uint** tamaño)
 
 ### [memory_set()](memory_set)
 
-**INT** MEMORY_SET(**BOOL**   \*destino, **BOOL** valor, **UINT** tamaño)
+**int** memory_set(**bool**   \*destino, **bool** valor, **uint** tamaño)
 
-**INT** MEMORY_SET(**INT8** \*destino, **INT** valor, **UINT** tamaño) _-> (overload 1)_
+**int** memory_set(**int8** \*destino, **int** valor, **uint** tamaño) _-> (overload 1)_
 
-**INT** MEMORY_SET(**INT16**  \*destino, **INT** valor, **UINT** tamaño) _-> (overload 2)_
+**int** memory_set(**int16**  \*destino, **int** valor, **uint** tamaño) _-> (overload 2)_
 
-**INT** MEMORY_SET(**INT32**  \*destino, **INT** valor, **UINT** tamaño) _-> (overload 3)_
+**int** memory_set(**int32**  \*destino, **int** valor, **uint** tamaño) _-> (overload 3)_
 
-**INT** MEMORY_SET(**INT64**  \*destino, **INT** valor, **UINT** tamaño) _-> (overload 4)_
+**int** memory_set(**int64**  \*destino, **int** valor, **uint** tamaño) _-> (overload 4)_
 
-**INT** MEMORY_SET(**UINT8**  \*destino, **UINT** valor, **UINT** tamaño) _-> (overload 5)_
+**int** memory_set(**uint8**  \*destino, **uint** valor, **uint** tamaño) _-> (overload 5)_
 
-**INT** MEMORY_SET(**UINT16** \*destino, **UINT** valor, **UINT** tamaño) _-> (overload 6)_
+**int** memory_set(**uint16** \*destino, **uint** valor, **uint** tamaño) _-> (overload 6)_
 
-**INT** MEMORY_SET(**UINT32** \*destino, **UINT** valor, **UINT** tamaño) _-> (overload 7)_
+**int** memory_set(**uint32** \*destino, **uint** valor, **uint** tamaño) _-> (overload 7)_
 
-**INT** MEMORY_SET(**UINT64** \*destino, **UINT** valor, **UINT** tamaño) _-> (overload 8)_
+**int** memory_set(**uint64** \*destino, **uint** valor, **uint** tamaño) _-> (overload 8)_
 
-**INT** MEMORY_SET(**REAL32** \*destino, **REAL32** valor, **UINT** tamaño) _-> (overload 9)_
+**int** memory_set(**real32** \*destino, **real32** valor, **uint** tamaño) _-> (overload 9)_
 
-**INT** MEMORY_SET(**REAL64** *destino, **REAL64** valor, **UINT** tamaño) _-> (overload 10)_
+**int** memory_set(**real64** *destino, **real64** valor, **uint** tamaño) _-> (overload 10)_
 
-**INT** MEMORY_SET(**VOID** \*destino, **INT** valor, **UINT** tamaño) _-> (overload 11)_
+**int** memory_set(**void** \*destino, **int** valor, **uint** tamaño) _-> (overload 11)_
 
 ### [memory_delete()](memory_delete)
 
-**INT** MEMORY_DELETE(**VOID** *manejador_de_memoria)
+**int** memory_delete(**void** \*manejador_de_memoria)
 
 manejador_de_memoria
 
@@ -396,11 +396,11 @@ manejador_de_memoria
 
 ### [memory_free()](memory_free)
 
-**INT** MEMORY_FREE()
+**int** memory_free()
 
 ### [memory_system()](memory_system)
 
-**INT** MEMORY_SYSTEM()
+**int** memory_system()
 
 ## Archivos
 
