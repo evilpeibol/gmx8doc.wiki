@@ -12,7 +12,7 @@ Para declarar una variable debe indicarse el tipo ([int](int), [word](word) o [b
 
 ## Tipos de variables
 
-[int](int) - Variables numéricas enteras entre -2147483648 y +2147483647 ([min_int](min_int) ... [max_int](max_int)). 
+[int](int) - Variables numéricas enteras entre -2147483648 y +2147483647 ([min_int](min_int) ... [max_int](max_int)).
 
 La palabra reservada [int](int) puede omitirse, ya que todos los datos serán de este tipo por defecto (enteros de 32 bit con signo).
 

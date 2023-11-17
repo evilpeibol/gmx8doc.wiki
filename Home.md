@@ -1,27 +1,29 @@
-![Gemix Studio](imagenes/logos/gemix_logo.png)
+# ![Gemix Studio](imagenes/logos/gemix_logo.png)
 
-# ¿Qué es Gemix Studio?
+## ¿Qué es Gemix Studio?
 
 También llamado **Gemix**:
 
 Lenguaje de programación orientado a la creación de videojuegos, creado por el programador [CicTec](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53). Es una continuación de Div Games Studio.
 
-**Soporta oficialmente:**
-* ![](imagenes/iconos/16/windows-flaticon.png) Windows 64bit y 32bit
-* ![](imagenes/iconos/16/linux-flaticon.png) Linux
-  
-**Próximamente:**
-* ![](imagenes/iconos/16/android-flaticon.png) ~~Android~~
-* ![](imagenes/iconos/16/macosx-flaticon.png) ~~Mac OSX~~
-* ![](imagenes/iconos/16/ios-flaticon.png) ~~iOS~~
-  
+### Soporta oficialmente
 
+* ![Icono de Windows](imagenes/iconos/16/windows-flaticon.png) Windows 64bit y 32bit
+* ![Icono de Linux](imagenes/iconos/16/linux-flaticon.png) Linux
 
-**Gemix** permite utilizar **extensiones** creadas por los propios usuarios. Estas extensiones (o librerías) aportan características nuevas al lenguaje.
+### Próximamente
+
+* ![Icono de Android](imagenes/iconos/16/android-flaticon.png) ~~Android~~
+* ![Icono de Mac OSX](imagenes/iconos/16/macosx-flaticon.png) ~~Mac OSX~~
+* ![Icono de ios](imagenes/iconos/16/ios-flaticon.png) ~~iOS~~
+
+## Extensiones creadas por los propios usuarios
+
+Gemix permite utilizar extensiones (módulos o librerías) de terceros, que aportan características nuevas al lenguaje.
 
 La mayor parte del código de Gemix es ejecutado como extensiones del intérprete principal, permitiendo el uso de las librerías estrictamente necesarias. Con este comportamiento queda optimizado el uso de recursos. También permite reemplazar una librería por otra distinta.
 
-# El Origen de Gemix Studio
+## El Origen de Gemix Studio
 
 En la década de 1990, Daniel Navarro Medrano creó una herramienta orientada a la creación de videojuegos de 32 bits bajo MS-DOS. El nuevo lenguaje, de nombre DIV Games Studio, combinaba características de C y Pascal, con un entorno completo que permitía la creación y edición de todos los aspectos de los proyectos: programación, edición gráfica y sonora, y un largo etc.
 

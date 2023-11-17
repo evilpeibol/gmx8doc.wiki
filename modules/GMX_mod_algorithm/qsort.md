@@ -2,7 +2,7 @@
 
 ## Definición
 
-**INT** QSRT(**INT** estructura, **INT** campo, **INT** modo)
+**int** qsort(**int** estructura, **int** campo, **int** modo)
 
 ## Parámetros
 
@@ -14,7 +14,7 @@
 
 ## Retorna
 
-**int** - 
+**int** -
 
 ## Descripción
 
@@ -24,17 +24,15 @@ Se requiere únicamente el **nombre de la estructura**, el del **campo que se va
 
 | Modo |                                   |
 |:---:|:----------------------------------:|
-|**0**| Ordenación de menor a mayor (A-Z). |
-|**1**| Ordenación de mayor a menor (Z-A). |
-|**2**| Desordenación aleatoria (Random).  |
+|**0**| Ordenación de menor a mayor (A-Z)  |
+|**1**| Ordenación de mayor a menor (Z-A)  |
+|**2**| Desordenación aleatoria (Random)   |
 
 Se puede utilizar como campo índice cualquiera de los datos contenidos en la estructura, bien se trate de un dato numérico, o de una cadena de texto (en cuyo caso se ordenará alfabéticamente).
 
-## Ejemplo :abcd:
+## Ejemplo
 
-:white_check_mark: Válido para [_case_sensitive](case_sensitive) :white_check_mark:
-
-```copy
+```gemix copy
 program Gemix_ejemplo_qsort;
 global
    struc miestructura[9];
@@ -48,30 +46,8 @@ begin
    // se sitúen los de mayor
    // puntuación al principio.
       
-      qsort(miestructura,puntos,1);
+   qsort(miestructura,puntos,1);
 end
-```
-
-## Ejemplo :capital_abcd:
-
-:no_entry_sign: No usar con [_case_sensitive](case_sensitive) :no_entry_sign:
-
-```javascript copy
-PROGRAM Gemix_ejemplo_qsort;
-GLOBAL
-   STRUCT miestructura[9];
-      STRING nombre[32];
-      puntos;
-      x,y;
-   END
-BEGIN 
-   // Ordena los registros de
-   // miestructura, de forma que
-   // se sitúen los de mayor
-   // puntuación al principio.
-      
-      qsort(miestructura,puntos,1);
-END
 ```
 
 Este ejemplo muestra la utilización de la función qsort() para ordenar una estructura, que puede representar cualquier tipo de objeto dentro de un programa. Sobrescribe la estructura usando los elementos ordenados.
@@ -80,9 +56,9 @@ No es necesario que el campo utilizado como índice (puntos en este caso) sea el
 
 **Nota:** La desordenación de una estructura requiere igualmente un campo que diferencie a los distintos registros de la misma. Esta operación puede ser útil para dotar de "aleatoriedad" a un programa (por ejemplo, para "barajar" un conjunto de cartas).
 
-# Otra información
+## Otra información
 
-## Módulo al que pertenecen
+### Módulo al que pertenecen
 
 [GMX_mod_algorithm](GMX_mod_algorithm)
 

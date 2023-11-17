@@ -1,14 +1,14 @@
 # Y
 
-[LOCAL](local) y
+[local](local) y
 
 `y=0;` // Coordenada vertical del gráfico
 
-Esta variable predefinida es [LOCAL](local), lo que significa que cada proceso tendrá su propio valor en su variable y.
+Esta variable predefinida es [local](local), lo que significa que cada proceso tendrá su propio valor en su variable y.
 
-Las [variables](variable) locales [x](x) e [y](y) de los [procesos](process) definen dónde debe situarse el gráfico de los mismos (definido en la variable local [graph](graph)).
+Las [variables](variable) locales [x](x) e y de los [procesos](process) definen dónde debe situarse el gráfico de los mismos (definido en la variable local [graph](graph)).
 
-La [variable](variable) [local](local) [y](y) define la coordenada vertical del proceso, que se puede definir como un número entero dentro del rango ([min_int](min_int) ... [max_int](max_int)), situándose las coordenadas positivas hacia la derecha y las negativas hacia la izquierda.
+La [variable](variable) [local](local) y define la coordenada vertical del proceso, que se puede definir como un número entero dentro del rango ([min_int](min_int) ... [max_int](max_int)), situándose las coordenadas positivas hacia la derecha y las negativas hacia la izquierda.
 
 Por defecto, estas coordenadas se especificarán en puntos ([píxeles](pixel)), referidos a coordenadas de pantalla, donde la esquina superior izquierda es el punto situado en (0, 0).
 
@@ -18,7 +18,7 @@ Hay varios sistemas de coordenadas que pueden ser utilizados por los [procesos](
 
 ## Resolución de las coordenadas
 
-La [variable](variable) [local](local) [resolution](resolution) indica la precisión de las coordenadas del proceso; por defecto, esta variable valdrá 0 y las coordenadas ([x](x), [y](y)) se especifican en puntos.
+La [variable](variable) [local](local) [resolution](resolution) indica la precisión de las coordenadas del proceso; por defecto, esta variable valdrá 0 y las coordenadas ([x](x), y) se especifican en puntos.
 
 Cuanto mayor sea el valor de [resolution](resolution), más pequeña (y precisa) será la unidad en la que se interpretan las coordenadas, a continuación se muestran algunos ejemplos:
 
@@ -30,11 +30,13 @@ Cuanto mayor sea el valor de [resolution](resolution), más pequeña (y precisa)
 
 `resolution=2;` - Se especifican en mitades de punto.
 
-...
+### Nota
 
-**Nota:** Se puede definir para cada proceso un tipo y resolución de coordenadas diferente, así como cambiarlos en tiempo de ejecución cuando sea necesario.
+Se puede definir para cada proceso un tipo y resolución de coordenadas diferente, así como cambiarlos en tiempo de ejecución cuando sea necesario.
 
-**Importante:** Cuando se sitúa un gráfico en unas coordenadas determinadas, normalmente será el centro del gráfico el que se sitúe en dichas coordenadas.
+### Importante
+
+Cuando se sitúa un gráfico en unas coordenadas determinadas, normalmente será el centro del gráfico el que se sitúe en dichas coordenadas.
 
 Esto se puede cambiar definiendo en el editor gráfico el [punto de control](punto_de_control) número 0 del gráfico del proceso (cuyo código de gráfico se indica en la variable graph).
 

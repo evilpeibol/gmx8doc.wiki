@@ -1,14 +1,14 @@
 # Los bloques function
 
-Los bloques function se comportan de forma análoga a las funciones de otros lenguajes de programación, se ejecutan de forma secuencial (y no en paralelo como los bloques [process](process), no retornando hasta que no han terminado.
+Los bloques function se comportan de forma análoga a las funciones de otros lenguajes de programación, se ejecutan de forma secuencial, y no en paralelo como los bloques [process](process), no retornando hasta que no han terminado.
 
-```javascript
+```gemix
 function nombre(parámetros)
 private
    datos_privados;
 begin
    sentencia;
-    ...
+   // ...
 end
 ```
 
@@ -16,9 +16,9 @@ Estos bloques seguirán funcionando de forma muy similar a los procesos normales
 
 Si la función no utiliza sentencias [frame](frame), se comportará igual que un proceso normal, pero si una función ejecuta la sentencia [frame](frame), no volverá al bloque que la llamó (como lo haría un proceso normal).
 
-Por lo tanto, una función siempre puede devolver un valor con [return](return)(\<expresión\>), incluso después de haber dado uno o varios [frame]().
+Por lo tanto, una función siempre puede devolver un valor con [return](return)(\<expresión\>), incluso después de haber dado uno o varios [frame](frame).
 
-## Programación secuencial.
+## Programación secuencial
 
 No se recomienda programar sólo con funciones y de forma secuencial, pero el conocer cómo se puede hacer facilitará el entendimiento de la programación DIV a programadores de otros lenguajes.
 
@@ -26,13 +26,13 @@ Es posible hacer un programa al estilo de la programación tradicional utilizand
 
 Al programar de esta forma, la sentencia [frame](frame) se convierte en la orden explícita de volcado a vídeo. Lógicamente, si sólo hay un proceso ejecutándose, cuando este ejecute esta orden el sistema mostrará la siguiente imagen del programa.
 
-Pero, programando asi, ¿se podrían mostrar varios gráficos en pantalla?.
+Pero, programando asi, ¿se podrían mostrar varios gráficos en pantalla?
 
 La respuesta es sí, ya que se podrían crear una especie de mini-procesos que funcionaran como una instrucción del estilo "pinta un gráfico para la siguiente imagen" (a diferencia de las funciones como [put()](put), que pintan un gráfico para siempre).
 
 Para mostrar un gráfico en la siguiente imagen se debe construir un proceso que reciba los parámetros visuales necesarios y simplemente ejecute una única sentencia [frame](frame), por ejemplo:
 
-```javascript
+```gemix
 process pinta_gráfico(x,y,graph)
 begin
    frame;
@@ -49,7 +49,7 @@ Las sentencias que aparecen entre las palabras [begin](begin) y [end](end) del p
 
 En el programa principal, puede ser muy útil llamar a bloques function. Ya que de esta forma será detenido el programa principal mientras se ejecuta la parte que controla dicha función.
 
-Por ejemplo, la secuencia de presentación podría hacerse en una función, el menú de opciones en otra, etc. Además, se recuerda que las funciones pueden al finalizar, devolver siempre un valor con [return](return)([expresión](expresion), lo cual puede ser también útil para que, por ejemplo el menú, devuelva el número de opción que ha sido seleccionada.
+Por ejemplo, la secuencia de presentación podría hacerse en una función, el menú de opciones en otra, etc. Además, se recuerda que las funciones pueden al finalizar, devolver siempre un valor con [return](return)([expresión](expresion)), lo cual puede ser también útil para que, por ejemplo el menú, devuelva el número de opción que ha sido seleccionada.
 
 **Nota:** Que finalice la ejecución del código principal no implica que finalice la ejecución del programa, pues ésta continuará si quedan procesos vivos; si se quiere forzar la terminación del programa cuando finalice este código, se puede utilizar, por ejemplo, la función [let_me_alone()](let_me_alone) justo antes del [end](end) del [código principal](codigo_principal), o bien la función [exit()](exit) (en cualquier punto del programa).
 

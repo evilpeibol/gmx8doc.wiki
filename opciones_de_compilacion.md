@@ -1,12 +1,10 @@
-# Opciones de compilación ![](imagenes/iconos/32/compilar-flaticon.png)
+# Opciones de compilación ![Icono compilar](imagenes/iconos/32/compilar-flaticon.png)
 
 Estas opciones modifican la forma en la que Gemix interpreta un programa y el código que genera para él. Normalmente no será necesario especificar ninguna opción.
 
 Para añadir una o varias de estas opciones a un programa se debe especificar como la primera sentencia del mismo (comentarios al margen) la palabra [compiler_options](opciones_de_compilacion) seguida de los nombres de las opciones incluidas.
 
 Si se incluyen varias opciones, deben aparecer separadas por comas, añadiendo siempre un punto y coma al final (tras la ultima opción).
-
-# Opciones disponibles
 
 ## _max_process
 
@@ -52,15 +50,15 @@ Es importante saber que, en este caso, todas las palabras reservadas del lenguaj
 
 `_ignore_errors`
 
-Prohibe la aparición de mensajes de error durante la ejecución del programa. La mayoría de errores serán ignorados (como errores de memoria, si no se encuentra un fichero, divisiones por cero, etc.). Se desaconseja el uso de esta opción, pero, en caso de querer incluirse, debe hacerse únicamente en los programas ya finalizados, suficientemente probados, y sin errores conocidos.
+Prohíbe la aparición de mensajes de error durante la ejecución del programa. La mayoría de errores serán ignorados (como errores de memoria, si no se encuentra un fichero, divisiones por cero, etc.). Se desaconseja el uso de esta opción, pero, en caso de querer incluirse, debe hacerse únicamente en los programas ya finalizados, suficientemente probados, y sin errores conocidos.
 
 ## _free_sintax
 
 `_free_sintax`
 
-Permite usar una sintaxis libre. Con esta opción no serán necesarios los símbolos ; (punto y coma) del final de las sentencias y se podrán obviar los paréntesis de las condiciones en las sentencias como [if](If), [while](while) o [until](until). Por ejemplo, en este modo se darán por válidas sentencias como: 
+Permite usar una sintaxis libre. Con esta opción no serán necesarios los símbolos ; (punto y coma) del final de las sentencias y se podrán obviar los paréntesis de las condiciones en las sentencias como [if](if), [while](while) o [until](until). Por ejemplo, en este modo se darán por válidas sentencias como:
 
-`if a<0 a=0 end` 
+`if a<0 a=0 end`
 
 ## _no_check
 
@@ -97,7 +95,7 @@ No comprobar la validez de un código identificador. El compilador también gene
 `_no_pointer_check`
 
 No comprobar los accesos a punteros. Deshabilitar las comprobaciones de accesos a memoria con punteros. Incluyendo esta opción no se generará código para proteger estos accesos de lectura o escritura a memoria.
- 
+
 ## _no_fobject_check
 
 `_no_fobject_check`
@@ -148,7 +146,6 @@ La función recibe como único parámetro o el nombre de una variable, o el nomb
 
 `_use_cstyle`
 
-
 ## _use_always_int2string_conversions
 
 `_use_always_int2string_conversions`
@@ -185,11 +182,11 @@ Usar siempre conversiones de [enteros](int) a [strings](string).
 
 `gmxgraphics_modern`
 
-# Cómo usar compiler_options
+## Cómo usar compiler_options
 
 Para utilizar estas opciones, por ejemplo, se podría comenzar un programa con la siguiente sentencia:
 
-```javascript
+```gemix
 compiler_options _max_process=64,_no_id_check;
 ```
 

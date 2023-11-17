@@ -1,6 +1,6 @@
-# PUNTO DE CONTROL
+# Punto de control
 
-Los puntos de control solo se pueden aplicar a imágenes con el formato [MAP](map) se definen dentro del editor gráfico [MAP EDITOR](map_editor).
+Los puntos de control solo se pueden aplicar a imágenes con el formato [map](map) se definen dentro del editor gráfico [Map Editor](map_editor).
 
 Los puntos de control son simplemente puntos que pueden localizarse dentro de un gráfico, para diferentes funciones.
 
@@ -10,4 +10,6 @@ El único punto de control que utiliza el sistema es el punto de control número
 
 Cuando no se defina el punto de control número 0, el sistema actuará como si el centro virtual del gráfico fuera el centro real del mismo (un punto situado en la mitad del ancho y la mitad del alto del gráfico).
 
-**Nota:** Una vez definidos los puntos de control, para que éstos tengan efecto dentro de un programa, debe grabarse un archivo [MAP](map) o incluir el gráfico en un fichero [FPG](fpg), que también soporta puntos de control. 
+## Nota
+
+Una vez definidos los puntos de control, para que éstos tengan efecto dentro de un programa, debe grabarse un archivo [map](map) o incluir el gráfico en un fichero [fpg](fpg), que también soporta puntos de control.

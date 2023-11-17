@@ -1,6 +1,6 @@
 # Declaración de datos globales
 
-```javascript
+```gemix
 global
     declaración_de_dato;
 ```
@@ -13,14 +13,14 @@ En general, se declaran como datos globales todos aquellos que establecen condic
 
 Una declaración de dato [global](global) definirá un único dato que podrá ser utilizado por todos los procesos del programa; en cambio una declaración de dato local definirá un dato de ese [tipo](tipos_de_datos) y con ese [nombre](nombre), para cada uno de los [procesos](process) del programa.
 
-**Ejemplo:**
+## Ejemplo
 
-```javascript
+```gemix
 program ejemplo;
 global
    puntuación=0;
 begin
-   //...
+   // ...
 end
 ```
 

@@ -1,4 +1,4 @@
-# PIXEL
+# Pixel
 
 Es la unidad mínima de información de una imagen digital.
 

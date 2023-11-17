@@ -1,8 +1,8 @@
 # Los bloques process
 
-Existen dos tipos de bloques de código (además del [código principal](codigo_principal)): los bloques [process](process) (que se detallan a continuación), y los bloques [function](declaracion_de_funciones).
+Existen dos tipos de bloques de código (además del [código principal](codigo_principal)): los bloques process (que se detallan a continuación), y los bloques [function](declaracion_de_funciones).
 
-```javascript
+```gemix
 process nombre(parámetros)
 private
    dato_privado;
@@ -12,17 +12,17 @@ begin
 end
 ```
 
-Un proceso debe comenzar con la palabra reservada [process](process) seguida de su nombre y sus [parámetros](parametros) de llamada entre paréntesis. Los [parámetros](parametros) son una lista de datos en los que el proceso va a recibir diferentes valores. Los paréntesis son obligatorios incluso cuando el proceso no tenga parámetros.
+Un proceso debe comenzar con la palabra reservada process seguida de su nombre y sus [parámetros](parametros) de llamada entre paréntesis. Los [parámetros](parametros) son una lista de datos en los que el proceso va a recibir diferentes valores. Los paréntesis son obligatorios incluso cuando el proceso no tenga parámetros.
 
 Tras esta cabecera puede venir, de forma opcional, una sección [private](private) donde se declaren datos que va a utilizar exclusivamente el proceso.
 
 Y, por último, se especificará el código para el proceso, que es una secuencia de sentencias entre las palabras reservadas [begin](begin) y [end](end).
 
-Un proceso se corresponde, normalmente, con un tipo de objeto del juego, como puede ser una nave, una explosion, un disparo, etc., y dentro del código del proceso se suele implementar un bucle dentro del cual se fijarán todos los valores necesarios de visualización de dicho objeto (gráfico, coordenadas, etc.) y después, mediante la sentencia [frane](frame), se dará la orden para visualizar el objeto con los atributos establecidos.
+Un proceso se corresponde, normalmente, con un tipo de objeto del juego, como puede ser una nave, una explosion, un disparo, etc., y dentro del código del proceso se suele implementar un bucle dentro del cual se fijarán todos los valores necesarios de visualización de dicho objeto (gráfico, coordenadas, etc.) y después, mediante la sentencia [frame](frame), se dará la orden para visualizar el objeto con los atributos establecidos.
 
-**Ejemplo:**
+## Ejemplo copy
 
-```javascript
+```gemix
 program mi_juego;
 private
     id2;

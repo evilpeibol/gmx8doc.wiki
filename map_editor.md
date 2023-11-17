@@ -1,7 +1,10 @@
-# MAP EDITOR
+# Map Editor
 
-Editor de archivos de imagen [MAP](map), de Gemix Studio.
+Creado por: [CicTec](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=53).
 
-Soporta puntos de control...
+Programa usado para trabajar con archivos [MAP](map); de tipo imagen. Este formato fue creado para Div Games Studio. Soporta puntos de control.
 
-**NOTA:** Añadir información...
+![Icono](imagenes/entorno/MapEditor.png)
+
+El programa se puede encontrar en el interior del paquete: Gemix Studio Tools BETA 7.5 Win32,
+[Descargar](http://www.gemixstudio.com/space/gemixstudiobetas/final/GemixStudioBetaTools7.5_WIN32.zip)

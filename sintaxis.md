@@ -6,7 +6,7 @@ COMPILER_OPTIONS opción_1, opción2;
 
 **Ejemplo:**
 
-```javascript
+```gemix
 COMPILER_OPTIONS _max_process=64,_no_id_check;
 ```
 
@@ -16,7 +16,7 @@ program nombre_del_programa;
 
 **Ejemplo:**
 
-```javascript
+```gemix
 program mi_juego;
 ```
 
@@ -26,7 +26,7 @@ program mi_juego;
 
 **Ejemplo:**
 
-```javascript
+```gemix
 constant 
    nombre_de_la_constante1;
    nombre_de_la_constante2;
@@ -36,7 +36,7 @@ constant
 
 **Ejemplo:**
 
-```javascript
+```gemix
 global 
    nombre_de_la_variable;
    nombre_de_la_variable;
@@ -46,7 +46,7 @@ global
 
 **Ejemplo:**
 
-```javascript
+```gemix
 local
    nombre_de_la_variable1;
    nombre_de_la_variable;
@@ -56,7 +56,7 @@ local
 
 **Ejemplo:**
 
-```javascript
+```gemix
 private
    nombre_de_la_variable1;
    nombre_de_la_variable2;

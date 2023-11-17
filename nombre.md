@@ -23,7 +23,7 @@ Un nombre es una secuencia de caracteres alfanuméricos que se utiliza para iden
 
 - No se diferencian las letras mayúsculas de las minúsculas (ABc y abC son el mismo nombre para el [compilador](compilador)).
 
-- No se puede utilizar un mismo nombre para dos objetos diferentes, por ejemplo, no se puede llamar a una constante valor y, después, declarar un proceso como [PROCESS](process) valor([x](x), [y](y));.
+- No se puede utilizar un mismo nombre para dos objetos diferentes, por ejemplo, no se puede llamar a una constante valor y, después, declarar un proceso como [process](process) valor([x](x), [y](y));.
 
 ---
 

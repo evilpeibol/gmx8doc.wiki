@@ -1,12 +1,12 @@
-# GEMIX EDITOR ![](http://www.gemixstudio.com/forums/download/file.php?id=6729)![](imagenes/iconos/32/gemix.png)
+# GEMIX EDITOR ![Icono Gemix Studio](imagenes/iconos/32/gemix.png)
 
 Creado por [TYCO](http://www.gemixstudio.com/forums/memberlist.php?mode=viewprofile&u=56).
 
 [Enlace al foro](http://www.gemixstudio.com/forums/viewtopic.php?f=137&t=6681&hilit=gemixeditor), donde se cuelgan sus novedades y actualizaciones. La versión de GMXEdit, en el momento de realizar este documento, es la 1.20.220.
 
-![](imagenes/entorno/GemixEditor.png)
+![Imagen de GemixEditor](imagenes/entorno/GemixEditor.png)
 
-**El programa posee las siguientes características:**
+## El programa posee las siguientes características
 
 * Multilenguaje: Inglés, Español e Italiano.
 * Plataforma: De momento solo disponible para Windows.
@@ -22,7 +22,8 @@ Div Games Studio: **F11** (Compila), **F10** (Compila y ejecuta).
 * Se puede modificar, tanto color de fondo, como el de las palabras clave del lenguaje.
 * Se ha permitido alterar el color del texto principal, el de el resaltado de línea, así como el resaltado de otro tipo textos.
 
-NOTA:
+### NOTA
+
 * Para que el PRG que se está creando en el editor pueda ser ejecutado como un programa, se debe descargar el compilador de Gemix 7.5; necesita ser descomprimido en una carpeta elegida por el usuario; y en la configuración de GemixEditor, se indicará en qué carpeta está ubicado el mismo compilador que ha sido descargado. Este proceso solo se necesita realizar una única vez (excepto si se cambia de sitio la carpeta donde se haya ubicado el compilador).
 
 [Descargar el compilador](http://www.gemixstudio.com/space/gemixstudiobetas/final/GemixStudioBeta7.5-WIN32.zip)

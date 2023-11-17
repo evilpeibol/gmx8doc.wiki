@@ -10,7 +10,7 @@ Una sentencia es una orden a ejecutar por el ordenador dentro de un programa.
 | **Sentencias de control**      |                     |
 |                                | [if](if)            |
 | **Sentencias de bucles**       |                     |
-|                                | [loop](loop)        | 
+|                                | [loop](loop)        |
 |                                | [from](from)        |
 |                                | [repeat](repeat)    |
 |                                | [while](while)      |

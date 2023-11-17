@@ -1,4 +1,4 @@
-# RESOLUCIÓN DE PANTALLA
+# Resolución de pantalla
 
 Cantidad de píxeles que pueden ser mostrados en una pantalla.
 
