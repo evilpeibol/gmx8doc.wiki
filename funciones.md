@@ -51,7 +51,11 @@ modo
 |   1        | Z-A (mayor a menor) |
 |   2        | Aleatorio            |
 
-## Constantes de DBMS
+## DBMS
+
+Bases de datos.
+
+### Constantes de DBMS
 
 Constantes de gestión de bases de datos.
 
@@ -278,9 +282,9 @@ columna
 
 ### [dbquery_get_value()](dbquery_get_value)
 
-**int** dbquery_get_value(**int** consulta_id, **int** columna, **int32**  *valor)
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **int32***valor)
 
-**int** dbquery_get_value(**int** consulta_id, **int** columna, **int64**  *valor) _-> (overload 1)_
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **int64***valor) _-> (overload 1)_
 
 **int** dbquery_get_value(**int** consulta_id, **int** columna, **real64** *valor) _-> (overload 2)_
 
@@ -306,7 +310,7 @@ columna
 |:-------------------|:---------------:|:------------|
 | all_free           | 0               | Todo libre  |
 
-### Funciones de memoria dinámica
+## Funciones de memoria dinámica
 
 Lista de funciones para el manejo de la memoria dinámica.
 
@@ -411,7 +415,7 @@ manejador_de_memoria
 | _rdonly                 | 1     |
 | _hidden                 | 2     |
 | _system                 | 4     |
-| ~~_volid~~              | ~~8~~ |
+| _volid (obsoleta)       | 8 (obsoleta) |
 | _subdir                 | 16    |
 | _arch                   | 32    |
 | all_free                | 0     |
@@ -437,7 +441,7 @@ end
 ```
 
 ```gemix
-struct fileinfo
+struct fileinfo* *
     string fullpath[1024] (= NULL)
     drive                 (= 0)
     string dir[255]       (= NULL)
@@ -453,3 +457,110 @@ struct fileinfo
     int attrib            (= 0)
 end
 ```
+
+## Funciones para el manejo de archivos
+
+### [fclose()](fclose)
+
+**int** fclose(**int** id_archivo)
+
+id_archivo
+
+|Valor          | Significado           |
+|:-------------:|:----------------------|
+| all file      | 0                     |
+| id_archivo retornado por la función fopen() |      |
+
+### [feof()](feof)
+
+**int** feof(**int** id_archivo)
+
+### [flenght()](flenght)
+
+**int** flength(**int** id_archivo)
+
+### [filelenght()](filelenght)
+
+**int** filelength(**int** id_archivo) *-> (alias de flength)*
+
+### [flush()](flush)
+
+**int** flush()
+
+## [fopen()](fopen)
+
+**int** fopen(**string** nombre_archivo, **string** modo)
+**int** fopen(**string** nombre_archivo, **string** modo, **string** modo_de_apertura) *-> (overload 1)*
+**int** fopen(**string** nombre_archivo, **string** modo, **string** modo_de_apertura, **string** contraseña) *-> (overload 2)*
+
+modo
+
+|Valor   | Significado                                    |
+|:------:|:-----------------------------------------------|
+| "a"    | Abrir para añadir escritura                    |
+| "a+"   | Abrir para añadir lectura/escritura            |
+| "az"   | Abrir para añadir lectura/escritura comprimida |
+| "a+z"  | Abrir para añadir lectura/escritura comprimida |
+| "r"    | Abrir para lectura                             |
+| "rz"   | Abrir para lectura comprimida                  |
+| "r+"   | Abrir para lectura/escritura                   |
+| "r+z"  | Abrir para lectura/escritura comprimida        |
+| "w"    | Abrir para escritura                           |
+| "wz"   | Abrir para escritura comprimida                |
+| "w+"   | Abrir para lectura/escritura                   |
+| "w+"   | Abrir para lectura/escritura comprimida        |
+
+modo_de_apertura
+
+|Valor   | Significado                                    |
+|:------:|:-----------------------------------------------|
+| "t"    | Abrir en modo texto                            |
+| "b"    | Abrir en modo binario (activado por defecto)   |
+
+### [fread()](fread)
+
+**int** fread(**void** \*data, **int** tamaño, **int** id_archivo)
+
+### [fseek()](fseek)
+
+**int** fseek(**int** id_archivo, **int** posición, **int** modo)
+
+modo
+
+|Valor          | Equivalente | Significado        |
+|:-------------:|:------------|:-------------------|
+| seek_set      | 0           | Buscar conjunto    |
+| seek_cur      | 1           | Buscar cursor      |
+| seek_end      | 2           | Buscar final       |
+
+### [ftell()](ftell)
+
+**int** ftell(**int** id_archivo)
+
+### [fwrite()](fwrite)
+
+**int** fwrite(**void** \*datos, **int** tamaño, **int** id_archivo)
+
+**int** fgetc(**int** id_archivo)
+
+### [fgethandle()](fgethandle)
+
+**int** fgethandle(**int** id_archivo)
+
+  \* **string** fgets(**string** texto, **int** id_archivo)
+
+### [fputc()](fputc)
+
+**int** fputc(**int** carácter, **int** id_archivo)
+
+  \* **string** fputs(**string** texto, **int** id_archivo)
+
+## Funciones de apertura y guardado de archivos
+
+### [load()](load)
+
+**int** load(**string** nombre_archivo, **void**  \*datos)
+
+### [save()](save)
+
+**int** save(**string** nombre_archivo, **void** \*datos, **int** sizeof(tamaño))
