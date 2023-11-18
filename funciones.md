@@ -541,19 +541,25 @@ modo
 
 **int** fwrite(**void** \*datos, **int** tamaño, **int** id_archivo)
 
+### [fgetc()](fgetc)
+
 **int** fgetc(**int** id_archivo)
 
 ### [fgethandle()](fgethandle)
 
 **int** fgethandle(**int** id_archivo)
 
-  \* **string** fgets(**string** texto, **int** id_archivo)
+### [fgets()](fgets)
+
+**string** fgets(**string** texto, **int** id_archivo)
 
 ### [fputc()](fputc)
 
 **int** fputc(**int** carácter, **int** id_archivo)
 
-  \* **string** fputs(**string** texto, **int** id_archivo)
+### [fputs()](fputs)
+
+**string** fputs(**string** texto, **int** id_archivo)
 
 ## Funciones de apertura y guardado de archivos
 
@@ -564,3 +570,100 @@ modo
 ### [save()](save)
 
 **int** save(**string** nombre_archivo, **void** \*datos, **int** sizeof(tamaño))
+
+## Funciones de gestión de directorios, rutas y unidades
+
+### [chdir()](chdir)
+
+**int** chdir(**string** nombre)
+
+### [getdrive()](getdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
+
+**int** getdrive()
+
+### [getcwd()](getcwd)
+
+**string** getcwd(**string** ruta)
+
+### [getwpath()](getwpath)
+
+**string** getwpath()
+
+### [mkdir()](mkdir)
+
+**int** mkdir(**string** nombre)
+
+### [remove()](remove)
+
+**int** remove(**string** nombre)
+
+### [rmdir()](rmdir)
+
+**int** rmdir(**string** nombre)
+
+### [setdrive()](setdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
+
+**int** setdrive(**int** letra_unidad)
+
+letra_unidad
+
+|Valor          | Equivalente |
+|:-------------:|:------------|
+| 1             | a           |
+| 2             | b           |
+| 3             | c           |
+| ...           | ...         |
+
+## Funciones de información de disco
+
+### [disk_free()](disk_free)
+
+**int** disk_free(**int** letra_unidad) (work only on windows)
+
+letra_unidad
+
+|Valor          | Equivalente |
+|:-------------:|:------------|
+| 1             | a           |
+| 2             | b           |
+| 3             | c           |
+| ...           | ...         |
+
+**int** disk_size(**int** letra_unidad) (work only on windows)
+
+letra_unidad
+
+|Valor          | Equivalente |
+|:-------------:|:------------|
+| 1             | a           |
+| 2             | b           |
+| 3             | c           |
+| ...           | ...         |
+
+## Funcniones para manejo de archivos
+
+### [file_compress()](file_compress)
+
+**int** file_compress(**string** nombre_archivo)
+**int** compress_file(**string** nombre_archivo) -> (alias de file_compress)
+
+### [file_decode()](file_decode)
+
+**int** file_decode(**string** nombre_archivo, **string** clave)
+**int** decode_file(**string** nombre_archivo, **string** clave) *-> (alias de file_decode)*
+
+### [file_encode()](file_encode)
+
+**int** file_encode(**string** nombre_archivo, **string** clave)
+**int** encode_file(**string** nombre_archivo, **string** clave) *-> (alias de file_encode)*
+
+### [file_exists()](file_exists)
+
+**int** file_exists(**string** nombre_archivo)
+
+### [file_uncompress()](file_uncompress)
+
+**int** file_uncompress(**string** nombre_archivo)
+**int** uncompress_file(**string** nombre_archivo) *-> (alias de file_uncompress)*
+
+
