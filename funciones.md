@@ -618,7 +618,7 @@ letra_unidad
 
 ### [disk_free()](disk_free)
 
-**int** disk_free(**int** letra_unidad) (work only on windows)
+**int** disk_free(**int** letra_unidad) (solo funciona en windows)
 
 letra_unidad
 
@@ -629,7 +629,7 @@ letra_unidad
 | 3             | c           |
 | ...           | ...         |
 
-**int** disk_size(**int** letra_unidad) (work only on windows)
+**int** disk_size(**int** letra_unidad) (solo funciona en windows)
 
 letra_unidad
 
