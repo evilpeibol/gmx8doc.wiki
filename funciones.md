@@ -2,7 +2,7 @@
 
 El lenguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del mismo.
 
-## Constantes del núcleo
+## ![icono](imagenes/iconos/32/gemix.png) Constantes del núcleo
 
 Están dispuestas por su nombre y su valor numérico equivalente.
 
@@ -37,7 +37,7 @@ Están dispuestas por su nombre y su valor numérico equivalente.
 |gmxgraphics_legacy                     |1 |
 |gmxgraphics_modern                     |2 |
 
-## Algoritmos
+## ![icono](imagenes/iconos/32/algoritmo-flaticon.png) Algoritmos
 
 ### [qsort()](qsort)
 
@@ -51,11 +51,11 @@ modo
 |   1        | Z-A (mayor a menor) |
 |   2        | Aleatorio            |
 
-## DBMS
+## ![icono](imagenes/iconos/32/base_datos-flaticon.png) DBMS
 
 Bases de datos.
 
-### Constantes de DBMS
+### ![icono](imagenes/iconos/32/base_datos-flaticon.png) Constantes de DBMS
 
 Constantes de gestión de bases de datos.
 
@@ -73,7 +73,7 @@ Constantes de gestión de bases de datos.
 |                    |     |
 |all_db              |0    |
 
-## Manejo de bases de datos
+## ![icono](imagenes/iconos/32/base_datos-flaticon.png) Manejo de bases de datos
 
 ### [db_open()](db_open)
 
@@ -121,7 +121,7 @@ db_id
 | all_db      | 0           | Todas las bases de datos |
 | El valor retornado por la función db_open() |   |    |
 
-## Manejo de tablas en las bases de datos
+## ![icono](imagenes/iconos/32/base_datos-flaticon.png) Manejo de tablas en las bases de datos
 
 ### [dbtable_new()](dbtable_new)
 
@@ -240,7 +240,7 @@ db_id
 |:-------------------------------------------|
 | Valor retornado por la función db_open()   |
 
-## Manejo de consultas en las bases de datos
+## ![icono](imagenes/iconos/32/base_datos-flaticon.png) Manejo de consultas en las bases de datos
 
 ### [dbquery_evaluate()](db_query_evaluate)
 
@@ -302,15 +302,15 @@ columna
 |:-------------------------------------------|
 | Desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1 |
 
-## Memoria dinámica
+## ![icono](imagenes/iconos/32/memoria-flaticon.png) Memoria dinámica
 
-### Constantes para la memoria dinámica
+### ![icono](imagenes/iconos/32/memoria-flaticon.png) Constantes para la memoria dinámica
 
 | Nombre             |Valor equivalente| Significado |
 |:-------------------|:---------------:|:------------|
 | all_free           | 0               | Todo libre  |
 
-## Funciones de memoria dinámica
+## ![icono](imagenes/iconos/32/memoria-flaticon.png) Funciones de memoria dinámica
 
 Lista de funciones para el manejo de la memoria dinámica.
 
@@ -405,9 +405,9 @@ manejador_de_memoria
 
 **int** memory_system()
 
-## Archivos
+## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Archivos
 
-### Constantes para el manejo de archivos
+### ![icono](imagenes/iconos/32/carpeta-flaticon.png) Constantes para el manejo de archivos
 
 | Nombre                  |Valor equivalente|
 |:------------------------|:---------------:|
@@ -425,7 +425,7 @@ manejador_de_memoria
 | seek_set                | 0     |
 | seek_end                | 2     |
 
-### Variables para el manejo de archivos
+### ![icono](imagenes/iconos/32/carpeta-flaticon.png) Variables para el manejo de archivos
 
 | Nombre | Valores | Equivalente|
 |:-------|:--------|:-----------|
@@ -458,7 +458,7 @@ struct fileinfo* *
 end
 ```
 
-## Funciones para el manejo de archivos
+## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones para el manejo de archivos
 
 ### [fclose()](fclose)
 
@@ -561,7 +561,7 @@ modo
 
 **string** fputs(**string** texto, **int** id_archivo)
 
-## Funciones de apertura y guardado de archivos
+## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de apertura y guardado de archivos
 
 ### [load()](load)
 
@@ -571,7 +571,7 @@ modo
 
 **int** save(**string** nombre_archivo, **void** \*datos, **int** sizeof(tamaño))
 
-## Funciones de gestión de directorios, rutas y unidades
+## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de gestión de directorios, rutas y unidades
 
 ### [chdir()](chdir)
 
@@ -614,7 +614,7 @@ letra_unidad
 | 3             | c           |
 | ...           | ...         |
 
-## Funciones de información de disco
+## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de información de disco
 
 ### [disk_free()](disk_free)
 
@@ -640,7 +640,7 @@ letra_unidad
 | 3             | c           |
 | ...           | ...         |
 
-## Funcniones para manejo de archivos
+## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funcniones para manejo de archivos
 
 ### [file_compress()](file_compress)
 
@@ -666,7 +666,7 @@ letra_unidad
 **int** file_uncompress(**string** nombre_archivo)
 **int** uncompress_file(**string** nombre_archivo) *-> (alias de file_uncompress)*
 
-## Funciones de información de archivos y directorios
+## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de información de archivos y directorios
 
 ### [get_dirinfo](get_dirinfo)
 
@@ -712,9 +712,9 @@ Llame a esta función para actualizar la estructura dirinfo
 **int** fli_start(**string** nombre_archivo, **int** x, **int** y) *(solo modo heredado)*
 **int** start_fli(**string** nombre_archivo, **int** x, **int** y) *-> (alias de fli_start, solo modo heredado)*
 
-## Gráficos 2D
+## ![icono](imagenes/iconos/32/2d-flaticon.png) Gráficos 2D
 
-### Constantes para el manejo de gráficos 2D
+### ![icono](imagenes/iconos/32/2d-flaticon.png) Constantes para el manejo de gráficos 2D
 
 | Nombre            |Valor equivalente| Información |
 |:------------------|:---------------:|:--------|
@@ -906,7 +906,7 @@ Llame a esta función para actualizar la estructura dirinfo
 | fx_advanced                   | 0x3fffffff | solo funciona en **16/32bits** |
 | fx_advanced_tint              | 0    | solo funciona en **16/32bits** |
 
-## Typedefs para el manejo de gráficos 2d
+## ![icono](imagenes/iconos/32/2d-flaticon.png) Typedefs para el manejo de gráficos 2d
 
 Define nombres alternativos de tipos existentes.
 
@@ -1004,7 +1004,7 @@ end
 
 end
 
-### Variables para el manejo de gráficos 2D
+### ![icono](imagenes/iconos/32/2d-flaticon.png) Variables para el manejo de gráficos 2D
 
 **int** dump_type (= 1)
 
@@ -1058,7 +1058,7 @@ end
 
 **int** cnumber (= 0) *-> (campo de "render.visibility", local)*
 
-## Funciones para manejo de recursos 2D
+## ![icono](imagenes/iconos/32/2d-flaticon.png) Funciones para manejo de recursos 2D
 
 ### [graphicloader_get_behaviour()](graphicloader_get_behaviour)
 
@@ -1079,5 +1079,4 @@ comportamiento
 | graphicloading_for_hardwareusage | 1   |         |
 | graphicloading_for_softwareusage | 2   |         |
 
-## Funciones para manejo de recursos fpg
-
+## ![icono](imagenes/iconos/32/2d-flaticon.png) ![icono](imagenes/iconos/32/fpg_editor.png) Funciones para manejo de recursos fpg
