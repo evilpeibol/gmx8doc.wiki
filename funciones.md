@@ -490,7 +490,9 @@ id_archivo
 ## [fopen()](fopen)
 
 **int** fopen(**string** nombre_archivo, **string** modo)
+
 **int** fopen(**string** nombre_archivo, **string** modo, **string** modo_de_apertura) *-> (overload 1)*
+
 **int** fopen(**string** nombre_archivo, **string** modo, **string** modo_de_apertura, **string** contraseña) *-> (overload 2)*
 
 modo
@@ -645,16 +647,19 @@ letra_unidad
 ### [file_compress()](file_compress)
 
 **int** file_compress(**string** nombre_archivo)
+
 **int** compress_file(**string** nombre_archivo) -> (alias de file_compress)
 
 ### [file_decode()](file_decode)
 
 **int** file_decode(**string** nombre_archivo, **string** clave)
+
 **int** decode_file(**string** nombre_archivo, **string** clave) *-> (alias de file_decode)*
 
 ### [file_encode()](file_encode)
 
 **int** file_encode(**string** nombre_archivo, **string** clave)
+
 **int** encode_file(**string** nombre_archivo, **string** clave) *-> (alias de file_encode)*
 
 ### [file_exists()](file_exists)
@@ -664,6 +669,7 @@ letra_unidad
 ### [file_uncompress()](file_uncompress)
 
 **int** file_uncompress(**string** nombre_archivo)
+
 **int** uncompress_file(**string** nombre_archivo) *-> (alias de file_uncompress)*
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de información de archivos y directorios
@@ -695,21 +701,25 @@ Llame a esta función para actualizar la estructura dirinfo
 ### [fli_end()](fli_end)
 
 **int** fli_end() *(solo modo heredado)*
+
 **int** end_fli() *-> (alias de fli_end, solo modo heredado)*
 
 ### [fli_frame()](fli_frame)
 
 **int** fli_frame() (solo modo heredado)
+
 **int** frame_fli() *-> (alias de fli_frame, solo modo heredado)*
 
 ### [fli_reset()](fli_frame)
 
 **int** fli_reset() *(solo modo heredado)*
+
 **int** reset_fli() *-> (alias de fli_reset, solo modo heredado)*
 
 ### [fli_start()](fli_start)
 
 **int** fli_start(**string** nombre_archivo, **int** x, **int** y) *(solo modo heredado)*
+
 **int** start_fli(**string** nombre_archivo, **int** x, **int** y) *-> (alias de fli_start, solo modo heredado)*
 
 ## ![icono](imagenes/iconos/32/2d-flaticon.png) Gráficos 2D
