@@ -4,7 +4,7 @@
 
 Gemix Studio soporta archivos de distinta índole para la creación de videojuegos:
 
-* **Imágenes:** Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga.
+* **Imágenes:** Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga, Flic.
 * **Paletas de color:** Pal.
 * **Documentos de código fuente:** Prg.
 * **Audio digital:** Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid.
@@ -90,6 +90,10 @@ Puede importar desde archivos TGA en escala de grises de 8 bits hasta archivos e
 Las máscaras no se guardan en los archivos en blanco y negro de 1 bit ni en los archivos con paleta de 8 bits.
 
 Se admite la compresión RLE y el tamaño de imagen máximo es de 64.535 × 64.535 píxeles.
+
+### FLIC
+
+Los formatos de archivo FLIC más conocidos en la extensión .FLI y .FLC, utilizados para almacenar archivos de animación. Es similar al GIF animado. El formato de animación FLIC fue desarrollado originalmente por Autodesk para su uso con Autodesk Animator y Autodesk Animator Pro.
 
 ### Paletas de color ![Icono de paleta de color](imagenes/iconos/16/pal-flaticon.png)
 

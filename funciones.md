@@ -681,7 +681,7 @@ atributos
 | _normal       | 0           | Normal             |
 | _hidden       | 2           | Oculto             |
 | _system       | 4           | De sistema         |
-| _volid        | 8           | Volumen de un disco|
+| _volid        | 8           | Volumen de disco   |
 | _subdir       | 16          | Subdirectorio      |
 
 ### [get_fileinfo()](get_fileinfo)

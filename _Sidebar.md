@@ -49,7 +49,7 @@
 | [**Lista de funciones**](funciones)                     | [![Icono](imagenes/iconos/16/funcion_fx-flaticon.png)](funciones)                 |
 | [**Lista de módulos**](modulos)                         | [![Icono](imagenes/iconos/16/modules.png)](modulos)                                |
 
-## ![Icono de definiciones](imagenes/iconos/16/definicion-flaticon.png) [Definiciones](definiciones)
+## ![Icono](imagenes/iconos/16/definicion-flaticon.png) [Glosario](glosario)
 
 ## ![Icono](imagenes/iconos/16/copyright-flaticon.png) [Licencias](licencias)
 
