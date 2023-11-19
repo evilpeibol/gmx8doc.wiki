@@ -666,4 +666,26 @@ letra_unidad
 **int** file_uncompress(**string** nombre_archivo)
 **int** uncompress_file(**string** nombre_archivo) *-> (alias de file_uncompress)*
 
+## Funciones de información de archivos y directorios
 
+### [get_dirinfo](get_dirinfo)
+
+**int** get_dirinfo(**string** mascara_directorio, **int** atributos)
+
+Llame a esta función para actualizar la estructura dirinfo.
+
+atributos
+
+|Valor          | Equivalente | Significado        |
+|:-------------:|:------------|:-------------------|
+| _normal       | 0           | Normal             |
+| _hidden       | 2           | Oculto             |
+| _system       | 4           | De sistema         |
+| _volid        | 8           | Volumen de un disco|
+| _subdir       | 16          | Subdirectorio      |
+
+### [get_fileinfo()](get_fileinfo)
+
+**int** get_fileinfo(**string** nombre_archivo)
+
+Llame a esta función para actualizar la estructura dirinfo
