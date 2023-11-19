@@ -689,3 +689,395 @@ atributos
 **int** get_fileinfo(**string** nombre_archivo)
 
 Llame a esta función para actualizar la estructura dirinfo
+
+## Funciones para animaciones FLIC
+
+### [fli_end()](fli_end)
+
+**int** fli_end() *(solo modo heredado)*
+**int** end_fli() *-> (alias de fli_end, solo modo heredado)*
+
+### [fli_frame()](fli_frame)
+
+**int** fli_frame() (solo modo heredado)
+**int** frame_fli() *-> (alias de fli_frame, solo modo heredado)*
+
+### [fli_reset()](fli_frame)
+
+**int** fli_reset() *(solo modo heredado)*
+**int** reset_fli() *-> (alias de fli_reset, solo modo heredado)*
+
+### [fli_start()](fli_start)
+
+**int** fli_start(**string** nombre_archivo, **int** x, **int** y) *(solo modo heredado)*
+**int** start_fli(**string** nombre_archivo, **int** x, **int** y) *-> (alias de fli_start, solo modo heredado)*
+
+## Gráficos 2D
+
+### Constantes para el manejo de gráficos 2D
+
+| Nombre            |Valor equivalente| Información |
+|:------------------|:---------------:|:--------|
+| all_drawing       | -1              |         |
+| all_fpg           | -1              |         |
+|all_image           | -1             |         |
+| all_map           | -1              |         |
+| asset_mode_map    | 0               |         |
+| asset_mode_fnt    | 1               |         |
+| c_screen          | 0               |         |
+| img_format_map    | 1               |         |
+| img_format_bmp    | 2               |         |
+| img_format_jpeg   | 3               |         |
+| img_format_pcx    | 4               |         |
+| img_format_png    | 5               |         |
+| img_format_tga    | 6               |         |
+| m320x200          | 320200 | solo modo heredado |
+| m320x240          | 320240 | solo modo heredado |
+| m320x400          | 320400 | solo modo heredado |
+| m360x240          | 360240 | solo modo heredado |
+| m360x360          | 360360 | solo modo heredado |
+| m376x282          | 376282 | solo modo heredado |
+| m400x300          | 400300 | solo modo heredado |
+| m512x384          | 512384 | solo modo heredado |
+| m640x400          | 640400 | solo modo heredado |
+| m640x480          | 640480 | solo modo heredado |
+| m800x600          | 800600 | solo modo heredado |
+| m848x480          | 848480 | solo modo heredado |
+| m960x600          | 960600 | solo modo heredado |
+| m1024x768         | 1024768 | solo modo heredado |
+| m1152x864         | 1152864 | solo modo heredado |
+| m1280x720         | 1280720 | solo modo heredado |
+| m1280x768         | 1280768 | solo modo heredado |
+| m1280x800         | 1280800 | solo modo heredado |
+| m1280x960         | 1280960 | solo modo heredado |
+| m1280x1024        | 12801024 | solo modo heredado |
+| mode_8bits        | 8       | solo modo heredado |
+| mode_16bits       | 16      | solo modo heredado |
+| mode_32bits       | 32      | solo modo heredado |
+| mode_window       | 1       |                    |
+| mode_fullscreen   | 2       |                    |
+| mode_donotcenterwindow | 4  |                    |
+| mode_centerwindow     | 8   |                    |
+| mode_donotcentermouse | 16  |                    |
+| mode_centermouse      | 32  |                    |
+| mode_donotfade        | 64  |                    |
+| mode_fade             | 128 |                    |
+| mode_buffercopy   | 1024    |                    |
+| mode_bufferflip   | 2048    |                    |
+| mode_donotwaitvsync | 4096  |                    |
+| mode_waitvsync    | 8192    |                    |
+| mode_rate_default | 0       |                    |
+| mode_rate_60      | 60      |                    |
+| mode_rate_70      | 70      |                    |
+| mode_rate_75      | 75      |                    |
+| mode_rate_100     | 100     |                    |
+| mode_rate_150     | 150     |                    |
+| mode_rate_200     | 200     |                    |
+| renderer_driver   | 0       |                    |
+| renderer_simd     | 1       |                    |
+| renderer_driver_autodetect | -1 |                |
+| renderer_driver_software   |  1 |  solo modo heredado |
+| renderer_driver_simd       |  2 |  solo modo heredado |
+| renderer_driver_opengl     |  1 |  solo modo moderno |
+| renderer_driver_opengl_with_simd |  2  |  solo modo moderno |
+| renderer_simd_autodetect   | -1 |                |
+| renderer_simd_none         |  0 |                |
+| renderer_simd_mmx          |  1 |                |
+| graphicloading_for_hardwareusage | 1  |          |
+| graphicloading_for_softwareusage | 2  |          |
+| render_framebuffer_ground  | -1 |                |
+| render_framebuffer_screen  | 0  |                |
+| render_target_ground       | -1 |                |
+| render_target_screen       | 0  |                |
+| filter_scaletype           | 0  |                |
+| filter_scanlinetype        | 1  |                |
+| filter_scanlinepercent     | 2  |                |
+| filter_scale_noscale       | 0  |                |
+| filter_scale_nearest2x     | 1  |                |
+| filter_scale_scale2x       | 2  |                |
+| filter_scanline_noscanline | 0  |                |
+| filter_scanline_1x         | 1  |                |
+| filter_scanline_25percent  | 16 |                |
+| filter_scanline_50percent  | 32 |                |
+| filter_scanline_75percent  | 64 |                |
+| filter_scanline_100percent | 128 |               |
+| partial_dump               | 0   |               |
+| complete_dump              | 1   |               |
+| no_restore                 | -1  |               |
+| partial_restore            | 0   |               |
+| complete_restore           | 1   |               |
+| g_wide                     | 0   | solo modo heredado |
+| g_width                    | 0   |               |
+| g_height                   | 1   |               |
+| g_x_center                 | 2   |               |
+| g_y_center                 | 3   |               |
+| g_numcpoints               | 4   |               |
+| g_alphachannel             | 5   |               |
+| transform_anchor_cpoint0   | -1  |               |
+| transform_anchor_topleft   | 0   |               |
+| transform_anchor_topcenter | 1   |               |
+| transform_anchor_topright  | 2   |               |
+| transform_anchor_left      | 3   |               |
+| transform_anchor_center    | 4   |               |
+| transform_anchor_right     | 5   |               |
+| transform_anchor_bottomleft | 6   |              |
+| transform_anchor_bottomcenter | 7  |             |
+| transform_anchor_bottomright | 8   |             |
+| transform_flags_normal       | 0   |             |
+| transform_flags_normal_hmirror  | 1  |           |
+| transform_flags_normal_vmirror  | 2  |           |
+| transform_flags_normal_hvmirror | 3  |           |
+| transform_flags_transparency    | 4  |           |
+| transform_flags_transparency_hmirror | 5   |     |
+| transform_flags_transparency_vmirror | 6   |     |
+| transform_flags_transparency_hvmirror| 7   |     |
+| transform_flags_nokey           | 8  |           |
+| transform_flags_nokey_hmirror   | 9  |           |
+| transform_flags_nokey_vmirror   | 10 |           |
+| transform_flags_nokey_hvmirror  | 11 |           |
+| transform_order_hsr           | 0    |           |
+| transform_order_hrs           | 1    |           |
+| transform_order_shr           | 2    |           |
+| transform_order_srh           | 3    |           |
+| transform_order_rhs           | 4    |           |
+| transform_order_rsh           | 5    |             |
+| fx_solid                      | 0    |             |
+| fx_alphacomposite_src         | 1    |             |
+| fx_alphacomposite_dst         | 2    |             |
+| fx_alphacomposite_srcover     | 3    |             |
+| fx_alphacomposite_dstover     | 4    |             |
+| fx_alphacomposite_srcin       | 5    |             |
+| fx_alphacomposite_dstin       | 6    |             |
+| fx_alphacomposite_srcout      | 7    |             |
+| fx_alphacomposite_dstout      | 8    |             |
+| fx_alphacomposite_srcatop     | 9    |             |
+| fx_alphacomposite_dstatop     | 10   |             |
+| fx_alphacomposite_clear       | 11   |             |
+| fx_alphacomposite_xor         | 12   |             |
+| fx_blend_add                  | 13   | solo funciona en **16/32bits** |
+| fx_blend_subtract             | 14   | solo funciona en **16/32bits** |
+| fx_blend_multiply             | 15   | solo funciona en **16/32bits** |
+| fx_blend_average              | 16   | solo funciona en **16/32bits** |
+| fx_blend_screen               | 17   | solo funciona en **16/32bits** |
+| fx_blend_r                    | 18   | solo funciona en **16/32bits** |
+| fx_blend_g                    | 19   | solo funciona en **16/32bits** |
+| fx_blend_b                    | 20   | solo funciona en **16/32bits** |
+| fx_blend_rg                   | 21   | solo funciona en **16/32bits** |
+| fx_blend_rb                   | 22   | solo funciona en **16/32bits** |
+| fx_blend_gb                   | 23   | solo funciona en **16/32bits** |
+| fx_blend_lighten              | 24   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_darken               | 25   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_lightercolor         | 26   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_darkercolor          | 27   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_colordodge           | 28   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_colorburn            | 29   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_overlay              | 30   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_softlight            | 31   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_hardlight            | 32   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_linearlight          | 33   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_vividlight           | 34   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_pinlight             | 35   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_hardmix              | 36   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_difference           | 37   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_negation             | 38   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_exclusion            | 39   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_reflect              | 40   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_glow                 | 41   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_phoenix              | 42   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_hue                  | 43   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_saturation           | 44   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_color                | 45   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_blend_luminosity           | 46   | solo funciona en **16/32bits**, solo modo moderno -por ahora |
+| fx_invert                     | 1001 | solo funciona en **16/32bits** |
+| fx_invert_r                   | 1002 | solo funciona en **16/32bits** |
+| fx_invert_g                   | 1003 | solo funciona en **16/32bits** |
+| fx_invert_b                   | 1004 | solo funciona en **16/32bits** |
+| fx_invert_rg                  | 1005 | solo funciona en **16/32bits** |
+| fx_invert_rb                  | 1006 | solo funciona en **16/32bits** |
+| fx_invert_gb                  | 1007 | solo funciona en **16/32bits** |
+| fx_grayscale                  | 1008 | solo funciona en **16/32bits** |
+| fx_greyscale                  | 1008 | solo funciona en **16/32bits** nombre en Reino Unido |
+| fx_scale_r                    | 1009 | solo funciona en **16/32bits** |
+| fx_scale_g                    | 1010 | solo funciona en **16/32bits** |
+| fx_scale_b                    | 1011 | solo funciona en **16/32bits** |
+| fx_scale_rg                   | 1012 | solo funciona en **16/32bits** |
+| fx_scale_rb                   | 1013 | solo funciona en **16/32bits** |
+| fx_scale_gb                   | 1014 | solo funciona en **16/32bits** |
+| fx_advanced                   | 0x3fffffff | solo funciona en **16/32bits** |
+| fx_advanced_tint              | 0    | solo funciona en **16/32bits** |
+
+## Typedefs para el manejo de gráficos 2d
+
+Define nombres alternativos de tipos existentes.
+
+### type fx_advancedtype_tint
+
+* **int** mode = fx_advanced_tint;
+* **uint32** color = 0;
+* **int32** intensity = 128;
+
+end
+
+### type render_surface
+
+* **int** asset_mode = asset_mode_map;
+* **int** file = 0;
+* **int**  graph = render_framebuffer_screen;
+* **int** \*xgraph = null;
+  
+end
+
+### type render_entity_asset
+
+* **render_surface** source;
+* **render_surface** target;
+
+end
+
+### type render_primitive_asset
+
+* **render_surface** target;
+
+end
+
+### type render_visibility
+
+* **int** ctype = c_screen;
+* **int** cnumber = 0;
+* **int** region = 0;
+* **int** visible = 1;
+
+end
+
+### type render_entity_transform_config
+
+* **int** anchor = transform_anchor_cpoint0;
+* **int** flags = transform_flags_normal;
+* **int** order = transform_order_hsr;
+* **int** resolution = 0;
+* **int** tiled = 0;
+* **int** block_enabled = 0;
+
+end
+
+### type render_entity_transform
+
+* **render_entity_transform_config** config;
+* **region3d** block; *(iregion3d en modo heredado)*
+* **vec4** position = 0, 0, 0, 0; *(ivec4 en modo heredado)*
+* **vec4** rotation = 0, 0, 0, 0; *(ivec4 en modo heredado)*
+* **vec4** scale = 100, 100, 100, 100; *(ivec4 en modo heredado)*
+* **vec4** shear = 0, 0, 0, 0; *(ivec4 en modo heredado)*
+
+end
+
+### type render_primitive_transform
+
+* **vec3** position = 0, 0, 0; *(ivec3 en modo heredado)*
+
+end
+
+### type render_fx
+
+* **int** mode = fx_solid;
+* **void** *fxref = null;
+* **int** alpha = 255;
+* **int** filter = 0;
+
+end
+
+### type render_entity
+
+* **render_entity_asset** asset;
+* **render_visibility** visibility;
+* **render_entity_transform** transform;
+* **render_fx** fx;
+
+end
+
+### type render_primitive
+
+* **render_primitive_asset** asset;
+* **render_visibility** visibility;
+* **render_primitive_transform** transform;
+* **render_fx** fx;
+
+end
+
+### Variables para el manejo de gráficos 2D
+
+**int** dump_type (= 1)
+
+**int** restore_type (= 1)
+
+**int** fading (= 0)
+
+**int** num_video_modes (= 0)
+
+**int** num_video_bits (= 0)
+
+**int** num_video_rates (= 0)
+
+**int** vsync (= 0)
+
+**int** draw_z *(solo modo heredado, alias de draws.transform.position.z)*
+
+render_primitive draws *(draws.transform.position.z está definido como -255 por defecto)*
+
+#### struct video_modes[64]
+
+* **int** wide (= 0) *(solo modo heredado)*
+* **int** width (= 0)
+* **int** height (= 0)
+* **int** mode (= 0)
+
+end
+
+#### struct video_bits[3]
+
+**Nota**:(solo modo heredado)
+
+* **int** bpp (= 0)
+
+end
+
+#### struct video_rates[32]
+
+* **int** rate (= 0)
+
+end
+
+#### render_entity render
+
+* local
+  * **fx.mode**: en 8bits solo funciona desde fx_solid hasta fx_alphacomposite_xor
+  * **fx.alpha**: solo funciona en 16/32bits
+  * **fx.filter**: solo funciona en 32bits modo moderno por el momento.
+
+**int** ctype (= 0) *-> (campo de "render.visibility", local)*
+
+**int** cnumber (= 0) *-> (campo de "render.visibility", local)*
+
+## Funciones para manejo de recursos 2D
+
+### [graphicloader_get_behaviour()](graphicloader_get_behaviour)
+
+**int** graphicloader_get_behaviour
+
+**Nota**: (solo modo moderno)
+
+### [graphicloader_set_behaviour()](graphicloader_set_behaviour)
+
+**int** graphicloader_set_behaviour(**int** comportamiento)
+
+**Nota**:(solo modo moderno)
+
+comportamiento
+
+|Valor          | Equivalente | Significado        |
+|:-------------:|:------------|:-------------------|
+| graphicloading_for_hardwareusage | 1   |         |
+| graphicloading_for_softwareusage | 2   |         |
+
+## Funciones para manejo de recursos fpg
+
