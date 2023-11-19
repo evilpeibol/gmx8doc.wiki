@@ -131,15 +131,15 @@ Contiene código programado en Gemix Studio.
 
 **Ejemplo:** fragmento de código fuente en Gemix Studio.
 
-```javascript copy
+```gemix copy
 program ejemplo;
-    begin
-        mode_set(1280, 720, 16, mode_fullscreen);
-        loop
-            write(0, 100, 100, 0, "Hola Mundo");
-            frame;
-        end
+begin
+    mode_set(1280, 720, 16, mode_fullscreen);
+    loop
+        write(0, 100, 100, 0, "Hola Mundo");
+        frame;
     end
+end
 ```
 
 Se puede generar un videojuego con Gemix Studio utilizando un único archivo PRG, donde estará escrito el código fuente al completo.
