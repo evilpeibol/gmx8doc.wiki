@@ -60,7 +60,7 @@ gmxgraphics_modern (2)
 
 ## ![icono](imagenes/iconos/32/algoritmo-flaticon.png) Algoritmos
 
-Los datos están dispuestos por su nombre y su valor numérico equivalente.
+Los datos están dispuestos por su valor numérico y su explicación.
 
 ### ![icono](imagenes/iconos/16/algoritmo-flaticon.png) [qsort()](qsort)
 
