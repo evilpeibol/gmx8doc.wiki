@@ -1122,11 +1122,11 @@ end
 
 ### **int** ctype (= 0)
 
--> (campo de "render.visibility", local)*
+-> (campo de "render.visibility", local)
 
 ### **int** cnumber (= 0)
 
--> (campo de "render.visibility", local)*
+-> (campo de "render.visibility", local)
 
 ## ![icono](imagenes/iconos/32/2d-flaticon.png) Funciones para manejo de recursos 2D
 
@@ -1149,30 +1149,30 @@ comportamiento
 
 ## ![icono fpg](imagenes/iconos/32/fpg_editor.png) Funciones para manejo de fpg
 
-### [fpg_add_map()](fpg_add_map)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_add_map()](fpg_add_map)
 
 **int** fpg_add_map(**int** fpg_id_destino, **int** graph_destino, **int** fpg_id_origen, **int** graph_origen)
 
-### [fpg_clone()](fpg_clone)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_clone()](fpg_clone)
 
 **int** fpg_clone(**int** fpg_id)
 
-### [fpg_exists()](fpg_exists)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_exists()](fpg_exists)
 
 **int** fpg_exists(**int** fpg_id)
 
-### [fpg_get_memoryusage()](fpg_get_memoryusage)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_get_memoryusage()](fpg_get_memoryusage)
 
 **int** fpg_get_memoryusage(**int** fpg_id)
 
-### [fpg_get_nummaps()](fpg_get_nummaps)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_get_nummaps()](fpg_get_nummaps)
 
 **int** fpg_get_nummaps(**int** fpg_id)
 
 Nota: si el fpg_id es 0, esta función retorna el total de archivos map cargados con fpg_load, map_load/new, image_load, etc..
 para obtener solo el número de fpg maps cargados con load_fpg use la expresión: `fpg_get_nummaps(0) - graphiclib_get_mapsloaded()`
 
-### [fpg_is_empty()](fpg_is_empty)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_is_empty()](fpg_is_empty)
 
 **int** fpg_is_empty(**int** fpg_id)
 
@@ -1289,7 +1289,7 @@ imagen_id
 * all_image (-1)
 * o valor retornado por la función image_load()
 
-## ![icono](imagenes/iconos/32/map_editor.png) Funciones para el manejo de archivos map (pcx)
+## ![icono](imagenes/iconos/32/map_editor.png) Funciones para el manejo de archivos map (y pcx)
 
 ### [graphic_info()](graphic_info)
 
@@ -1426,3 +1426,5 @@ pcx_id
 
 * all_pcx (-1)
 * o valor retornado por la función load_pcx() *(solo modo heredado)*
+
+## ![icono](imagenes/iconos/32/2d-flaticon.png) Funciones para operaciones con gráficos
