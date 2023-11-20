@@ -321,23 +321,23 @@ manejador_de_memoria
 
 ### [memory_compare()](memory_compare)
 
-**int** memory_compare(**void** *objetivo, **void** \*procedencia, **uint** tamaño)
+**int** memory_compare(**void** *objetivo, **void** \*origen, **uint** tamaño)
 
 ### [memory_copy()](memory_copy)
 
-**int** memory_copy(**void** *destino, **void** \*procedencia, **uint** tamaño)
+**int** memory_copy(**void** *destino, **void** \*origen, **uint** tamaño)
 
 ### [memory_copyto()](memory_copyto)
 
-**int** memory_copyto(**void** \*destino, **void** \*procedencia, **int** carácter, **uint** tamaño)
+**int** memory_copyto(**void** \*destino, **void** \*origen, **int** carácter, **uint** tamaño)
 
 ### [memory_find()](memory_find)
 
-**void** \*memory_find(**void** \*destino, **void** \*procedencia, **uint** tamaño)
+**void** \*memory_find(**void** \*destino, **void** \*origen, **uint** tamaño)
 
 ### [memory_move()](memory_move)
 
-**int** memory_move(**void** \*destino, **void** \*procedencia, **uint** tamaño)
+**int** memory_move(**void** \*destino, **void** \*origen, **uint** tamaño)
 
 ### [memory_set()](memory_set)
 
@@ -1147,4 +1147,104 @@ comportamiento
 * graphicloading_for_hardwareusage (1)
 * graphicloading_for_softwareusage (2)
 
-## ![icono](imagenes/iconos/32/2d-flaticon.png) ![icono](imagenes/iconos/32/fpg_editor.png) Funciones para manejo de recursos fpg
+## ![icono fpg](imagenes/iconos/32/fpg_editor.png) Funciones para manejo de recursos fpg
+
+### [fpg_add_map()](fpg_add_map)
+
+**int** fpg_add_map(**int** fpg_id_destino, **int** graph_destino, **int** fpg_id_origen, **int** graph_origen)
+
+### [fpg_clone()](fpg_clone)
+
+**int** fpg_clone(**int** fpg_id)
+
+### [fpg_exists()](fpg_exists)
+
+**int** fpg_exists(**int** fpg_id)
+
+### [fpg_get_memoryusage()](fpg_get_memoryusage)
+
+**int** fpg_get_memoryusage(**int** fpg_id)
+
+### fpg_get_nummaps()](fpg_get_nummaps)
+
+**int** fpg_get_nummaps(**int** fpg_id)
+
+Nota: si el fpg_id es 0, esta función retorna el total de archivos map cargados con fpg_load, map_load/new, image_load, etc..
+para obtener solo el número de fpg maps cargados con load_fpg use la expresión: `fpg_get_nummaps(0) - graphiclib_get_mapsloaded()`
+
+### [fpg_is_empty()](fpg_is_empty)
+
+**int** fpg_is_empty(**int** fpg_id)
+
+### [fpg_is_full()](fpg_is_full)
+
+**int** fpg_is_full(**int** fpg_id)
+
+### [fpg_load()](fpg_load)
+
+**int** fpg_load(**string** nombre_archivo)
+
+**int** fpg_load(**string** nombre_archivo, **string** contraseña) **-> (overload 1)**
+
+**int** load_fpg(**string** nombre_archivo) **-> (alias de fpg_load, solo modo heredado)**
+
+### [fpg_load_map()](fpg_load_map)
+
+**int** fpg_load_map(**string** nombre_archivo, **int** fpg_id, **int** gráfico)
+
+**int** fpg_load_map(**string** nombre_archivo, **string** contraseña, **int** fpg_id, **int** gráfico) **-> (overload 1)**
+
+### [fpg_new()](fpg_new)
+
+**int** fpg_new()
+
+### [fpg_new_map()](fpg_new_map)
+
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto)
+
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **uint32** color) **-> (overload 1)**
+
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **uint32** color, **int** canalalfa) **-> (overload 2)**
+
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **int** cpoint0_x, **int** cpoint0_y, **uint32** color) **-> (overload 3)**
+
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **int** cpoint0_x, **int** cpoint0_y, **uint32** color, **int** alphachannel) **-> (overload 4)**
+
+ancho y alto
+
+* 1 hasta max_int
+
+cpoint0_x y cpoint0_y
+
+* 0 hasta ancho/alto - 1
+
+canalalfa
+
+* 0 = map sin canal alfa
+* 1 = map con canal alfa
+
+### [fpg_save()](fpg_save)
+
+**int** fpg_save(**int** fpg_id, **string** nombre_archivo)
+
+**int** fpg_save(**int** fpg_id, **string** nombre_archivo, **int** compresión, **string** contraseña) **-> (overload 1)**
+
+compresión
+
+* 0 = salvar sin compresión
+* 1 = salvar con compresión
+
+### [fpg_unload()](fpg_unload)
+
+**int** fpg_unload(**int** fpg_id)
+
+**int** unload_fpg(**int** fpg_id) -> (alias de fpg_unload, solo modo heredado)
+
+fpg_id
+
+* all_fpg (-1)
+* o valor retornado por la función fpg_load()
+
+### [fpg_unload_map()](fpg_unload_map)
+
+**int** fpg_unload_map(**int** fpg_id, **int** gráfico)
