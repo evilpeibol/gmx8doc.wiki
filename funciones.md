@@ -552,7 +552,7 @@ modo
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [save()](save)
 
-**int** save(**string** nombre_archivo, **void** \*datos, **int** sizeof(tamaño))
+**int** save(**string** nombre_archivo, **void** \*datos, **int** tamañoof(tamaño))
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de gestión de directorios, rutas y unidades
 
@@ -602,7 +602,7 @@ letra_unidad
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [disk_free()](disk_free)
 
-**int** disk_free(**int** letra_unidad) (solo funciona en windows)
+**int** disk_free(**int** letra_unidad) (solo trabaja en windows)
 
 letra_unidad
 
@@ -614,7 +614,7 @@ letra_unidad
   * c
 * ...
 
-**int** disk_size(**int** letra_unidad) (solo funciona en windows)
+**int** disk_size(**int** letra_unidad) (solo trabaja en windows)
 
 letra_unidad
 
@@ -865,120 +865,120 @@ Llame a esta función para actualizar la estructura dirinfo
 * transform_order_rhs (4)
 * transform_order_rsh (5)
 * fx_solid (0)
-* fx_alphacomposite_src (1)
-* fx_alphacomposite_dst (2)
-* fx_alphacomposite_srcover (3)
-* fx_alphacomposite_dstover (4)
-* fx_alphacomposite_srcin (5)
-* fx_alphacomposite_dstin (6)
-* fx_alphacomposite_srcout (7)
-* fx_alphacomposite_dstout (8)
-* fx_alphacomposite_srcatop (9)
-* fx_alphacomposite_dstatop (10)
+* fx_alphacomposite_origen (1)
+* fx_alphacomposite_destino (2)
+* fx_alphacomposite_origenover (3)
+* fx_alphacomposite_destinoover (4)
+* fx_alphacomposite_origenin (5)
+* fx_alphacomposite_destinoin (6)
+* fx_alphacomposite_origenout (7)
+* fx_alphacomposite_destinoout (8)
+* fx_alphacomposite_origenatop (9)
+* fx_alphacomposite_destinoatop (10)
 * fx_alphacomposite_clear (11)
 * fx_alphacomposite_xor (12)
 * fx_blend_add (13)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_subtract (14)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_multiply (15)
-  * solo funciona en **16/32bits
+  * solo trabaja en **16/32bits
 * fx_blend_average (16)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_screen (17)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_r (18)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_g (19)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_b (20)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_rg (21)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_rb (22)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_gb (23)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_blend_lighten (24)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_darken (25)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_lightercolor (26)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_darkercolor (27)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_colordodge (28)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_colorburn (29)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_overlay (30)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_softlight (31)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_hardlight (32)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_linearlight (33)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_vividlight (34)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_pinlight (35)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_hardmix (36)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_difference (37)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_negation (38)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_exclusion (39)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_reflect (40)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_glow (41)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_phoenix (42)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_hue (43)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_saturation (44)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_color (45)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_luminosity (46)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora
+  * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_invert (1001)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_invert_r (1002)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_invert_g (1003)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_invert_b (1004)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_invert_rg (1005)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_invert_rb (1006)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_invert_gb (1007)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_grayscale (1008)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_greyscale (1008)
-  * solo funciona en 16/32bits, nombre en Reino Unido
+  * solo trabaja en 16/32bits, nombre en Reino Unido
 * fx_scale_r (1009)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_scale_g (1010)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_scale_b (1011)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_scale_rg (1012)
-  * solo funciona en **16/32bits
+  * solo trabaja en **16/32bits
 * fx_scale_rb (1013)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_scale_gb (1014)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_advanced (0x3fffffff)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 * fx_advanced_tint (0)
-  * solo funciona en 16/32bits
+  * solo trabaja en 16/32bits
 
 ## ![icono](imagenes/iconos/32/2d-flaticon.png) Typedefs para el manejo de gráficos 2d
 
@@ -1116,9 +1116,9 @@ end
 ### render_entity render
 
 * local
-  * **fx.mode**: en 8bits solo funciona desde fx_solid hasta fx_alphacomposite_xor
-  * **fx.alpha**: solo funciona en 16/32bits
-  * **fx.filter**: solo funciona en 32bits modo moderno por el momento.
+  * **fx.mode**: en 8bits solo trabaja desde fx_solid hasta fx_alphacomposite_xor
+  * **fx.alpha**: solo trabaja en 16/32bits
+  * **fx.filter**: solo trabaja en 32bits modo moderno por el momento.
 
 ### **int** ctype (= 0)
 
@@ -1428,3 +1428,672 @@ pcx_id
 * o valor retornado por la función load_pcx() *(solo modo heredado)*
 
 ## ![icono](imagenes/iconos/32/2d-flaticon.png) Funciones para operaciones con gráficos
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_copy()](ground_copy)
+
+**int** ground_copy(**int** region, **int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto)
+
+region
+
+* 0 hasta 65536
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_get()](ground_get)
+
+**int** ground_get(**int** fpg_id, **int** gráfico)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_get_pixel()](ground_get_pixel)
+
+**int** ground_get_pixel(**int** x, **int** y) *(solo modo heredado)*
+
+**int** get_pixel(**int** x, **int** y) *-> (alias de ground_get_pixel, solo modo heredado)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put()](ground_put)
+
+**int** ground_put(**int** fpg_id, **int** gráfico, **int** x, **int** y) *(solo modo heredado)*
+
+**int** ground_put(**int** fpg_id, **int** gráfico, **real32** x, **real32** y) *(solo modo moderno)*
+
+**int** ground_put(**int** fpg_id, **int** gráfico) *-> (overload 1)*
+
+**int** put(**int** fpg_id, **int** gráfico, **int** x, **int** y) *-> (alias de ground_put, solo modo heredado)*
+
+**int** put_screen(**int** fpg_id, **int** gráfico) -> (alias de ground_put *-> (overload 1), solo modo heredado)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_point()](ground_put_point)
+
+**int** ground_put_point(**int** x, **int** y, **uint32** color, **int** alfa) *(solo modo moderno)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_circle()](ground_put_circle)
+
+**int** ground_put_circle(**int** x, **int** y, **int** radio, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+relleno
+
+* 0 = no rellenar el círculo
+* 1 = rellenar el círculo
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_csellipse()](ground_put_csellipse)
+
+**int** ground_put_csellipse(**int** x, **int** y, **int** radio_x, **int** radio_y, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+relleno
+
+* 0 = no rellenar el círculo
+* 1 = rellenar el círculo
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_csrect()](ground_put_csrect)
+
+**int** ground_put_csrect(**int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+relleno
+
+* 0 = no rellenar el rectángulo
+* 1 = rellenar el rectángulo
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_ellipse()](ground_put_ellipse)
+
+**int** ground_put_ellipse(**int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+relleno
+
+* 0 = no rellenar el círculo
+* 1 = rellenar el círculo
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_line()](ground_put_line)
+
+**int** ground_put_line(**int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_pixel()](ground_put_pixel)
+
+**int** ground_put_pixel(**int** x, **int** y, **uint32** color) *(solo modo heredado)*
+
+**int** ground_put_pixel(**int** x, **int** y, **uint32** color, **int** alfa, **int** sincambiar_canalalfa) *-> (overload 1, solo modo heredado)*
+
+**int** put_pixel(**int** x, **int** y, **int** color) *-> (alias de ground_put_pixel, solo modo heredado)*
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_rect()](ground_put_rect)
+
+**int** ground_put_rect(**int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+relleno
+
+* 0 = no rellenar el rectángulo
+* 1 = rellenar el rectángulo
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_srect()](ground_put_srect)
+
+**int** ground_put_srect(**int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+relleno
+
+* 0 = no rellenar el rectángulo
+* 1 = rellenar el rectángulo
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_xput()](ground_xput)
+
+**int** ground_xput(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ángulo, **int** tamaño, **int** flags, **int** region) *-> (solo modo heredado)*
+
+**int** xput(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ángulo, **int** tamaño, **int** flags, **int** region) *-> (alias de ground_xput, solo modo heredado)*
+
+ángulo
+
+* min_int hasta max_int
+
+tamaño
+
+* min_int hasta max_int
+
+flags
+
+* transform_flags_normal (0)
+* transform_flags_normal_hmirror (1)
+* transform_flags_normal_vmirror (2)
+* transform_flags_normal_hvmirror (3)
+* transform_flags_transparency (4)
+* transform_flags_transparency_hmirror (5)
+* transform_flags_transparency_vmirror (6)
+* transform_flags_transparency_hvmirror (7)
+* transform_flags_nokey (8)
+* transform_flags_nokey_hmirror (9)
+* transform_flags_nokey_vmirror (10)
+* transform_flags_nokey_hvmirror (11)
+
+region
+
+* 0 hasta 65536
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_block_copy()](map_block_copy)
+
+**int** map_block_copy(**int** fpg_id, **int** gráfico_destino, **int** destino_x, **int** destino_y, **int** gráfico_origen, **int** origen_x, **int** origen_y, **int** ancho, **int** alto)
+
+**int** map_block_copy(**int** fpg_id_destino, **int** gráfico_destino, **int** destino_x, **int** destino_y, **int** fpg_id_origen, **int** gráfico_origen, **int** origen_x, **int** origen_y, **int** ancho, **int** alto) *-> (overload 1)*
+
+ancho y alto
+
+* 1 hasta max_int
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_clear()](map_clear)
+
+**int** map_clear(**int** fpg_id, **int** gráfico, **uint32** color)
+
+**int** map_clear(**int** fpg_id, **int** gráfico, **int** region, **uint32** color) *-> (overload 1)*
+
+**int** map_clear(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** w, **int** h, **uint32** color) *-> (overload 2)*
+
+**int** map_clear(**int** fpg_id, **int** gráfico, **uint32** color, **bool** sincambiar_canalalfa) *-> (overload 3)*
+
+**int** map_clear(**int** fpg_id, **int** gráfico, **int** region, **uint32** color, **bool** sincambiar_canalalfa) *-> (overload 4)*
+
+**int** map_clear(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** w, **int** h, **uint32** color, **bool** sincambiar_canalalfa) *-> (overload 5)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_convert_palette()](map_convert_palette)
+
+**int** map_convert_palette(**int** fpg_id, **int** gráfico, **int** \*paleta_datos) *-> (nota: solo trabaja en 8bits, solo modo heredado)*
+
+**int** convert_palette(**int** fpg_id, **int** gráfico, **int** \*paleta_datos) *-> (alias de map_convert_palette, nota: solo trabaja en 8bits, solo modo heredado)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_cpoint_exists()](map_cpoint_exists)
+
+**int** map_cpoint_exists(**int** fpg_id, **int** gráfico, **int** cpoint)
+
+cpoint
+
+* 0 hasta max valor retornado por la función graphic_info(fpg, graph, g_points) - 1
+* o map_get_numcpoints(fpg, graph, point) - 1
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_delete_cpoint()](map_delete_cpoint)
+
+**int** map_delete_cpoint(**int** fpg_id, **int** gráfico, **int** cpoint)
+
+cpoint
+
+* 1 hasta 999
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_buffer()](map_get_buffer)
+
+**int** map_get_buffer(**int** fpg_id, **int** gráfico)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_cpoint()](map_get_cpoint)
+
+**int** map_get_cpoint(**int** fpg_id, **int** gráfico_id, **int** num, **int** \*x, **int** \*y)
+
+**int** get_point(**int** fpg_id, **int** gráfico_id, **int** num, **int** \*x, **int** \*y) *-> (alias de map_get_cpoint)*
+
+num
+
+* 0 hasta 999
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_pixel()](map_get_pixel)
+
+**int** map_get_pixel(**int** fpg_id, **int** gráfico, **int** x, **int** y)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_realcpoint()](map_get_realcpoint)
+
+**int** map_get_realcpoint(**int** num, **int** \*x, **int** \*y)
+**int** map_get_realcpoint(**int** process_id, **int** num, **int** \*x, **int** \*y)
+
+**int** get_real_point(**int** num, **int** \*x, **int** \*y) *-> (alias de map_get_realcpoint)*
+
+num
+
+* 0 hasta 999
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_rgb()](map_get_rgb)
+
+**int** map_get_rgb(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** \*r, **int** \*g, **int** \*b)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_rgba()](map_get_rgba)
+
+**int** map_get_rgba(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** \*r, **int** \*g, **int** \*b, **int** \*alfa)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_xcenter()](map_get_xcenter)
+
+**int** map_get_xcenter(**int** fpg_id, **int** gráfico)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_ycenter()](map_get_ycenter)
+
+**int** map_get_ycenter(**int** fpg_id, **int** gráfico)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_new_cpoint()](map_new_cpoint)
+
+**int** map_new_cpoint(**int** fpg_id, **int** gráfico, **int** cpoint, **int** x, **int** y)
+
+cpoint
+
+* 1 hasta 999
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put()](map_put)
+
+**int** map_put(**int** fpg_id, **int** gráfico_destino, **int** gráfico_origen, **int** x, **int** y)
+
+**int** map_put(**int** fpg_id_destino, **int** gráfico_destino, **int** fpg_id_origen, **int** gráfico_origen, **int** x, **int** y) *-> (overload)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_circle()](map_put_circle)
+
+**int** map_put_circle(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** radio, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+relleno
+
+* 0 = no rellenar el círculo
+* 1 = rellenar el círculo
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_csellipse()](map_put_csellipse)
+
+**int** map_put_csellipse(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** radio_x, **int** radio_y, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+relleno
+
+* 0 = no rellenar el círculo
+* 1 = rellenar el círculo
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_csrect()](map_put_csrect)
+
+**int** map_put_csrect(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+relleno
+
+* 0 = no rellenar el rectángulo
+* 1 = rellenar el rectángulo
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_ellipse()](map_put_ellipse)
+
+**int** map_put_ellipse(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+relleno
+
+* 0 = no rellenar el círculo
+* 1 = rellenar el círculo
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_line()](map_put_line)
+
+**int** map_put_line(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_pixel()](map_put_pixel)
+
+**int** map_put_pixel(**int** fpg_id, **int** gráfico, **int** x, **int** y, **uint32** color)
+
+**int** map_put_pixel(**int** fpg_id, **int** gráfico, **int** x, **int** y, **uint32** color, **int** alfa, **int** sincambiar_canalalfa) *-> (overload 1)*
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_rect()](map_put_rect)
+
+**int** map_put_rect(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+relleno
+
+* 0 = no rellenar el rectángulo
+* 1 = rellenar el rectángulo
+
+alfa
+
+* 0 hasta 15 en 8bits (solo modo heredado)
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_srect()](map_put_srect)
+
+**int** map_put_srect(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+relleno
+
+* 0 = no rellenar el rectángulo
+* 1 = rellenar el rectángulo
+
+alfa
+
+* 0 hasta 15 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_set_center()](map_set_center)
+
+**int** map_set_center(**int** fpg_id, **int** gráfico, **int** x, **int** y)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_set_color()](map_set_color)
+
+**int** map_set_color/colour(**int** fpg_id, **int** gráfico, **uint32** viejo_color, **uint32** nuevo_color)
+
+viejo_color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+nuevo_color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_set_cpoint()](map_set_cpoint)
+
+**int** map_set_cpoint(**int** fpg_id, **int** gráfico, **int** cpoint, **int** x, **int** y)
+
+cpoint
+
+* 0 hasta 999
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_xput()](map_xput)
+
+**int** map_xput(**int** fpg_id, **int** gráfico_destino, **int** gráfico_origen, **int** x, **int** y, **int** ángulo, **int** tamaño, **int** flags) *(solo modo heredado)*
+
+**int** map_xput(**int** fpg_id_destino, **int** gráfico_destino, **int** fpg_id_origen, **int** gráfico_origen, **int** x, **int** y, **int** ángulo, **int** tamaño, **int** flags) *-> (overload 1) (solo modo heredado)*
+
+ángulo
+
+* min_int hasta max_int
+
+tamaño
+
+* min_int hasta max_int
+
+flags
+
+* transform_flags_normal (0)
+* ransform_flags_normal_hmirror (1)
+* ransform_flags_normal_vmirror (2)
+* ransform_flags_normal_hvmirror (3)
+* ransform_flags_transparency (4)
+* ransform_flags_transparency_hmirror (5)
+* ransform_flags_transparency_vmirror (6)
+* ransform_flags_transparency_hvmirror (7)
+* ransform_flags_nokey (8)
+* ransform_flags_nokey_hmirror (9)
+* ransform_flags_nokey_vmirror (10)
+* ransform_flags_nokey_hvmirror (11)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_clear()](screen_clear)
+
+**int** screen_clear()
+**int** clear_screen() -> (alias de screen_clear, solo modo heredado)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_copy()](screen_copy)
+
+**int** screen_copy(**int** region, **int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto)
+
+region
+
+* 0 hasta 65536
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_fade()](screen_fade)
+
+**int** screen_fade(**int** %r, **int** %g, **int** %b, **int** velocidad)
+
+**int** fade(**int** %r, **int** %g, **int** %b, **int** velocidad) *-> (alias de screen_fade, solo modo heredado)*
+
+%r g b
+
+* 0 hasta 200
+
+velocidad
+
+* 1 hasta 63, >= 64 fade inmediato
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_fade_in()](screen_fade_in)
+
+**int** screen_fade_in()
+
+**int** fade_on() *-> (alias de screen_fade_in, solo modo heredado)*
+
+**int** screen_fade_out()
+
+**int** fade_off() *-> (alias de screen_fade_out, solo modo heredado)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_get()](screen_get)
+
+**int** screen_get(**int** fpg_id, **int** gráfico)
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_get_color()](screen_get_color)
+
+**int** screen_get_color/colour() *(solo modo heredado)*
+
+**int** screen_get_color/colour(**int** \*r, **int** \*g, **int** \*b) *-> (overload 1, solo modo heredado)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_get_pixel()](screen_get_pixel)
+
+**int** screen_get_pixel(**int** x, **int** y) *(solo modo heredado)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_load()](screen_load)
+
+**int** screen_load(**string** nombre_archivo)
+
+**int** screen_load(**string** nombre_archivo, **string** contraseña) *-> (overload 1)*
+
+**int** load_screen(**string** nombre_archivo) *-> (alias de screen_load, solo modo heredado)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_set_color()](screen_set_color)
+
+**int** screen_set_color/colour(**uint32** color)
+
+**int** screen_set_color/colour(**int** r, **int** g, **int** b)
+
+color
+
+* 0 hasta 255 en 8bits
+  * *(solo modo heredado)*
+* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+  * *(solo modo heredado)*
+* valor retornado por la función rgb o rgba en 32bits
+
+r g b
+
+* 0 hasta 63 en 8bits
+* 0 hasta 255 en 16/32bbits
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [render_graphic()](render_graphic)
+
+**int** render_graphic(render_entity entity_graphic)
