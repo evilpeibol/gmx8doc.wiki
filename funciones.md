@@ -415,19 +415,19 @@ end
 
 ### struct fileinfo
 
-* string fullpath[1024] (= NULL)
+* **string** fullpath[1024] (= NULL)
 * drive (= 0)
-* string dir[255] (= NULL)
-* string name[255] (= NULL)
-* string ext[255] (= NULL)
-* int size (= 0)
-* int day (= 0)
-* int month (= 0)
-* int year (= 0)
-* int hour (= 0)
-* int min (= 0)
-* int sec (= 0)
-* int attrib (= 0)
+* **string** dir[255] (= NULL)
+* **string** name[255] (= NULL)
+* **string** ext[255] (= NULL)
+* **int** size (= 0)
+* **int** day (= 0)
+* **int** month (= 0)
+* **int** year (= 0)
+* **int** hour (= 0)
+* **int** min (= 0)
+* **int** sec (= 0)
+* **int** attrib (= 0)
 
 end
 
