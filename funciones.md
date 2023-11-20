@@ -1147,7 +1147,7 @@ comportamiento
 * graphicloading_for_hardwareusage (1)
 * graphicloading_for_softwareusage (2)
 
-## ![icono fpg](imagenes/iconos/32/fpg_editor.png) Funciones para manejo de recursos fpg
+## ![icono fpg](imagenes/iconos/32/fpg_editor.png) Funciones para manejo de fpg
 
 ### [fpg_add_map()](fpg_add_map)
 
@@ -1165,7 +1165,7 @@ comportamiento
 
 **int** fpg_get_memoryusage(**int** fpg_id)
 
-### fpg_get_nummaps()](fpg_get_nummaps)
+### [fpg_get_nummaps()](fpg_get_nummaps)
 
 **int** fpg_get_nummaps(**int** fpg_id)
 
@@ -1248,3 +1248,181 @@ fpg_id
 ### [fpg_unload_map()](fpg_unload_map)
 
 **int** fpg_unload_map(**int** fpg_id, **int** gráfico)
+
+## ![icono](imagenes/iconos/32/imagen-flaticon.png) Funciones para el manejo de imágenes
+
+MAP ![icono](imagenes/iconos/16/imagen-flaticon.png) / BMP ![icono](imagenes/iconos/16/imagen-flaticon.png) / JPEG ![icono](imagenes/iconos/16/imagen-flaticon.png) / PCX ![icono](imagenes/iconos/16/imagen-flaticon.png) / PNG ![icono](imagenes/iconos/16/imagen-flaticon.png) /TGA ![icono](imagenes/iconos/16/imagen-flaticon.png)
+
+### [image_load()](image_load)
+
+**int** image_load(**string** nombre_archivo)
+**int** image_load(**string** nombre_archivo, **string** contraseña) *-> (overload 1)*
+
+### [image_save()](image_save)
+
+**int** image_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo, **int** formato_imagen)
+
+**int** image_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo, **int** formato_archivo, **int** compresión) *-> (overload 1)*
+
+**int** image_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo, **int** formato_imagen, **int** compresión, **string** contraseña) *-> (overload 2)*
+
+formato_imagen
+
+* img_format_map (1)
+* img_format_bmp (2)
+* img_format_jpeg (3)
+* img_format_pcx (4)
+* img_format_png (5)
+* img_format_tga (6)
+
+compresión
+
+* 0 = salvar sin compresión
+* 1 = salvar con compresión
+
+### [image_unload()](image_unload)
+
+**int** image_unload(**int** imagen_id)
+
+imagen_id
+
+* all_image (-1)
+* o valor retornado por la función image_load()
+
+## ![icono](imagenes/iconos/32/map_editor.png) Funciones para el manejo de archivos map (pcx)
+
+### [graphic_info()](graphic_info)
+
+**int** graphic_info(**int** fpg_id, **int** gráfico, **int** info) *-> (nuevos parámetros info)*
+
+info
+
+* g_wide (0)
+* g_width (0)
+* g_height (1)
+* g_x_center (2)
+* g_y_center (3)
+* g_numcpoints (4)
+* g_alphachannel (5)
+
+### [load_pcx()](load_pcx)
+
+**int** load_pcx(**string** nombre_archivo) *(solo modo heredado)*
+
+### [map_clone()](map_clone)
+
+**int** map_clone(**int** fpg_id, **int** gráfico)
+
+### [map_exists()](map_exists)
+
+**int** map_exists(**int** fpg_id, **int** gráfico)
+
+### [map_get_desc()](map_get_desc)
+
+**string**  map_get_desc(**int** fpg_id, **int** gráfico)
+
+### [map_get_height()](map_get_height)
+
+**int** map_get_height(**int** fpg_id, **int** gráfico)
+
+### [map_get_memoryusage()](map_get_memoryusage)
+
+**int** map_get_memoryusage(**int** fpg_id, **int** gráfico)
+
+### [map_get_name()](map_get_name)
+
+**string**  map_get_name(**int** fpg_id, **int** gráfico)
+
+### [map_get_numcpoints()](map_get_numcpoints)
+
+**int** map_get_numcpoints(**int** fpg_id, **int** gráfico)
+
+### [map_get_width()](map_get_width)
+
+**int** map_get_width(**int** fpg_id, **int** gráfico)
+
+### [map_has_alphachannel()](map_has_alphachannel)
+
+**int** map_has_alphachannel(**int** fpg_id, **int** gráfico)
+
+### [map_load()](map_load)
+
+**int** map_load(**string** nombre_archivo)
+
+**int** map_load(**string** nombre_archivo, **string** contraseña) *-> (overload 1)*
+
+**int** load_map(**string** nombre_archivo) -> (alias de map_load, solo modo heredado)
+
+### [map_new()](map_new)
+
+**int** map_new(**int** w, **int** h)
+
+**int** map_new(**int** w, **int** h, **uint32** color) *-> (overload 1)*
+
+**int** map_new(**int** w, **int** h, **uint32** color, **int** canalalfa) *-> (overload 2)*
+
+**int** map_new(**int** w, **int** h, **int** cpoint0_x, **int** cpoint0_y, **uint32** color) *-> (overload 3)*
+
+**int** map_new(**int** w, **int** h, **int** cpoint0_x, **int** cpoint0_y, **uint32** color, **int** canalalfa) *-> (overload 4)*
+
+**int** new_map(**int** w, **int** h, **int** cpoint0_x, **int** cpoint0_y, **uint32** color) *-> (alias de map_new, solo modo heredado)*
+
+width y height
+(ancho y alto)
+
+* 1 hasta max_int
+
+cpoint0_x y cpoint0_y
+
+* 0 hasta width/height - 1
+  * (0 hasta ancho/alto - 1)
+
+canalalfa
+
+* 0 = map sin canal alfa
+* 1 = map con canal alfa
+
+### [map_save()](map_save)
+
+**int** map_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo)
+
+**int** map_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo, **int** compresión, **string** contraseña) *-> (overload 1)*
+
+**int** save_map(**int** fpg_id, **int** gráfico, **string** nombre_archivo) *-> (alias de map_save, solo modo heredado)*
+
+compresión
+
+* 0 = salvar sin compresión
+* 1 = salvar con compresión
+
+### [map_set_desc()](map_set_desc)
+
+**int** map_set_desc(**int** fpg_id, **int** gráfico, **string** desc)
+
+### [map_set_name()](map_set_name)
+
+**int** map_set_name(**int** fpg_id, **int** gráfico, **string** nombre)
+
+### [map_unload()](map_unload)
+
+**int** map_unload(**int** map_id)
+
+**int** unload_map(**int** map_id) -> (alias de map_unload, solo modo heredado)
+
+map_id
+
+* all_map (-1)
+* o valor retornado por la función map_load()
+
+### [save_pcx()](save_pcx)
+
+**int** save_pcx(**int** fpg_id, **int** gráfico, **string** nombre_archivo) *(solo modo heredado)*
+
+### [unload_pcx()](unload_pcx)
+
+**int** unload_pcx(**int** pcx_id)
+
+pcx_id
+
+* all_pcx (-1)
+* o valor retornado por la función load_pcx() *(solo modo heredado)*
