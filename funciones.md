@@ -1471,9 +1471,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1494,9 +1494,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1517,9 +1517,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1540,9 +1540,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1563,9 +1563,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1585,9 +1585,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1603,9 +1603,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1626,9 +1626,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1788,9 +1788,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 relleno
 
@@ -1811,9 +1811,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 relleno
 
@@ -1834,9 +1834,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 relleno
 
@@ -1857,9 +1857,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 relleno
 
@@ -1880,9 +1880,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1900,9 +1900,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 alfa
 
@@ -1918,9 +1918,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 relleno
 
@@ -1940,9 +1940,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 relleno
 
@@ -1967,17 +1967,17 @@ viejo_color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 nuevo_color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_set_cpoint()](map_set_cpoint)
 
@@ -2085,9 +2085,9 @@ color
 
 * 0 hasta 255 en 8bits
   * *(solo modo heredado)*
-* 0 hasta 65536 o valor retornado por la función rgb en 16bits
+* 0 hasta 65536 o valor retornado por la función rgb() en 16bits
   * *(solo modo heredado)*
-* valor retornado por la función rgb o rgba en 32bits
+* valor retornado por la función rgb() o rgba() en 32bits
 
 r g b
 
