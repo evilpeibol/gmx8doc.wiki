@@ -15,7 +15,7 @@
 
 ## [![Icono de windows](imagenes/iconos/32/archivos-flaticon.png) Tipos de archivos soportados](tipos_archivo_soportados)
 
-* **Imágenes:** Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga
+* **Imágenes:** Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga, Flic
 * **Paletas de color:** Pal
 * **Documentos de código fuente:** Prg
 * **Audio digital:** Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid
