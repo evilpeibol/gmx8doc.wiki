@@ -13,17 +13,17 @@ _extended_conditions (1)
 _simple_conditions (2)
 
 _case_sensitive (3)
- 
+
 _ignore_errors (4)
 
 _free_sintax (5)
 
 _no_check (6)
- 
+
 _no_strfix (7)
- 
+
 _no_optimization (8)
- 
+
 _no_range_check (9)
 
 _no_id_check (10)
@@ -68,9 +68,9 @@ Los datos están dispuestos por su nombre y su valor numérico equivalente.
 
 modo
 
-* (0)   A-Z (menor a mayor) 
-* (1)   Z-A (mayor a menor) 
-* (2)   Aleatorio            
+* (0)   A-Z (menor a mayor)
+* (1)   Z-A (mayor a menor)
+* (2)   Aleatorio
 
 ## ![icono](imagenes/iconos/32/base_datos-flaticon.png) DBMS
 
@@ -84,7 +84,7 @@ Constantes de gestión de bases de datos. Están dispuestas por su nombre y su v
 * db_create (1)
 * db_readonly (2)
 * db_readwrite (3)
-* dbquery_type_int (1)    
+* dbquery_type_int (1)
 * dbquery_type_double (2)
 * dbquery_type_string (3)
 
@@ -114,14 +114,14 @@ modo
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
 
 evaluación
 
 * (0) (false)
   * No evaluar ahora. Requiere llamar de forma manual a la función dbquery_evaluate(). Es requerido por algunas consultas.
 * (1) (true)
-  * Evaluar ahora. Ejecuta las consultas inmediatamente. Muy útil para algunas consultas. 
+  * Evaluar ahora. Ejecuta las consultas inmediatamente. Muy útil para algunas consultas.
 
 ### [db_close()](db_close)
 
@@ -130,8 +130,8 @@ evaluación
 db_id
 
 * all_db (0)
-  * Todas las bases de datos 
-* el valor retornado por la función db_open()        
+  * Todas las bases de datos
+* el valor retornado por la función db_open()
 
 ## ![icono](imagenes/iconos/32/base_datos-flaticon.png) Manejo de tablas en las bases de datos
 
@@ -141,7 +141,7 @@ db_id
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
 
 ### [dbtable_add_field()](dbtable_add_field)
 
@@ -149,14 +149,14 @@ db_id
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
 
 no_nulo
 
 * (0)
   * puede ser nulo  
 * (1)
-  * debe ser nulo   
+  * debe ser nulo
 
 ### [dbtable_insert_record()](dbtable_insert_record)
 
@@ -164,7 +164,7 @@ no_nulo
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
   
 campos
 
@@ -176,7 +176,7 @@ valores_de_campos
 
 * lista de valores_de_campos encerrados en ' ' y separados por comas.
   * "'Gemix', 'Studio', '1.0'".
-* Si los campos son "", la lista debe ser igual al número de campos que hay en la tabla. 
+* Si los campos son "", la lista debe ser igual al número de campos que hay en la tabla.
 
 ### [dbtable_delete_record()](dbtable_delete_record)
 
@@ -184,13 +184,13 @@ valores_de_campos
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
 
 registro
 
 * all_table_record  (0)
-  * Todo el registro de datos de la tabla. 
-* (1) hasta el valor retornado por la función dbtable_get_numrecords() 
+  * Todo el registro de datos de la tabla.
+* (1) hasta el valor retornado por la función dbtable_get_numrecords()
 
 ### [dbtable_get_numrecords()](dbtable_get_numrecords)
 
@@ -198,7 +198,7 @@ registro
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
 
 ### [dbtable_get_query()](dbtable_get_query)
 
@@ -206,7 +206,7 @@ db_id
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
 
 ### [dbtable_import()](dbtable_import)
 
@@ -214,7 +214,7 @@ db_id
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
 
 ### [dbtable_export()](dbtable_export)
 
@@ -222,7 +222,7 @@ db_id
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
 
 ### [dbtable_delete()](dbtable_delete)
 
@@ -230,7 +230,7 @@ db_id
 
 db_id
 
-* valor retornado por la función db_open()   
+* valor retornado por la función db_open()
 
 ## ![icono](imagenes/iconos/32/base_datos-flaticon.png) Manejo de consultas en las bases de datos
 
@@ -242,7 +242,7 @@ consulta_id
 
 db_id
 
-* valor retornado por la función db_query() o la función dbtable_get_query() 
+* valor retornado por la función db_query() o la función dbtable_get_query()
 
 ### [dbquery_get_numfields()](dbquery_get_numfields)
 
@@ -250,7 +250,7 @@ db_id
 
 db_id
 
-* valor retornado por la función db_query() o la función dbtable_get_query() 
+* valor retornado por la función db_query() o la función dbtable_get_query()
 
 ### [dbquery_get_type()](dbquery_get_type)
 
@@ -258,11 +258,11 @@ db_id
 
 consulta_id
 
-* valor retornado por la función db_query() o la función dbtable_get_query() 
+* valor retornado por la función db_query() o la función dbtable_get_query()
 
 columna
 
-* desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1 
+* desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1
 
 ### [dbquery_get_value()](dbquery_get_value)
 
@@ -276,11 +276,11 @@ columna
 
 consulta_id
 
-* valor retornado por la función db_query() o la función dbtable_get_query() 
+* valor retornado por la función db_query() o la función dbtable_get_query()
   
 columna
 
-* desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1 
+* desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1
 
 ## ![icono](imagenes/iconos/32/memoria-flaticon.png) Memoria dinámica
 
@@ -371,7 +371,7 @@ manejador_de_memoria
 
 manejador_de_memoria
 
-* manejador_de_memoria retornado por la función memory_new() 
+* manejador_de_memoria retornado por la función memory_new()
 
 ### [memory_free()](memory_free)
 
@@ -389,7 +389,7 @@ manejador_de_memoria
 * _rdonly (1)
 * _hidden (2)
 * _system (4)
-* _volid (8) (obsoleta) 
+* _volid (8) (obsoleta)
 * _subdir (16)
 * _arch (32)
 * all_free (0)
@@ -411,7 +411,7 @@ manejador_de_memoria
 * **int** files (= 0)
 * **string** **name (= nulo)
 
-**end**
+end
 
 ### struct fileinfo
 
@@ -429,7 +429,7 @@ manejador_de_memoria
 * int sec (= 0)
 * int attrib (= 0)
 
-**end**
+end
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de gestión de archivos
 
@@ -440,7 +440,7 @@ manejador_de_memoria
 id_archivo
 
 * all file (0)
-* id_archivo retornado por la función fopen()       
+* id_archivo retornado por la función fopen()
 
 ### [feof()](feof)
 
@@ -469,35 +469,35 @@ id_archivo
 modo
 
 * "a"
-  * Abrir para añadir escritura                    
+  * Abrir para añadir escritura
 * "a+"
-  * Abrir para añadir lectura/escritura            
+  * Abrir para añadir lectura/escritura
 * "az"
-  * Abrir para añadir lectura/escritura comprimida 
+  * Abrir para añadir lectura/escritura comprimida
 * "a+z"
-  * Abrir para añadir lectura/escritura comprimida 
+  * Abrir para añadir lectura/escritura comprimida
 * "r"
-  * Abrir para lectura    
+  * Abrir para lectura
 * "rz"
-  * Abrir para lectura comprimida                  
+  * Abrir para lectura comprimida
 * "r+"
-  * Abrir para lectura/escritura                   
-* "r+z"   Abrir para lectura/escritura comprimida        
+  * Abrir para lectura/escritura
+* "r+z"   Abrir para lectura/escritura comprimida
 * "w"
   * Abrir para escritura  
 * "wz"
-  * Abrir para escritura comprimida                
+  * Abrir para escritura comprimida
 * "w+"
-  * Abrir para lectura/escritura                   
+  * Abrir para lectura/escritura
 * "w+"
-  * Abrir para lectura/escritura comprimida        
+  * Abrir para lectura/escritura comprimida
 
 modo_de_apertura
 
 * "t"
-  * Abrir en modo texto   
+  * Abrir en modo texto
 * "b"
- * Abrir en modo binario (activado por defecto)   
+  * Abrir en modo binario (activado por defecto)
 
 ### [fread()](fread)
 
@@ -510,11 +510,11 @@ modo_de_apertura
 modo
 
 * seek_set (0)
-  * Buscar conjunto    
+  * Buscar conjunto
 * seek_cur (1)
-  * Buscar cursor      
+  * Buscar cursor
 * seek_end (2)
-  * Buscar final       
+  * Buscar final
 
 ### [ftell()](ftell)
 
@@ -595,7 +595,7 @@ letra_unidad
 * (2)
   * b
 * (3)
-  * c           
+  * c
 * ...
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de información de disco
@@ -611,8 +611,8 @@ letra_unidad
 * (2)
   * b
 * (3)
-  * c           
-* ...         
+  * c
+* ...
 
 **int** disk_size(**int** letra_unidad) (solo funciona en windows)
 
@@ -623,8 +623,8 @@ letra_unidad
 * (2)
   * b
 * (3)
-  * c           
-* ...       
+  * c
+* ...
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones para tratamiento de archivos
 
@@ -715,7 +715,7 @@ Llame a esta función para actualizar la estructura dirinfo
 
 * all_drawing (-1)
 * all_fpg (-1)
-* all_image (-1)   
+* all_image (-1)
 * all_map (-1)
 * asset_mode_map (0)
 * asset_mode_fnt (1)
@@ -795,16 +795,16 @@ Llame a esta función para actualizar la estructura dirinfo
 * renderer_simd (1)
 * renderer_driver_autodetect (-1)
 * renderer_driver_software (1)
-  * solo modo heredado 
+  * solo modo heredado
 * renderer_driver_simd (2)
-  * solo modo heredado 
+  * solo modo heredado
 * renderer_driver_opengl (1)
   * solo modo moderno
 * renderer_driver_opengl_with_sim (2)
   * solo modo moderno
-* renderer_simd_autodetect    -1                 
-* renderer_simd_none           0                 
-* renderer_simd_mmx            1                 
+* renderer_simd_autodetect (-1)
+* renderer_simd_none (0)
+* renderer_simd_mmx (1)
 * graphicloading_for_hardwareusag (1)
 * graphicloading_for_softwareusag (2)
 * render_framebuffer_ground (-1)
@@ -851,14 +851,14 @@ Llame a esta función para actualizar la estructura dirinfo
 * transform_flags_normal_vmirror (2)
 * transform_flags_normal_hvmirror (3)
 * transform_flags_transparency (4)
- * transform_flags_transparency_hmirror (5)
- * transform_flags_transparency_vmirror (6)
- * transform_flags_transparency_hvmirror (7)
+* transform_flags_transparency_hmirror (5)
+* transform_flags_transparency_vmirror (6)
+* transform_flags_transparency_hvmirror (7)
 * transform_flags_nokey (8)
 * transform_flags_nokey_hmirror (9)
- transform_flags_nokey_vmirror (10)            
+* transform_flags_nokey_vmirror (10)
 * transform_flags_nokey_hvmirror (11)
- transform_order_hsr (0)
+* transform_order_hsr (0)
 * transform_order_hrs (1)
 * transform_order_shr (2)
 * transform_order_srh (3)
@@ -942,16 +942,17 @@ Llame a esta función para actualizar la estructura dirinfo
 * fx_blend_saturation (44)
   * solo funciona en 16/32bits, solo modo moderno -por ahora
 * fx_blend_color (45)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora 
+  * solo funciona en 16/32bits, solo modo moderno -por ahora
 * fx_blend_luminosity (46)
-  * solo funciona en 16/32bits, solo modo moderno -por ahora 
+  * solo funciona en 16/32bits, solo modo moderno -por ahora
 * fx_invert (1001)
-  * solo funciona en 16/32bits 
+  * solo funciona en 16/32bits
 * fx_invert_r (1002)
   * solo funciona en 16/32bits
 * fx_invert_g (1003)
   * solo funciona en 16/32bits
-* fx_invert_b                    1004  solo funciona en **16/32bits 
+* fx_invert_b (1004)
+  * solo funciona en 16/32bits
 * fx_invert_rg (1005)
   * solo funciona en 16/32bits
 * fx_invert_rb (1006)
@@ -961,23 +962,23 @@ Llame a esta función para actualizar la estructura dirinfo
 * fx_grayscale (1008)
   * solo funciona en 16/32bits
 * fx_greyscale (1008)
-  * solo funciona en 16/32bits, nombre en Reino Unido 
+  * solo funciona en 16/32bits, nombre en Reino Unido
 * fx_scale_r (1009)
   * solo funciona en 16/32bits
 * fx_scale_g (1010)
-  * solo funciona en 16/32bits 
+  * solo funciona en 16/32bits
 * fx_scale_b (1011)
-  * solo funciona en 16/32bits 
+  * solo funciona en 16/32bits
 * fx_scale_rg (1012)
   * solo funciona en **16/32bits
 * fx_scale_rb (1013)
-  * solo funciona en 16/32bits 
+  * solo funciona en 16/32bits
 * fx_scale_gb (1014)
-  * solo funciona en 16/32bits 
+  * solo funciona en 16/32bits
 * fx_advanced (0x3fffffff)
   * solo funciona en 16/32bits
 * fx_advanced_tint (0)
-  * solo funciona en 16/32bits 
+  * solo funciona en 16/32bits
 
 ## ![icono](imagenes/iconos/32/2d-flaticon.png) Typedefs para el manejo de gráficos 2d
 
@@ -989,7 +990,7 @@ Define nombres alternativos de tipos existentes.
 * **uint32** color = 0;
 * **int32** intensity = 128;
 
-**end**
+end
 
 ### type render_surface
 
@@ -998,20 +999,20 @@ Define nombres alternativos de tipos existentes.
 * **int**  graph = render_framebuffer_screen;
 * **int** \*xgraph = null;
   
-**end**
+end
 
 ### type render_entity_asset
 
 * **render_surface** source;
 * **render_surface** target;
 
-**end**
+end
 
 ### type render_primitive_asset
 
 * **render_surface** target;
 
-**end**
+end
 
 ### type render_visibility
 
@@ -1020,7 +1021,7 @@ Define nombres alternativos de tipos existentes.
 * **int** region = 0;
 * **int** visible = 1;
 
-**end**
+end
 
 ### type render_entity_transform_config
 
@@ -1031,7 +1032,7 @@ Define nombres alternativos de tipos existentes.
 * **int** tiled = 0;
 * **int** block_enabled = 0;
 
-**end**
+end
 
 ### type render_entity_transform
 
@@ -1042,13 +1043,13 @@ Define nombres alternativos de tipos existentes.
 * **vec4** scale = 100, 100, 100, 100; *(ivec4 en modo heredado)*
 * **vec4** shear = 0, 0, 0, 0; *(ivec4 en modo heredado)*
 
-**end**
+end
 
 ### type render_primitive_transform
 
 * **vec3** position = 0, 0, 0; *(ivec3 en modo heredado)*
 
-**end**
+end
 
 ### type render_fx
 
@@ -1057,7 +1058,7 @@ Define nombres alternativos de tipos existentes.
 * **int** alpha = 255;
 * **int** filter = 0;
 
-**end**
+end
 
 ### type render_entity
 
@@ -1066,7 +1067,7 @@ Define nombres alternativos de tipos existentes.
 * **render_entity_transform** transform;
 * **render_fx** fx;
 
-**end**
+end
 
 ### type render_primitive
 
@@ -1075,7 +1076,7 @@ Define nombres alternativos de tipos existentes.
 * **render_primitive_transform** transform;
 * **render_fx** fx;
 
-**end**
+end
 
 ## ![icono](imagenes/iconos/32/2d-flaticon.png) Variables para el manejo de gráficos 2D
 
@@ -1097,20 +1098,20 @@ Define nombres alternativos de tipos existentes.
 * **int** height (= 0)
 * **int** mode (= 0)
 
-**end**
+end
 
 ### struct video_bits[3]
 
 * Nota:(solo modo heredado)
 * **int** bpp (= 0)
 
-**end**
+end
 
 ### struct video_rates[32]
 
 * **int** rate (= 0)
 
-**end**
+end
 
 ### render_entity render
 
@@ -1144,6 +1145,6 @@ Define nombres alternativos de tipos existentes.
 comportamiento
 
 * graphicloading_for_hardwareusage (1)
-* graphicloading_for_softwareusage (2)            
+* graphicloading_for_softwareusage (2)
 
 ## ![icono](imagenes/iconos/32/2d-flaticon.png) ![icono](imagenes/iconos/32/fpg_editor.png) Funciones para manejo de recursos fpg
