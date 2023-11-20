@@ -62,7 +62,7 @@ gmxgraphics_modern (2)
 
 Los datos están dispuestos por su nombre y su valor numérico equivalente.
 
-### [qsort()](qsort)
+### ![icono](imagenes/iconos/16/algoritmo-flaticon.png) [qsort()](qsort)
 
 **int** qsort(**int** nombre_estructura, **int** nombre_campo, **int** modo)
 
@@ -72,11 +72,11 @@ modo
 * (1)   Z-A (mayor a menor)
 * (2)   Aleatorio
 
-## ![icono](imagenes/iconos/32/base_datos-flaticon.png) DBMS
+## ![icono](imagenes/iconos/32/db-flaticon.png) DBMS
 
 Bases de datos.
 
-### ![icono](imagenes/iconos/32/base_datos-flaticon.png) Constantes de DBMS
+### ![icono](imagenes/iconos/32/db-flaticon.png) Constantes de DBMS
 
 Constantes de gestión de bases de datos. Están dispuestas por su nombre y su valor equivalente.
 
@@ -90,11 +90,11 @@ Constantes de gestión de bases de datos. Están dispuestas por su nombre y su v
 
 * all_db (0)
 
-## ![icono](imagenes/iconos/32/base_datos-flaticon.png) Manejo de bases de datos
+## ![icono](imagenes/iconos/32/db-flaticon.png) Manejo de bases de datos
 
 Los datos están dispuestos por su nombre y su valor numérico equivalente.
 
-### [db_open()](db_open)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [db_open()](db_open)
 
 **int** db_open(**string** db_nombre, **int** db_administrador, **int** modo)
 
@@ -108,7 +108,7 @@ modo
 * db_readonly (2)
 * db_readwrite (3)
 
-### [db_query()](db_query)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [db_query()](db_query)
 
 **int** db_query(**int** db_id, **string** consulta, **int** evaluación)
 
@@ -123,7 +123,7 @@ evaluación
 * (1) (true)
   * Evaluar ahora. Ejecuta las consultas inmediatamente. Muy útil para algunas consultas.
 
-### [db_close()](db_close)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [db_close()](db_close)
 
 **int** db_close(**int** db_id)
 
@@ -133,9 +133,9 @@ db_id
   * Todas las bases de datos
 * el valor retornado por la función db_open()
 
-## ![icono](imagenes/iconos/32/base_datos-flaticon.png) Manejo de tablas en las bases de datos
+## ![icono](imagenes/iconos/32/db-flaticon.png) Manejo de tablas en las bases de datos
 
-### [dbtable_new()](dbtable_new)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_new()](dbtable_new)
 
 **int** dbtable_new(**int** db_id, **string** nombre_tabla)
 
@@ -143,7 +143,7 @@ db_id
 
 * valor retornado por la función db_open()
 
-### [dbtable_add_field()](dbtable_add_field)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_add_field()](dbtable_add_field)
 
 **int** dbtable_add_field(**int** db_id, **string** nombre_tabla, **string** nombre_campo, **string** campo_tipo, **string** valor_por_defecto, **int** no_nulo)
 
@@ -158,7 +158,7 @@ no_nulo
 * (1)
   * debe ser nulo
 
-### [dbtable_insert_record()](dbtable_insert_record)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_insert_record()](dbtable_insert_record)
 
 **int** dbtable_insert_record(**int** db_id, **string** nombre_tabla, **string** campos, **string** valores_de_campos)
 
@@ -178,7 +178,7 @@ valores_de_campos
   * "'Gemix', 'Studio', '1.0'".
 * Si los campos son "", la lista debe ser igual al número de campos que hay en la tabla.
 
-### [dbtable_delete_record()](dbtable_delete_record)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_delete_record()](dbtable_delete_record)
 
 **int** dbtable_delete_record(**int** db_id, **string** nombre_tabla, **uint32** regsitro)
 
@@ -192,7 +192,7 @@ registro
   * Todo el registro de datos de la tabla.
 * (1) hasta el valor retornado por la función dbtable_get_numrecords()
 
-### [dbtable_get_numrecords()](dbtable_get_numrecords)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_get_numrecords()](dbtable_get_numrecords)
 
 **int** dbtable_get_numrecords(**int** db_id, **string** nombre_tabla)
 
@@ -200,7 +200,7 @@ db_id
 
 * valor retornado por la función db_open()
 
-### [dbtable_get_query()](dbtable_get_query)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_get_query()](dbtable_get_query)
 
 **int** dbtable_get_query(**int** db_id, **string** nombre_tabla)
 
@@ -208,7 +208,7 @@ db_id
 
 * valor retornado por la función db_open()
 
-### [dbtable_import()](dbtable_import)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_import()](dbtable_import)
 
 **int** dbtable_import(**int** db_id, **string** nombre_tabla, **string** nombre_archivo, **string** símbolo_separador)
 
@@ -216,7 +216,7 @@ db_id
 
 * valor retornado por la función db_open()
 
-### [dbtable_export()](dbtable_export)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_export()](dbtable_export)
 
 **int** dbtable_export(**int** db_id, **string** nombre_tabla, **string** nombre_campo, **string** símbolo_separador)
 
@@ -224,7 +224,7 @@ db_id
 
 * valor retornado por la función db_open()
 
-### [dbtable_delete()](dbtable_delete)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_delete()](dbtable_delete)
 
 **int** dbtable_delete(**int** db_id, **string** nombre_tabla)
 
@@ -232,9 +232,9 @@ db_id
 
 * valor retornado por la función db_open()
 
-## ![icono](imagenes/iconos/32/base_datos-flaticon.png) Manejo de consultas en las bases de datos
+## ![icono](imagenes/iconos/32/db-flaticon.png) Manejo de consultas en las bases de datos
 
-### [dbquery_evaluate()](db_query_evaluate)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbquery_evaluate()](db_query_evaluate)
 
 **int** dbquery_evaluate(**int** consulta_id)
 
@@ -244,7 +244,7 @@ db_id
 
 * valor retornado por la función db_query() o la función dbtable_get_query()
 
-### [dbquery_get_numfields()](dbquery_get_numfields)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbquery_get_numfields()](dbquery_get_numfields)
 
 **int** dbquery_get_numfields(**int** consulta_id)
 
@@ -252,7 +252,7 @@ db_id
 
 * valor retornado por la función db_query() o la función dbtable_get_query()
 
-### [dbquery_get_type()](dbquery_get_type)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbquery_get_type()](dbquery_get_type)
 
 **int** dbquery_get_type(**int** consulta_id, **int** columna)
 
@@ -264,7 +264,7 @@ columna
 
 * desde 0 hasta el valor retornado por la función dbquery_get_numfields() - 1
 
-### [dbquery_get_value()](dbquery_get_value)
+### ![icono](imagenes/iconos/16/db-flaticon.png) [dbquery_get_value()](dbquery_get_value)
 
 **int** dbquery_get_value(**int** consulta_id, **int** columna, **int32***valor)
 
@@ -293,11 +293,11 @@ columna
 
 Lista de funciones para el manejo de la memoria dinámica.
 
-### [encode()](encode)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [encode()](encode)
 
 **int** encode(**void** \*información, **int** tamaño, **string** clave)
 
-### [free()](free)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [free()](free)
 
 **int** free(**void** *manejador_de_memoria)
 
@@ -307,15 +307,15 @@ manejador_de_memoria
   * Todo libre
 * manejador_de_memoria retornado por la función malloc()
 
-### [malloc()](malloc)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [malloc()](malloc)
 
 **void** \*malloc(**int** elementos)
 
-### [memory_new()](memory_new)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_new()](memory_new)
 
 **void** \*memory_new(**int** tamaño)
 
-### [memory_clear()](memory_clear)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_clear()](memory_clear)
 
 **int** memory_clear(**void** \*objetivo, **uint** tamaño)
 
@@ -323,7 +323,7 @@ manejador_de_memoria
 
 **int** memory_compare(**void** *objetivo, **void** \*origen, **uint** tamaño)
 
-### [memory_copy()](memory_copy)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_copy()](memory_copy)
 
 **int** memory_copy(**void** *destino, **void** \*origen, **uint** tamaño)
 
@@ -331,15 +331,15 @@ manejador_de_memoria
 
 **int** memory_copyto(**void** \*destino, **void** \*origen, **int** carácter, **uint** tamaño)
 
-### [memory_find()](memory_find)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_find()](memory_find)
 
 **void** \*memory_find(**void** \*destino, **void** \*origen, **uint** tamaño)
 
-### [memory_move()](memory_move)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_move()](memory_move)
 
 **int** memory_move(**void** \*destino, **void** \*origen, **uint** tamaño)
 
-### [memory_set()](memory_set)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_set()](memory_set)
 
 **int** memory_set(**bool**   \*destino, **bool** valor, **uint** tamaño)
 
@@ -365,7 +365,7 @@ manejador_de_memoria
 
 **int** memory_set(**void** \*destino, **int** valor, **uint** tamaño) _-> (overload 11)_
 
-### [memory_delete()](memory_delete)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_delete()](memory_delete)
 
 **int** memory_delete(**void** \*manejador_de_memoria)
 
@@ -373,11 +373,11 @@ manejador_de_memoria
 
 * manejador_de_memoria retornado por la función memory_new()
 
-### [memory_free()](memory_free)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_free()](memory_free)
 
 **int** memory_free()
 
-### [memory_system()](memory_system)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_system()](memory_system)
 
 **int** memory_system()
 
@@ -433,7 +433,7 @@ end
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de gestión de archivos
 
-### [fclose()](fclose)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fclose()](fclose)
 
 **int** fclose(**int** id_archivo)
 
@@ -442,23 +442,23 @@ id_archivo
 * all file (0)
 * id_archivo retornado por la función fopen()
 
-### [feof()](feof)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [feof()](feof)
 
 **int** feof(**int** id_archivo)
 
-### [flenght()](flenght)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [flenght()](flenght)
 
 **int** flength(**int** id_archivo)
 
-### [filelenght()](filelenght)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [filelenght()](filelenght)
 
 **int** filelength(**int** id_archivo) *-> (alias de flength)*
 
-### [flush()](flush)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [flush()](flush)
 
 **int** flush()
 
-## [fopen()](fopen)
+## ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fopen()](fopen)
 
 **int** fopen(**string** nombre_archivo, **string** modo)
 
@@ -499,11 +499,11 @@ modo_de_apertura
 * "b"
   * Abrir en modo binario (activado por defecto)
 
-### [fread()](fread)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fread()](fread)
 
 **int** fread(**void** \*data, **int** tamaño, **int** id_archivo)
 
-### [fseek()](fseek)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fseek()](fseek)
 
 **int** fseek(**int** id_archivo, **int** posición, **int** modo)
 
@@ -516,23 +516,23 @@ modo
 * seek_end (2)
   * Buscar final
 
-### [ftell()](ftell)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [ftell()](ftell)
 
 **int** ftell(**int** id_archivo)
 
-### [fwrite()](fwrite)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fwrite()](fwrite)
 
 **int** fwrite(**void** \*datos, **int** tamaño, **int** id_archivo)
 
-### [fgetc()](fgetc)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fgetc()](fgetc)
 
 **int** fgetc(**int** id_archivo)
 
-### [fgethandle()](fgethandle)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fgethandle()](fgethandle)
 
 **int** fgethandle(**int** id_archivo)
 
-### [fgets()](fgets)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fgets()](fgets)
 
 **string** fgets(**string** texto, **int** id_archivo)
 
@@ -540,51 +540,51 @@ modo
 
 **int** fputc(**int** carácter, **int** id_archivo)
 
-### [fputs()](fputs)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fputs()](fputs)
 
 **string** fputs(**string** texto, **int** id_archivo)
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de apertura y guardado de archivos
 
-### [load()](load)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [load()](load)
 
 **int** load(**string** nombre_archivo, **void**  \*datos)
 
-### [save()](save)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [save()](save)
 
 **int** save(**string** nombre_archivo, **void** \*datos, **int** sizeof(tamaño))
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de gestión de directorios, rutas y unidades
 
-### [chdir()](chdir)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [chdir()](chdir)
 
 **int** chdir(**string** nombre)
 
-### [getdrive()](getdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [getdrive()](getdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
 
 **int** getdrive()
 
-### [getcwd()](getcwd)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [getcwd()](getcwd)
 
 **string** getcwd(**string** ruta)
 
-### [getwpath()](getwpath)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [getwpath()](getwpath)
 
 **string** getwpath()
 
-### [mkdir()](mkdir)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [mkdir()](mkdir)
 
 **int** mkdir(**string** nombre)
 
-### [remove()](remove)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [remove()](remove)
 
 **int** remove(**string** nombre)
 
-### [rmdir()](rmdir)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [rmdir()](rmdir)
 
 **int** rmdir(**string** nombre)
 
-### [setdrive()](setdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [setdrive()](setdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
 
 **int** setdrive(**int** letra_unidad)
 
@@ -600,7 +600,7 @@ letra_unidad
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de información de disco
 
-### [disk_free()](disk_free)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [disk_free()](disk_free)
 
 **int** disk_free(**int** letra_unidad) (solo funciona en windows)
 
@@ -628,29 +628,29 @@ letra_unidad
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones para tratamiento de archivos
 
-### [file_compress()](file_compress)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_compress()](file_compress)
 
 **int** file_compress(**string** nombre_archivo)
 
 **int** compress_file(**string** nombre_archivo) -> (alias de file_compress)
 
-### [file_decode()](file_decode)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_decode()](file_decode)
 
 **int** file_decode(**string** nombre_archivo, **string** clave)
 
 **int** decode_file(**string** nombre_archivo, **string** clave) *-> (alias de file_decode)*
 
-### [file_encode()](file_encode)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_encode()](file_encode)
 
 **int** file_encode(**string** nombre_archivo, **string** clave)
 
 **int** encode_file(**string** nombre_archivo, **string** clave) *-> (alias de file_encode)*
 
-### [file_exists()](file_exists)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_exists()](file_exists)
 
 **int** file_exists(**string** nombre_archivo)
 
-### [file_uncompress()](file_uncompress)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_uncompress()](file_uncompress)
 
 **int** file_uncompress(**string** nombre_archivo)
 
@@ -658,7 +658,7 @@ letra_unidad
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de información de archivos y directorios
 
-### [get_dirinfo](get_dirinfo)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [get_dirinfo](get_dirinfo)
 
 **int** get_dirinfo(**string** mascara_directorio, **int** atributos)
 
@@ -677,7 +677,7 @@ atributos
 * _subdir (16)
   * Subdirectorio
 
-### [get_fileinfo()](get_fileinfo)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [get_fileinfo()](get_fileinfo)
 
 **int** get_fileinfo(**string** nombre_archivo)
 
@@ -685,25 +685,25 @@ Llame a esta función para actualizar la estructura dirinfo
 
 ## ![icono](imagenes/iconos/32/flic-flaticon.png) Funciones para animaciones FLIC
 
-### [fli_end()](fli_end)
+### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_end()](fli_end)
 
 **int** fli_end() *(solo modo heredado)*
 
 **int** end_fli() *-> (alias de fli_end, solo modo heredado)*
 
-### [fli_frame()](fli_frame)
+### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_frame()](fli_frame)
 
 **int** fli_frame() (solo modo heredado)
 
 **int** frame_fli() *-> (alias de fli_frame, solo modo heredado)*
 
-### [fli_reset()](fli_frame)
+### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_reset()](fli_frame)
 
 **int** fli_reset() *(solo modo heredado)*
 
 **int** reset_fli() *-> (alias de fli_reset, solo modo heredado)*
 
-### [fli_start()](fli_start)
+### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_start()](fli_start)
 
 **int** fli_start(**string** nombre_archivo, **int** x, **int** y) *(solo modo heredado)*
 
@@ -1130,13 +1130,13 @@ end
 
 ## ![icono](imagenes/iconos/32/2d-flaticon.png) Funciones para manejo de recursos 2D
 
-### [graphicloader_get_behaviour()](graphicloader_get_behaviour)
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [graphicloader_get_behaviour()](graphicloader_get_behaviour)
 
 **int** graphicloader_get_behaviour
 
 * Nota: (solo modo moderno)
 
-### [graphicloader_set_behaviour()](graphicloader_set_behaviour)
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [graphicloader_set_behaviour()](graphicloader_set_behaviour)
 
 **int** graphicloader_set_behaviour(**int** comportamiento)
 
@@ -1174,13 +1174,13 @@ para obtener solo el número de fpg maps cargados con load_fpg use la expresión
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_is_empty()](fpg_is_empty)
 
-**int** fpg_is_empty(**int** fpg_id)
+**int** ![fpg](imagenes/iconos/16/fpg_editor.png) fpg_is_empty(**int** fpg_id)
 
-### [fpg_is_full()](fpg_is_full)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_is_full()](fpg_is_full)
 
 **int** fpg_is_full(**int** fpg_id)
 
-### [fpg_load()](fpg_load)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_load()](fpg_load)
 
 **int** fpg_load(**string** nombre_archivo)
 
@@ -1188,17 +1188,17 @@ para obtener solo el número de fpg maps cargados con load_fpg use la expresión
 
 **int** load_fpg(**string** nombre_archivo) **-> (alias de fpg_load, solo modo heredado)**
 
-### [fpg_load_map()](fpg_load_map)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_load_map()](fpg_load_map)
 
 **int** fpg_load_map(**string** nombre_archivo, **int** fpg_id, **int** gráfico)
 
 **int** fpg_load_map(**string** nombre_archivo, **string** contraseña, **int** fpg_id, **int** gráfico) **-> (overload 1)**
 
-### [fpg_new()](fpg_new)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_new()](fpg_new)
 
 **int** fpg_new()
 
-### [fpg_new_map()](fpg_new_map)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_new_map()](fpg_new_map)
 
 **int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto)
 
@@ -1223,7 +1223,7 @@ canalalfa
 * 0 = map sin canal alfa
 * 1 = map con canal alfa
 
-### [fpg_save()](fpg_save)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_save()](fpg_save)
 
 **int** fpg_save(**int** fpg_id, **string** nombre_archivo)
 
@@ -1234,7 +1234,7 @@ compresión
 * 0 = salvar sin compresión
 * 1 = salvar con compresión
 
-### [fpg_unload()](fpg_unload)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_unload()](fpg_unload)
 
 **int** fpg_unload(**int** fpg_id)
 
@@ -1245,7 +1245,7 @@ fpg_id
 * all_fpg (-1)
 * o valor retornado por la función fpg_load()
 
-### [fpg_unload_map()](fpg_unload_map)
+### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_unload_map()](fpg_unload_map)
 
 **int** fpg_unload_map(**int** fpg_id, **int** gráfico)
 
@@ -1253,12 +1253,12 @@ fpg_id
 
 MAP ![icono](imagenes/iconos/16/imagen-flaticon.png) / BMP ![icono](imagenes/iconos/16/imagen-flaticon.png) / JPEG ![icono](imagenes/iconos/16/imagen-flaticon.png) / PCX ![icono](imagenes/iconos/16/imagen-flaticon.png) / PNG ![icono](imagenes/iconos/16/imagen-flaticon.png) /TGA ![icono](imagenes/iconos/16/imagen-flaticon.png)
 
-### [image_load()](image_load)
+### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [image_load()](image_load)
 
 **int** image_load(**string** nombre_archivo)
 **int** image_load(**string** nombre_archivo, **string** contraseña) *-> (overload 1)*
 
-### [image_save()](image_save)
+### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [image_save()](image_save)
 
 **int** image_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo, **int** formato_imagen)
 
@@ -1280,7 +1280,7 @@ compresión
 * 0 = salvar sin compresión
 * 1 = salvar con compresión
 
-### [image_unload()](image_unload)
+### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [image_unload()](image_unload)
 
 **int** image_unload(**int** imagen_id)
 
@@ -1291,7 +1291,7 @@ imagen_id
 
 ## ![icono](imagenes/iconos/32/map_editor.png) Funciones para el manejo de archivos map (y pcx)
 
-### [graphic_info()](graphic_info)
+### ![fpg](imagenes/iconos/16/map_editor.png) [graphic_info()](graphic_info)
 
 **int** graphic_info(**int** fpg_id, **int** gráfico, **int** info) *-> (nuevos parámetros info)*
 
@@ -1305,19 +1305,19 @@ info
 * g_numcpoints (4)
 * g_alphachannel (5)
 
-### [load_pcx()](load_pcx)
+### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [load_pcx()](load_pcx)
 
 **int** load_pcx(**string** nombre_archivo) *(solo modo heredado)*
 
-### [map_clone()](map_clone)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_clone()](map_clone)
 
 **int** map_clone(**int** fpg_id, **int** gráfico)
 
-### [map_exists()](map_exists)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_exists()](map_exists)
 
 **int** map_exists(**int** fpg_id, **int** gráfico)
 
-### [map_get_desc()](map_get_desc)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_get_desc()](map_get_desc)
 
 **string**  map_get_desc(**int** fpg_id, **int** gráfico)
 
@@ -1325,11 +1325,11 @@ info
 
 **int** map_get_height(**int** fpg_id, **int** gráfico)
 
-### [map_get_memoryusage()](map_get_memoryusage)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_get_memoryusage()](map_get_memoryusage)
 
 **int** map_get_memoryusage(**int** fpg_id, **int** gráfico)
 
-### [map_get_name()](map_get_name)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_get_name()](map_get_name)
 
 **string**  map_get_name(**int** fpg_id, **int** gráfico)
 
@@ -1337,15 +1337,15 @@ info
 
 **int** map_get_numcpoints(**int** fpg_id, **int** gráfico)
 
-### [map_get_width()](map_get_width)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_get_width()](map_get_width)
 
 **int** map_get_width(**int** fpg_id, **int** gráfico)
 
-### [map_has_alphachannel()](map_has_alphachannel)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_has_alphachannel()](map_has_alphachannel)
 
 **int** map_has_alphachannel(**int** fpg_id, **int** gráfico)
 
-### [map_load()](map_load)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_load()](map_load)
 
 **int** map_load(**string** nombre_archivo)
 
@@ -1353,7 +1353,7 @@ info
 
 **int** load_map(**string** nombre_archivo) -> (alias de map_load, solo modo heredado)
 
-### [map_new()](map_new)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_new()](map_new)
 
 **int** map_new(**int** w, **int** h)
 
@@ -1382,7 +1382,7 @@ canalalfa
 * 0 = map sin canal alfa
 * 1 = map con canal alfa
 
-### [map_save()](map_save)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_save()](map_save)
 
 **int** map_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo)
 
@@ -1395,15 +1395,15 @@ compresión
 * 0 = salvar sin compresión
 * 1 = salvar con compresión
 
-### [map_set_desc()](map_set_desc)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_set_desc()](map_set_desc)
 
 **int** map_set_desc(**int** fpg_id, **int** gráfico, **string** desc)
 
-### [map_set_name()](map_set_name)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_set_name()](map_set_name)
 
 **int** map_set_name(**int** fpg_id, **int** gráfico, **string** nombre)
 
-### [map_unload()](map_unload)
+### ![fpg](imagenes/iconos/16/map_editor.png) [map_unload()](map_unload)
 
 **int** map_unload(**int** map_id)
 
@@ -1414,11 +1414,11 @@ map_id
 * all_map (-1)
 * o valor retornado por la función map_load()
 
-### [save_pcx()](save_pcx)
+### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [save_pcx()](save_pcx)
 
 **int** save_pcx(**int** fpg_id, **int** gráfico, **string** nombre_archivo) *(solo modo heredado)*
 
-### [unload_pcx()](unload_pcx)
+### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [unload_pcx()](unload_pcx)
 
 **int** unload_pcx(**int** pcx_id)
 
