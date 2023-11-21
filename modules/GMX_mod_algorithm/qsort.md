@@ -64,4 +64,4 @@ No es necesario que el campo utilizado como índice (puntos en este caso) sea el
 
 ---
 
-Ver: [key()](key) - [Tipos de datos](tipos_de_datos)
+Ver: [struct()](struct) - [Tipos de datos](tipos_de_datos)
