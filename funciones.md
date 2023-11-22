@@ -536,7 +536,7 @@ modo
 
 **string** fgets(**string** texto, **int** id_archivo)
 
-### [fputc()](fputc)
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fputc()](fputc)
 
 **int** fputc(**int** carácter, **int** id_archivo)
 
