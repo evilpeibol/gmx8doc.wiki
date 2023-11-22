@@ -2418,3 +2418,421 @@ draw_id
 * o valor retornado por la función draw_new/draw()
 
 llama a esto si no quieres bloquear
+
+## ![icono](imagenes/iconos/32/region-flaticon.png) Funciones de regiones
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_define()](region_define)
+
+**int** region_define(**int** region, **int** x, **int** y, **int** w, **int** h)
+
+**int** define_region(**int** region, **int** x, **int** y, **int** w, **int** h) *-> (alias de region_define(), solo en modo heredado)*
+
+region
+
+* 0 hasta 65536
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_box()](region_get_box)
+
+**int** region_get_box(**int** region, **int** \*x0, **int** \*y0, **int** \*x1, **int** \*y1)
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_height()](region_get_height)
+
+**int** region_get_height(**int** region)
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_width()](region_get_width)
+
+**int** region_get_width(**int** region)
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_x0()](region_get_x0)
+
+**int** region_get_x0(**int** region)
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_x1()](region_get_x1)
+
+**int** region_get_x1(**int** region)
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_y0()](region_get_y0)
+
+**int** region_get_y0(**int** region)
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_y1()](region_get_y1)
+
+**int** region_get_y1(**int** region)
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_is_defined()](region_is_defined)
+
+**int** region_is_defined(**int** region)
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_is_out()](region_is_out)
+
+**int** region_is_out(**int** process_id, **int** region)
+
+**int** region_is_out(**int** process_id, **int** x, **int** y, **int** width, **int** height) *-> (overload 1)*
+
+**int** out_region(**int** process_id, **int** region) *-> (alias de region_is_out(), solo en modo heredado)*
+
+region
+
+* 0 hasta 65536
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_is_xout()](region_is_xout)
+
+**real32**  region_is_xout(**int** process_id, **int** region)
+
+**real32**  region_is_xout(**int** process_id, **int** x, **int** y, **int** width, **int** height) *-> (overload 1)*
+
+region
+
+* 0 hasta 65536
+
+### ![icono](imagenes/iconos/16/region-flaticon.png) [region_undefine()](region_undefine)
+
+**int** region_undefine(**int** region)
+
+region
+
+* 0 hasta 65536
+
+## ![icono](imagenes/iconos/32/interaccion-flaticon.png) Funciones de interacción de procesos
+
+### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [advance()](advance)
+
+**int** advance(**int** distance)
+
+**int** advance(**real32** distance) *-> (overload 1)*
+
+**int** advance(**int** process_id, **int**   distance) *-> (overload 2)*
+
+**int** advance(**int** process_id, **real32** distance) *-> (overload 3)*
+
+### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [collision()](collision)
+
+**int** collision(**int** process_id)
+
+**int** collision(type process)
+
+**int** collision(**int** process_id, **int** process_id_colisión) *-> (overload 1)*
+
+**int** collision(**int** process_id, type process_collision)
+
+**int** collision(**int** x, **int** y, type process) *-> (overload 2)*
+
+**int** collision(**int** x, **int** y, **int** process_id)
+
+### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [collision_get_alphathreshold()](collision_get_alphathreshold)
+
+**int** collision_get_alphathreshold()
+
+### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [collision_set_alphathreshold()](collision_set_alphathreshold)
+
+**int** collision_set_alphathreshold(**int** límite)
+
+límite
+
+* 0 hasta 254
+
+### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [get_angle()](get_angle)
+
+**int** get_angle(**int** process_id)
+
+**int** get_angle(**int** process_id1, **int** process_id2) *-> (overload 1)*
+
+### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [get_dist()](get_dist)
+
+**int** get_dist(**int** process_id)
+
+**int** get_dist(**int** process_id1, **int** process_id2) *-> (overload 1)*
+
+### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [overlap()](overlap)
+
+**int** overlap(**int** process_id)
+
+**int** overlap(type process)
+
+**int** overlap(**int** process_id, **int** process_id_overlap) *-> (overload 1)*
+
+**int** overlap(**int** process_id, type process_overlap)
+
+**int** overlap(**int** x, **int** y, type process)             *-> (overload 2)*
+
+**int** overlap(**int** x, **int** y, **int** process_id)
+
+### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [xadvance()](xadvance)
+
+**int** xadvance(**int**   ángulo, **int** distancia)
+
+**int** xadvance(**real32** ángulo, **real32** distancia) *-> (overload 1)*
+
+**int** xadvance(**int** process_id, **int** ángulo, **int** distancia) *-> (overload 2)*
+
+**int** xadvance(**int** process_id, **real32** ángulo, **real32** distancia) *-> (overload 3)*
+
+## ![icono](imagenes/iconos/32/pantalla_completa-flaticon.png) Funciones de inicialización
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_change()](mode_change)
+
+**int** mode_change(**int** flagsmode)
+
+**int** mode_change(**int** flagsmode, **int** tasarefresco) *-> (overload 1)*
+
+flagsmode combinación de lo siguiente
+
+* mode_window (1)
+* mode_fullscreen (2)
+* mode_donotcenterwindow (4)
+* mode_centerwindow (8)
+* mode_donotcentermouse( 16)
+* mode_centermouse (32)
+* mode_donotfade (64)
+* mode_fade (128)
+* mode_buffercopy (1024)
+* mode_bufferflip (2048)
+* mode_donotwaitvsync (4096)
+* mode_waitvsync (8192)
+
+tasarefresco
+
+* mode_rate_default (0)
+* mode_rate_60 (60)
+* mode_rate_70 (70)
+* mode_rate_75 (75)
+* mode_rate_100 (100)
+* mode_rate_150 (150)
+* mode_rate_200 (200)
+* u otro frame_rate devuelto por struct video_rates.rate y soportado por la resolución de pantalla
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_exists()](mode_exists)
+
+**int** mode_exists(**int** ancho, **int** alto) *-> (solo modo moderno)*
+
+**int** mode_exists(**int** ancho, **int** alto, **int** tasarefresco) *-> (overload, solo modo moderno)*
+
+**int** mode_exists(**int** ancho, **int** alto, **int** bpp) *-> (solo en modo heredado)*
+
+**int** mode_exists(**int** ancho, **int** alto, **int** bpp, **int** tasarefresco) *-> (overload, solo en modo heredado)*
+
+bpp
+
+* (solo en modo heredado)
+* 8, 16 o 32
+
+frame_rate
+
+* mode_rate_default (0)
+* mode_rate_60 (60)
+* mode_rate_70 (70)
+* mode_rate_75 (75)
+* mode_rate_100 (100)
+* mode_rate_150 (150)
+* mode_rate_200 (200)
+* u otro frame_rate devuelto por struct video_rates.rate y soportado por la resolución de pantalla
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_bpp()](mode_get_bpp)
+
+**int** mode_get_bpp() *(solo en modo heredado)*
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_bufferbehaviour()](mode_get_bufferbehaviour)
+
+**int** mode_get_bufferbehaviour()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_filter()](mode_get_filter)
+
+**int** mode_get_filter(**int** tipodefiltro)
+
+tipodefiltro
+
+* filter_scaletype (0)
+* filter_scanlinetype (1)
+* filter_scanlinepercent (2)
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_height()](mode_get_height)
+
+**int** mode_get_height()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_rate()](mode_get_rate)
+
+**int** mode_get_rate()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_realheight()](mode_get_realheight)
+
+**int** mode_get_realheight()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_realwidth()](mode_get_realwidth)
+
+**int** mode_get_realwidth()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_renderer()](mode_get_renderer)
+
+**int** mode_get_renderer(**int** renderizador_tipo)
+
+renderizador_tipo
+
+* renderer_driver (0)
+* renderer_simd (1)
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_type()](mode_get_type)
+
+**int** mode_get_type()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_vsync()](mode_get_vsync)
+
+**int** mode_get_vsync()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_width()](mode_get_width)
+
+**int** mode_get_width()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_is_emulated()](mode_is_emulated)
+
+**int** mode_is_emulated()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_set()](mode_set)
+
+**int** mode_set(**int** ancho, **int** alto)
+
+**int** mode_set(**int** ancho, **int** alto, **int** flagsmode) *-> (overload 1)*
+
+**int** mode_set(**int** ancho, **int** alto, **int** flagsmode **int** tasarefresco) *-> (overload 2)*
+
+**int** mode_set(**int** ancho, **int** alto, **int** bpp, **int** flagsmode **int** escaladotipo, **int** scanlineflags) *-> (overload 5)*
+
+**int** mode_set(**int** ancho, **int** alto, **int** bpp, **int** flagsmode **int** tasarefresco, **int** escaladotipo, **int** scanlineflags) *-> (overload 6)*
+
+**int** mode_set(**int** modo) *(solo en modo heredado)*
+
+**int** mode_set(**int** ancho, **int** alto) *-> (overload 1, solo en modo heredado)*
+
+**int** mode_set(**int** ancho, **int** alto, **int** bpp) *-> (overload 2, solo en modo heredado)*
+
+**int** mode_set(**int** ancho, **int** alto, **int** bpp, **int** flagsmode) *-> (overload 3, solo en modo heredado)*
+
+**int** mode_set(**int** ancho, **int** alto, **int** bpp, **int** flagsmode **int** tasarefresco) *-> (overload 4, solo en modo heredado)*
+
+**int** mode_set(**int** ancho, **int** alto, **int** bpp, **int** flagsmode **int** escaladotipo, **int** scanlineflags) *-> (overload 5, solo en modo heredado)*
+
+**int** mode_set(**int** ancho, **int** alto, **int** bpp, **int** flagsmode **int** tasarefresco, **int** escaladotipo, **int** scanlineflags) *-> (overload 6, solo en modo heredado)*
+
+**int** set_mode(**int** modo) *-> (alias de mode_set(), solo en modo heredado)*
+
+modo
+
+(solo en modo heredado)
+
+* m320x200 (320200)
+* m320x240 (320240)
+* m320x400 (320400)
+* m360x240 (360240)
+* m360x360 (360360)
+* m376x282 (376282)
+* m400x300 (400300)
+* m512x384 (512384)
+* m640x400 (640400)
+* m640x480 (640480)
+* m800x600 (800600)
+* m848x480 (848480)
+* m960x600 (960600)
+* m1024x768 (1024768)
+* m1152x864 (1152864)
+* m1280x720 (1280720)
+* m1280x768 (1280768)
+* m1280x800 (1280800)
+* m1280x960 (1280960)
+* m1280x1024 (12801024)
+
+bpp
+
+(solo en modo heredado)
+
+* 8, 16 or 32
+
+flagsmode combinación de lo siguiente
+
+* mode_window (1)
+  * modo ventana
+* mode_fullscreen (2)
+  * modo pantalla completa
+* mode_donotcenterwindow (4)
+  * modo ventana no centrada
+* mode_centerwindow (8)
+  * modo ventana centrada
+* mode_donotcentermouse (16)
+  * modo no centrar ratón
+* mode_centermouse (32)
+  * modo centrar ratón
+* mode_donotfade (64)
+  * modo no fade (no desteñir)
+* mode_fade (128)
+  * modo fade (desteñir)
+* mode_buffercopy (1024)
+  * modo copiar al buffer
+* mode_bufferflip (2048)
+  * modo volcar desde el bufer
+* mode_donotwaitvsync (4096)
+  * modo no esperar a sincronización vertical
+* mode_waitvsync (8192)
+  * modo esperar a sincronización vertical
+
+tasarefresco
+
+* mode_rate_default (0)
+* mode_rate_60 (60)
+* mode_rate_70 (70)
+* mode_rate_75 (75)
+* mode_rate_100 (100)
+* mode_rate_150 (150)
+* mode_rate_200 (200)
+* u otro frame_rate devuelto por struct video_rates.rate y soportado por la resolución de pantalla
+
+escaladotipo
+
+* filter_scale_noscale (0)
+  * filtro sin escalado
+* filter_scale_nearest2x (1)
+  * filtro escalado cercano2x
+* filter_scale_scale2x (2)
+  * filtro escala2x
+
+scanlineflags combinación de lo siguiente
+
+* filter_scanline_noscanline (0)
+  * filtro sin líneas de escaneo
+* filter_scanline_1x (1)
+  * filtro líneas de escaneo 1x
+* filter_scanline_25percent (16)
+  * filtro líneas de escaneo 25\%
+* filter_scanline_50percent (32)
+  * filtro líneas de escaneo 50\%
+* filter_scanline_75percent (64)
+  * filtro líneas de escaneo 75\%
+* filter_scanline_100percent (128)
+  * filtro líneas de escaneo 100\%
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_set_filter()](mode_set_filter)
+
+**int** mode_set_filter(**int** escaladotipo)
+
+**int** mode_set_filter(**int** escaladotipo, scanlineflags) *-> (overload 1)*
+
+escaladotipo
+
+* filter_scale_noscale (0)
+  * filtro sin escalado
+* filter_scale_nearest2x (1)
+  * filtro escalado cercano2x
+* filter_scale_scale2x (2)
+  *filtro escala2x
+
+scanlineflags combinación de lo siguiente
+
+* filter_scanline_noscanline (0)
+  * filtro sin escalado
+* filter_scanline_1x (1)
+  * filtro escalado 1x
+* filter_scanline_25percent (16) *-> (trabaja solo en 16/32bits)*
+  * filtro líneas de escaneo 25\%
+* filter_scanline_50percent (32) *-> (trabaja solo en 16/32bits)*
+  * filtro líneas de escaneo 50\%
+* filter_scanline_75percent (64) *-> (trabaja solo en 16/32bits)*
+  * filtro líneas de escaneo 75\%
+* filter_scanline_100percent (128)
+  * filtro líneas de escaneo 100\%
