@@ -319,7 +319,7 @@ manejador_de_memoria
 
 **int** memory_clear(**void** \*objetivo, **uint** tamaño)
 
-### [memory_compare()](memory_compare)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_compare()](memory_compare)
 
 **int** memory_compare(**void** *objetivo, **void** \*origen, **uint** tamaño)
 
