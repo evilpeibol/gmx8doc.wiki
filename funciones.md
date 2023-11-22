@@ -2820,7 +2820,7 @@ escaladotipo
 * filter_scale_nearest2x (1)
   * filtro escalado cercano2x
 * filter_scale_scale2x (2)
-  *filtro escala2x
+  * filtro escala2x
 
 scanlineflags combinación de lo siguiente
 
