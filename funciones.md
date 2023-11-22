@@ -2828,11 +2828,14 @@ scanlineflags combinación de lo siguiente
   * filtro sin escalado
 * filter_scanline_1x (1)
   * filtro escalado 1x
-* filter_scanline_25percent (16) *-> (trabaja solo en 16/32bits)*
+* filter_scanline_25percent (16)
+  * *-> (trabaja solo en 16/32bits)*
   * filtro líneas de escaneo 25\%
-* filter_scanline_50percent (32) *-> (trabaja solo en 16/32bits)*
+* filter_scanline_50percent (32)
+  * *-> (trabaja solo en 16/32bits)*
   * filtro líneas de escaneo 50\%
-* filter_scanline_75percent (64) *-> (trabaja solo en 16/32bits)*
+* filter_scanline_75percent (64)
+  * *-> (trabaja solo en 16/32bits)*
   * filtro líneas de escaneo 75\%
 * filter_scanline_100percent (128)
   * filtro líneas de escaneo 100\%
