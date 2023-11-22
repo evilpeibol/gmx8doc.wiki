@@ -2097,3 +2097,324 @@ r g b
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [render_graphic()](render_graphic)
 
 **int** render_graphic(render_entity entity_graphic)
+
+## ![icono](imagenes/iconos/32/pal-flaticon.png) Funciones de espacio de color y paleta
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [get_rgb()](get_rgb)
+
+**int** get_rgb(**uint32** color, **int** \*r, **int** \*g, **int** \*b) *-> (nota: solo trabaja en 16/32bits)*
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [get_rgba()](get_rgba)
+
+**int** get_rgba(**uint32** color, **int** \*r, **int** \*g, **int** \*b, **int** \*alfa) *-> (nota: solo trabaja en 16/32bits)*
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_find_color()](palette_find_color)
+
+**int** palette_find_color/colour(**int** r, **int** g, **int** b) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
+
+**int** find_color/colour(**int** r, **int** g, **int** b) *-> (alias de palette_find_color/colour(), nota: solo trabaja en 8bits, solo en modo heredado)*
+
+r g b
+
+* 0 hasta 63
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_force()](palette_force)
+
+**int** palette_force(**string** nombre_archivo) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
+
+**int** force_pal(**string** nombre_archivo) *-> (alias de palette_force(), (nota: solo trabaja en 8bits, solo en modo heredado)*
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_load()](palette_load)
+
+**int** palette_load(**string** nombre_archivo) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
+
+**int** load_pal(**string** nombre_archivo) *-> (alias de load_pal(), (nota: solo trabaja en 8bits, solo en modo heredado)*
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_roll()](palette_roll)
+
+**int** palette_roll(**int** inicial_color, **int** ncolores, **int** incremento) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
+
+**int** roll_palette(**int** inicial_color, **int** ncolores, **int** incremento) *-> (alias de palette_roll(), nota: solo trabaja en 8bits, solo en modo heredado)*
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_save()](palette_save)
+
+**int** palette_save(**string** nombre_archivo) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_set_color()](palette_set_color)
+
+**int** palette_set_color/colour(**int** color, **int** r, **int** g, **int** b) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
+
+**int** set_color(**int** color, **int** r, **int** g, **int** b) *-> (alias de palette_set_color/colour(), nota: solo trabaja en 8bits, solo en modo heredado)*
+
+color
+
+* 0 hasta 255
+
+r g b
+
+* 0 hasta 63
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_set_colors()](palette_set_colors)
+
+**int** palette_set_colors/colours(**int** color, **int** colores, **int** \*paleta) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
+
+color
+
+* 0 hasta 255
+
+colors
+
+* 1 hasta 256
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [rgb()](rgb)
+
+**uint32**  rgb(**int** r, **int** g, **int** b) *-> (nota: solo trabaja en 16/32bits)*
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [rgba()](rgba)
+
+**uint32**  rgba(**int** r, **int** g, **int** b, **int** alfa) *-> (nota: solo trabaja en 16/32bits)*
+
+### ![icono](imagenes/iconos/16/pal-flaticon.png) [rgbx()](rgbx)
+
+**uint32**  rgbx(**int** r, **int** g, **int** b) *-> (con canal alfa = 255, nota: solo trabaja en 16/32bits)*
+
+## ![icono](imagenes/iconos/32/primitiva-flaticon.png) Funciones de primitivas gráficas
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_delete()](draw_delete)
+
+**int** draw_delete(**int** draw_id)
+
+**int** delete_draw(**int** draw_id) *-> (alias de draw_delete(), solo en modo heredado)*
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw()
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_exists()](draw_exists)
+
+**int** draw_exists(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_fix()](draw_fix)
+
+**int** draw_fix(**int** draw_id, **int** arreglo)
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw()
+
+arreglo
+
+* 0 = desarreglar el dibujo
+* 1 = arreglar el dibujo
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_alpha()](draw_get_alpha)
+
+**int** draw_get_alpha(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_box()](draw_get_box)
+
+**int** draw_get_box(**int** draw_id, **int** \*x0, **int** \*y0, **int** \*x1, **int** \*y1)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_color()](draw_get_color)
+
+**uint32**  draw_get_color(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_height()](draw_get_height)
+
+**int** draw_get_height(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_region()](draw_get_region)
+
+**int** draw_get_region(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_type()](draw_get_type)
+
+**int** draw_get_type(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_visible()](draw_get_visible)
+
+**int** draw_get_visible(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_width()](draw_get_width)
+
+**int** draw_get_width(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_x0()](draw_get_x0)
+
+**int** draw_get_x0(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_x1()](draw_get_x1)
+
+**int** draw_get_x1(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_y0()](draw_get_y0)
+
+**int** draw_get_y0(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_y1()](draw_get_y1)
+
+**int** draw_get_y1(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_z()](draw_get_z)
+
+**int** draw_get_z(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_is_fixed()](draw_is_fixed)
+
+**int** draw_is_fixed(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_is_locked()](draw_is_locked)
+
+**int** draw_is_locked(**int** draw_id)
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_lock()](draw_lock)
+
+**int** draw_lock(**int** draw_id)
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw()
+
+llame a esto antes de cualquier función draw_set_xxx()
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_move()](draw_move)
+
+**int** draw_move(**int** draw_id, **uint32** color, **int** alfa **int** x0, **int** y0, **int** x1, **int** y1)
+
+**int** move_draw(**int** draw_id, **uint32** color, **int** alfa **int** x0, **int** y0, **int** x1, **int** y1) *-> (alias de draw_move(), solo en modo heredado)*
+
+color
+
+* 0 hasta 255 en 8bits
+  * (solo en modo heredado)
+* 0 hasta 65536 or valor retornado por la función rgb function en 16bits
+  * (solo en modo heredado)
+* valor retornado por la función rgb o funciones rgba() en 32bits
+
+alfa
+
+* 0 hasta 15 en 8bits
+* 0 hasta 255 en 16/32bits
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_new()](draw_new)
+
+**int** draw_new(**int** tipo, **uint32** color, **int** alfa, **int** region **int** x0, **int** y0, **int** x1, **int** y1)
+
+**int** draw(**int** tipo, **uint32** color, **int** alfa, **int** region **int** x0, **int** y0, **int** x1, **int** y1) *-> (alias de draw_new(), solo en modo heredado)*
+
+tipo
+
+* 1 = linea
+* 2 = rectángulo
+* 3 = rectágulo relleno
+* 4 = elipse
+* 5 = elipse rellena
+
+color
+
+* 0 hasta 255 en 8bits
+  * (solo en modo heredado)
+* 0 hasta 65535 en 16bits or values returned by rgb function
+  * (solo en modo heredado)
+* 0 hasta 16777215 en 32bits or values returned by rgb function
+
+alfa
+
+* 0 hasta 15 en 8bits
+* 0 hasta 255 en 16/32bits
+
+region
+
+* 0 hasta 65536
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_alpha()](draw_set_alpha)
+
+**int** draw_set_alpha(**int** draw_id, **int** alfa)
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw()
+
+alfa
+
+* 0 hasta 15  en 8 bits
+* 0 hasta 255 en 16/32 bits
+
+**int** draw_set_color(**int** draw_id, **uint32** color)
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw()
+
+color
+
+* 0 hasta 255 en 8bits
+  * (solo en modo heredado)
+* 0 hasta 65535 en 16bits or values returned by rgb function
+  * (solo en modo heredado)
+* 0 hasta 16777215 en 32bits or values returned by rgb function
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_target()](draw_set_target)
+
+**int** draw_set_target(**int** draw_id, **int** archivo_destino, **int** gráfico_destino)
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw()
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_region()](draw_set_region)
+
+**int** draw_set_region(**int** draw_id, **int** region)
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw()
+
+region
+
+* 0 hasta 65536
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_visible()](draw_set_visible)
+
+**int** draw_set_visible(**int** draw_id, **int** visible)
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw()
+
+visible
+
+* 0 = no visible
+* 1 = visible
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_z()](draw_set_z)
+
+**int** draw_set_z(**int** draw_id, **int** z)
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw()
+
+z
+
+* **int** 32 rango
+
+### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_unlock()](draw_unlock)
+
+**int** draw_unlock(**int** draw_id)
+
+draw_id
+
+* all_drawing (-1)
+* o valor retornado por la función draw_new/draw()
+
+llama a esto si no quieres bloquear
