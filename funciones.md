@@ -327,7 +327,7 @@ manejador_de_memoria
 
 **int** memory_copy(**void** *destino, **void** \*origen, **uint** tamaño)
 
-### [memory_copyto()](memory_copyto)
+### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_copyto()](memory_copyto)
 
 **int** memory_copyto(**void** \*destino, **void** \*origen, **int** carácter, **uint** tamaño)
 
