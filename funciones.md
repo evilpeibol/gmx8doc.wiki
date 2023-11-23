@@ -64,6 +64,8 @@ Los datos están dispuestos por su valor numérico y su explicación.
 
 ### ![icono](imagenes/iconos/16/algoritmo-flaticon.png) [qsort()](qsort)
 
+Ordena o desordena una estructura de datos
+
 **int** qsort(**int** nombre_estructura, **int** nombre_campo, **int** modo)
 
 modo
@@ -96,6 +98,8 @@ Los datos están dispuestos por su nombre y su valor numérico equivalente.
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [db_open()](db_open)
 
+Abre o crea una base de datos
+
 **int** db_open(**string** db_nombre, **int** db_administrador, **int** modo)
 
 db_administrador
@@ -105,10 +109,15 @@ db_administrador
 modo
 
 * db_create (1)
+  * crear
 * db_readonly (2)
+  * solo lectura 
 * db_readwrite (3)
+  * lectura y escritura
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [db_query()](db_query)
+
+Consulta la existencia de una cadena de texto en la base de datos
 
 **int** db_query(**int** db_id, **string** consulta, **int** evaluación)
 
@@ -125,6 +134,8 @@ evaluación
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [db_close()](db_close)
 
+Cierra una o varias bases de datos abiertas
+
 **int** db_close(**int** db_id)
 
 db_id
@@ -137,6 +148,8 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_new()](dbtable_new)
 
+Crea una nueva tabla en una base de datos abierta
+
 **int** dbtable_new(**int** db_id, **string** nombre_tabla)
 
 db_id
@@ -144,6 +157,8 @@ db_id
 * valor retornado por la función db_open()
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_add_field()](dbtable_add_field)
+
+Añade un nuevo campo a una tabla  existente
 
 **int** dbtable_add_field(**int** db_id, **string** nombre_tabla, **string** nombre_campo, **string** campo_tipo, **string** valor_por_defecto, **int** no_nulo)
 
@@ -159,6 +174,8 @@ no_nulo
   * debe ser nulo
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_insert_record()](dbtable_insert_record)
+
+Añade un nuevo registro en una tabla de una base de datos abierta
 
 **int** dbtable_insert_record(**int** db_id, **string** nombre_tabla, **string** campos, **string** valores_de_campos)
 
@@ -180,6 +197,8 @@ valores_de_campos
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_delete_record()](dbtable_delete_record)
 
+Borra un registro de una tabla en una base de datos abierta
+
 **int** dbtable_delete_record(**int** db_id, **string** nombre_tabla, **uint32** regsitro)
 
 db_id
@@ -193,6 +212,8 @@ registro
 * (1) hasta el valor retornado por la función dbtable_get_numrecords()
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_get_numrecords()](dbtable_get_numrecords)
+
+Retorna el número de registros existentes en una tabla de una base de datos abierta
 
 **int** dbtable_get_numrecords(**int** db_id, **string** nombre_tabla)
 
@@ -210,6 +231,8 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_import()](dbtable_import)
 
+Importar una tabla a una base de datos abierta
+
 **int** dbtable_import(**int** db_id, **string** nombre_tabla, **string** nombre_archivo, **string** símbolo_separador)
 
 db_id
@@ -218,6 +241,8 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_export()](dbtable_export)
 
+Exporta una tabla de una base de datos abierta
+
 **int** dbtable_export(**int** db_id, **string** nombre_tabla, **string** nombre_campo, **string** símbolo_separador)
 
 db_id
@@ -225,6 +250,8 @@ db_id
 * valor retornado por la función db_open()
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_delete()](dbtable_delete)
+
+Elimina una tabla de una base de datos abierta
 
 **int** dbtable_delete(**int** db_id, **string** nombre_tabla)
 
@@ -236,6 +263,8 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbquery_evaluate()](db_query_evaluate)
 
+Evalua el estado de una consulta realizada.
+
 **int** dbquery_evaluate(**int** consulta_id)
 
 consulta_id
@@ -245,6 +274,8 @@ db_id
 * valor retornado por la función db_query() o la función dbtable_get_query()
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbquery_get_numfields()](dbquery_get_numfields)
+
+Retorna el número de campos de una tabla en una base de datos abierta
 
 **int** dbquery_get_numfields(**int** consulta_id)
 
@@ -266,13 +297,13 @@ columna
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbquery_get_value()](dbquery_get_value)
 
-**int** dbquery_get_value(**int** consulta_id, **int** columna, **int32***valor)
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **int32** \*valor)
 
-**int** dbquery_get_value(**int** consulta_id, **int** columna, **int64***valor) _-> (overload 1)_
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **int64** \*valor) _-> (overload 1)_
 
-**int** dbquery_get_value(**int** consulta_id, **int** columna, **real64** *valor) _-> (overload 2)_
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **real64** \*valor) _-> (overload 2)_
 
-**int** dbquery_get_value(**int** consulta_id, **int** columna, **string** *valor) _-> (overload 3)_
+**int** dbquery_get_value(**int** consulta_id, **int** columna, **string** \*valor) _-> (overload 3)_
 
 consulta_id
 
@@ -299,7 +330,7 @@ Lista de funciones para el manejo de la memoria dinámica.
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [free()](free)
 
-**int** free(**void** *manejador_de_memoria)
+**int** free(**void** \*manejador_de_memoria)
 
 manejador_de_memoria
 
