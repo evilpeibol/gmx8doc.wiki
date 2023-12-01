@@ -111,7 +111,7 @@ modo
 * db_create (1)
   * crear
 * db_readonly (2)
-  * solo lectura 
+  * solo lectura
 * db_readwrite (3)
   * lectura y escritura
 
@@ -2870,3 +2870,169 @@ scanlineflags combinación de lo siguiente
   * filtro líneas de escaneo 75\%
 * filter_scanline_100percent (128)
   * filtro líneas de escaneo 100\%
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_set_renderer()](mode_set_renderer)
+
+Define el modo de renderizado.
+
+**int** mode_set_renderer(**int** renderer_driver)
+**int** mode_set_renderer(**int** renderer_driver, **int** renderer_simd) *-> (overload 1)*
+
+renderer_driver
+
+* renderer_driver_autodetect (-1)
+* renderer_driver_software (1)
+  * (solo en modo heredado)
+* renderer_driver_simd (2)
+  * (solo en modo heredado)
+* renderer_driver_opengl (1)
+  * (solo modo moderno)
+* renderer_driver_opengl_with_simd (2)
+  * (solo modo moderno)
+
+renderer_simd
+
+* renderer_simd_autodetect (-1)
+* renderer_simd_none (0)
+* renderer_simd_mmx (1)
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [virtualresolution_get_aspectratio()](virtualresolution_get_aspectratio)
+
+Resolución virtual, retorna la relación de aspecto.
+
+**int** virtualresolution_get_aspectratio()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [virtualresolution_get_height()](virtualresolution_get_height)
+
+Resolución virtual, retorna la altura.
+
+**int** virtualresolution_get_height()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [virtualresolution_get_ratioheight()](virtualresolution_get_ratioheight)
+
+Resolución virtual, retorna la relación de aspecto de la altura.
+
+**int** virtualresolution_get_ratioheight()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [virtualresolution_get_ratiowidth()](virtualresolution_get_ratiowidth)
+
+Resolución virtual, retorna la relación de aspecto de la anchura.
+
+**int** virtualresolution_get_ratiowidth()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [virtualresolution_get_width()](virtualresolution_get_width)
+
+Resolución virtual, retorna la anchura.
+
+**int** virtualresolution_get_width()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [virtualresolution_get_xoffset()](virtualresolution_get_xoffset)
+
+**int** virtualresolution_get_xoffset()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [virtualresolution_get_yoffset()](virtualresolution_get_yoffset)
+
+**int** virtualresolution_get_yoffset()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [virtualresolution_is_emulated()](virtualresolution_is_emulated)
+
+**int** virtualresolution_is_emulated()
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [virtualresolution_set()](virtualresolution_set)
+
+Define una resolución de pantalla de manera virtual.
+
+**int** virtualresolution_set(**int** virtual_ancho, **int** virtual_alto,
+**int** correction_relacionaspecto, **int** modoactivo)
+
+correction_relacionaspecto
+
+* 0 = relación de aspecto desactivada
+* 1 = relación de aspecto activada
+
+modoactivo
+
+* 0 = establezca la resolución virtual en la siguiente llamada mode_set()
+* 1 = establezca la resolución virtual inmediatamente (usando el mode_set() anterior)
+
+### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [set_fps()](set_fps)
+
+Establece la cantidad de fps (frames por segundo).
+
+**int** set_fps(**int** nfps, **int** saltos)
+
+nfps
+
+* max_fps (0)
+* min_fps (1)
+* default_fps (24)
+* o 0 hasta 1000
+
+saltos
+
+* no_jump (0)
+  * (sin saltos)
+* min_jump (1)
+  * (con saltos al mínimo)
+* max_jump (100)
+  * (con saltos al máximo)
+* o 0 hasta 100
+
+## ![icono](imagenes/iconos/32/imagen-flaticon.png) Comportamiento de la carga de imágenes
+
+### ![icono](imagenes/iconos/16/imagen-flaticon.png) [graphicloader_get_behaviour()](graphicloader_get_behaviour)
+
+Retorna el comportamiento del gestor de carga de archivos.
+
+**int** graphicloader_get_behaviour() (solo modo moderno)
+
+### ![icono](imagenes/iconos/16/imagen-flaticon.png) [graphicloader_set_behaviour()](graphicloader_set_behaviour)
+
+Establece el comportamiento del gestor de carga de archivos.
+
+**int** graphicloader_set_behaviour(**int** tipo_comportamiento) (solo modo moderno)
+
+tipo_comportamiento
+
+* graphicloading_for_hardwareusage (1)
+  * para uso por hardware
+* graphicloading_for_softwareusage (2)
+  * para uso por software
+
+## ![icono](imagenes/iconos/32/informacion-flaticon.png) Información de la librería gráfica
+
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_drawsfixed()](graphiclib_get_drawsfixed)
+
+Retorna las primitivas gráficas fijadas.
+
+**int** graphiclib_get_drawsfixed()
+
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_drawslocked()](graphiclib_get_drawslocked)
+
+Retorna las primitivas gráficas bloqueadas.
+
+**int** graphiclib_get_drawslocked()
+
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_drawspainted()](graphiclib_get_drawspainted)
+
+Retorna las primitivas gráficas pintadas.
+
+**int** graphiclib_get_drawspainted()
+
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_fpgsloaded()](graphiclib_get_fpgsloaded)
+
+Retorna los archivos fpg cargados.
+
+**int** graphiclib_get_fpgsloaded()
+
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_mapsloaded()](graphiclib_get_mapsloaded)
+
+Retorna los archivos map cargados.
+
+**int** graphiclib_get_mapsloaded()
+
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_regionsdefined()](graphiclib_get_regionsdefined)
+
+Retorna las regiones definidas
+
+**int** graphiclib_get_regionsdefined()

@@ -19,10 +19,10 @@ Una sentencia es una orden a ejecutar por el ordenador dentro de un programa.
 | **Sentencias de ruptura**      |                     |
 |                                | [break](break)      |
 |                                | [continue](continue)|
-|                                | [return](return)   |
+|                                | [return](return)    |
 | **Sentencias especiales**      |                     |
 |                                | [frame](frame)      |
-|                                | [clone](clone)     |
+|                                | [clone](clone)      |
 |                                | [debug](debug)      |
 | **Sentencias de llamada**      |                     |
 |                                | [Llamada a un proceso](llamada_a_un_proceso) |
