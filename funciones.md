@@ -629,9 +629,9 @@ Abre el directorio dado.
 
 ### ![icono](imagenes/iconos/16/disk-flaticon.png) [getdrive()](getdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
 
-**int** getdrive()
+Obtiene cuál es la unidad de disco que esta siendo utilizada actualmente (puede ser pendrive, ...). Solo trabaja en windows.
 
-Abre la unidad de disco dada (puede ser pendrive, ...).
+**int** getdrive()
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [getcwd()](getcwd)
 
