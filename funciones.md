@@ -3362,7 +3362,7 @@ Muestra el ratón
 
 **int** mouseos_show()
 
-## ![icono](imagenes/iconos/32/gamepad-flaticon.png) Gestión de joystic (gamepad)
+## ![icono](imagenes/iconos/32/gamepad-flaticon.png) Gestión de joystic (o gamepad)
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_axis_exists()](joy_axis_exists)
 
