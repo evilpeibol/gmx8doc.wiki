@@ -2824,7 +2824,7 @@ region
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [advance()](advance)
 
-Avanza una distancia hacia un proceso dado.
+Avanza una distancia hacia un proceso dado o hacia el ángulo actual en el que se encuentre el proceso actual que llama a esta función.
 
 **int** advance(**int** distancia)
 
@@ -3335,39 +3335,39 @@ tipo_comportamiento
 * graphicloading_for_softwareusage (2)
   * para uso por software
 
-## ![icono](imagenes/iconos/32/informacion-flaticon.png) Información de la librería gráfica
+## ![icono](imagenes/iconos/32/informacion-flaticon.png) ![icono](imagenes/iconos/16/2d-flaticon.png) Información de la librería gráfica
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_drawsfixed()](graphiclib_get_drawsfixed)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/primitiva-flaticon.png) [graphiclib_get_drawsfixed()](graphiclib_get_drawsfixed)
 
 Retorna las primitivas gráficas fijadas.
 
 **int** graphiclib_get_drawsfixed()
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_drawslocked()](graphiclib_get_drawslocked)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/primitiva-flaticon.png) [graphiclib_get_drawslocked()](graphiclib_get_drawslocked)
 
 Retorna las primitivas gráficas bloqueadas.
 
 **int** graphiclib_get_drawslocked()
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_drawspainted()](graphiclib_get_drawspainted)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/primitiva-flaticon.png) [graphiclib_get_drawspainted()](graphiclib_get_drawspainted)
 
 Retorna las primitivas gráficas pintadas.
 
 **int** graphiclib_get_drawspainted()
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_fpgsloaded()](graphiclib_get_fpgsloaded)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/fpg_editor.png) [graphiclib_get_fpgsloaded()](graphiclib_get_fpgsloaded)
 
 Retorna los archivos fpg cargados.
 
 **int** graphiclib_get_fpgsloaded()
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_mapsloaded()](graphiclib_get_mapsloaded)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/map_editor.png) [graphiclib_get_mapsloaded()](graphiclib_get_mapsloaded)
 
 Retorna los archivos map cargados.
 
 **int** graphiclib_get_mapsloaded()
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_regionsdefined()](graphiclib_get_regionsdefined)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/region-flaticon.png) [graphiclib_get_regionsdefined()](graphiclib_get_regionsdefined)
 
 Retorna las regiones definidas.
 
@@ -3788,15 +3788,15 @@ ejes
 * joy_axis_u (4)
 * joy_axis_v (5)
 
-## ![icono](imagenes/iconos/32/informacion-flaticon.png) Información de la librería de entrada
+## ![icono](imagenes/iconos/32/informacion-flaticon.png) ![icono](imagenes/iconos/16/input-flaticon.png) Información de la librería de entrada
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) [inputlib_get_mouseavailable()](inputlib_get_mouseavailable)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/raton-flaticon.png) [inputlib_get_mouseavailable()](inputlib_get_mouseavailable)
 
 Obtiene si hay un ratón disponible.
 
 **int** inputlib_get_mouseavailable()
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) [inputlib_get_joysconnected()](inputlib_get_joysconnected)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/gamepad-flaticon.png) [inputlib_get_joysconnected()](inputlib_get_joysconnected)
 
 Obtiene cuántos mandos o joysticks están conectados.
 
