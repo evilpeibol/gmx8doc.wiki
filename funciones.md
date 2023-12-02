@@ -3057,6 +3057,8 @@ Retorna las regiones definidas
 
 ## ![icono](imagenes/iconos/32/input-flaticon.png) Constantes de entrada
 
+## ![icono](imagenes/iconos/32/teclado-flaticon.png) Constantes de teclado
+
 * _esc (1)
 * _f1 (59)
 * _f2 (60)
@@ -3168,8 +3170,14 @@ Retorna las regiones definidas
 * _r_meta (220)
 * _alt_x (1000)
 * _command_q (1001)
+
+## ![icono](imagenes/iconos/32/raton-flaticon.png) Constantes de ratón
+
 * mouse_status_off (0)
 * mouse_status_on (1)
+
+## ![icono](imagenes/iconos/32/gamepad-flaticon.png) Constantes de joystic (gamepad)
+
 * joy_button1 (0)
 * joy_button2 (1)
 * joy_button3 (2)
@@ -3247,7 +3255,7 @@ valores
 * joy_status_on  (1)
 * joy_status_forced (2)
 
-### ![icono](imagenes/iconos/16/input-flaticon.png) struct mouse
+### ![icono](imagenes/iconos/16/raton-flaticon.png) struct mouse
 
 * render_entity render
 * **int**  left  (= 0)
@@ -3263,7 +3271,7 @@ valores
   
 end
 
-### ![icono](imagenes/iconos/16/input-flaticon.png) struct joy[8]
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) struct joy[8]
 
 * **int** left (= 0)
 * **int** right (= 0)
@@ -3305,3 +3313,160 @@ end
 end
 
 ## ![icono](imagenes/iconos/32/input-flaticon.png) Funciones de entrada (input)
+
+## ![icono](imagenes/iconos/32/teclado-flaticon.png) Gestión del teclado
+
+## ![icono](imagenes/iconos/32/teclado-flaticon.png) Funciones del gestor de teclado
+
+### ![icono](imagenes/iconos/16/teclado-flaticon.png) [key_disable_shortcut()](key_disable_shortcut)
+
+Atajo de desactivación de teclas
+
+**int** key_disable_shortcut(**int** atajo)
+
+### ![icono](imagenes/iconos/16/teclado-flaticon.png) [key_enable_shortcut()](key_enable_shortcut)
+
+Atajo de activación de teclas
+
+**int** key_enable_shortcut(**int** atajo)
+
+### ![icono](imagenes/iconos/16/teclado-flaticon.png) [keydown()](keydown)
+
+Pulsación de tecla
+
+**int** keydown(**int** códigotecla)
+
+**int** key(**int** códigotecla) *(alias de keydown()) (solo en modo heredado)*
+
+códigotecla
+
+* usar una de las constantes de entrada de teclado
+
+## ![icono](imagenes/iconos/32/raton-flaticon.png) Gestión del ratón a través del sistema operativo
+
+### ![icono](imagenes/iconos/16/raton-flaticon.png) [mouseos_hide()](mouseos_hide)
+
+Esconde el ratón
+
+**int** mouseos_hide()
+
+### ![icono](imagenes/iconos/16/raton-flaticon.png) [mouseos_is_visible()](mouseos_is_visible)
+
+Comprueba el ratón está visible
+
+**int** mouseos_is_visible()
+
+### ![icono](imagenes/iconos/16/raton-flaticon.png) [mouseos_show()](mouseos_show)
+
+Muestra el ratón
+
+**int** mouseos_show()
+
+## ![icono](imagenes/iconos/32/gamepad-flaticon.png) Gestión de joystic (gamepad)
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_axis_exists()](joy_axis_exists)
+
+Comprueba si un eje existe
+
+**int** joy_axis_exists(**int** joy, **int** eje)
+
+eje
+
+* joy_axis_x (0)
+* joy_axis_y (1)
+* joy_axis_z (2)
+* joy_axis_r (3)
+* joy_axis_u (4)
+* joy_axis_v (5)
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_button()](joy_get_button)
+
+Retorna si se ha pulsado un botón concreto
+
+**int** joy_get_button(**int** botón)
+
+**int** joy_get_button(**int** joy, **int** botón) *-> (overload 1)*
+
+**int** get_joy_button(**int** botón) *-> (alias de joy_get_button())*
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_forcefeedback()](joy_get_forcefeedback)
+
+Obtiene alimentación forzada. Usado para la vibración del mando (si la tiene)
+
+**int** joy_get_forcefeedback(**int** joy)
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_hat()](joy_get_hat)
+
+Retorna si se ha pulsado una dirección de las palancas del mando
+
+**int** joy_get_hat(**int** joy, **int** hat)
+
+hat
+
+* joy_hat1 (0)
+* joy_hat2 (1)
+* joy_hat3 (2)
+* joy_hat4 (3)
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_model()](joy_get_model)
+
+Obtiene el modelo de mando o joystic
+
+**string**  joy_get_model(**int** joy)
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_name()](joy_get_name)
+
+Obstiene el nombre del mando o joystick
+
+**string**  joy_get_name(**int** joy)
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_numaxes()](joy_get_numaxes)
+
+Obtiene el número de ejes del mando o joystick
+
+**int** joy_get_numaxes(**int** joy)
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_numbuttons()](joy_get_numbuttons)
+
+Obtiene el número de botones del mando o joystick
+
+**int** joy_get_numbuttons(**int** joy)
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_numhats()](joy_get_numhats)
+
+Obtiene el número de palancas del mando o joystick
+
+**int** joy_get_numhats(**int** joy)
+
+### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_position()](joy_get_position)
+
+Obtiene la posición del eje del mando o joystick
+
+**int** joy_get_position(**int** eje)
+
+**int** joy_get_position(**int** joy, **int** eje) *-> (overload 1)*
+
+**int** get_joy_position(**int** eje) *-> (alias de joy_get_position())*
+
+ejes
+
+* joy_axis_x (0)
+* joy_axis_y (1)
+* joy_axis_z (2)
+* joy_axis_r (3)
+* joy_axis_u (4)
+* joy_axis_v (5)
+
+## ![icono](imagenes/iconos/32/informacion-flaticon.png) Información de la librería de entrada
+
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) [inputlib_get_mouseavailable()](inputlib_get_mouseavailable)
+
+Obtiene si hay un ratón disponible
+
+**int** inputlib_get_mouseavailable()
+
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) [inputlib_get_joysconnected()](inputlib_get_joysconnected)
+
+Obtiene cuántos mandos o joysticks están conectados
+
+**int** inputlib_get_joysconnected()
