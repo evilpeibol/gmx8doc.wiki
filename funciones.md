@@ -1026,7 +1026,7 @@ Inicia una animación fli.
   * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_hardlight (32)
   * solo trabaja en 16/32bits, solo modo moderno -por ahora
-* fx_blend_linearlight (33)
+* fx_blend_línearlight (33)
   * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_vividlight (34)
   * solo trabaja en 16/32bits, solo modo moderno -por ahora
@@ -2602,7 +2602,7 @@ Crea una nueva primitiva gráfica en una región dada.
 
 tipo
 
-* 1 = linea
+* 1 = línea
 * 2 = rectángulo
 * 3 = rectágulo relleno
 * 4 = elipse
