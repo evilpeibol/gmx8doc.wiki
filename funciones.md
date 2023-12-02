@@ -681,7 +681,7 @@ letra_unidad
 
 ## ![icono](imagenes/iconos/32/disk-flaticon.png) Funciones de información de disco
 
-### ![icono](imagenes/iconos/16/disk-flaticon.png) [disk_free()](disk_free)
+### ![icono](imagenes/iconos/16/disk-flaticon.png) [disk_free()](disk_free) ![Icono](imagenes/iconos/16/windows-flaticon.png)
 
 Obtiene la cantidad de espacio libre en una unidad de disco dada. Puede ser un disco duro, un pendrive, ...
 
@@ -697,7 +697,7 @@ letra_unidad
   * c
 * ...
 
-### ![icono](imagenes/iconos/16/disk-flaticon.png) [disk_size()](disk_size)
+### ![icono](imagenes/iconos/16/disk-flaticon.png) [disk_size()](disk_size) ![Icono](imagenes/iconos/16/windows-flaticon.png)
 
 Obtiene el tamaño total de una unidad de disco dada. Puede ser un disco duro, un pendrive, ...
 
@@ -1326,6 +1326,8 @@ Crea un nuevo archivo map dentro de un archivo fpg dado.
 **int** fpg_new()
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_new_map()](fpg_new_map)
+
+Crea un nuevo map indicado dentro un archivo fpg dado.
 
 **int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto)
 
