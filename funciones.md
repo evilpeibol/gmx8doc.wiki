@@ -1291,7 +1291,7 @@ Crea un nuevo archivo map dentro de un archivo fpg dado.
 
 **int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **uint32** color) **-> (overload 1)**
 
-**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **uint32** color, **int** canalalfa) **-> (overload 2)**
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **uint32** color, **int** transparencia) **-> (overload 2)**
 
 **int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **int** cpoint0_x, **int** cpoint0_y, **uint32** color) **-> (overload 3)**
 
@@ -1305,10 +1305,10 @@ cpoint0_x y cpoint0_y
 
 * 0 hasta ancho/alto - 1
 
-canalalfa
+transparencia
 
-* 0 = map sin canal alfa
-* 1 = map con canal alfa
+* 0 = map sin transparencia
+* 1 = map con transparencia
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_save()](fpg_save)
 
@@ -1482,11 +1482,11 @@ Crea una nueva imagen.
 
 **int** map_new(**int** w, **int** h, **uint32** color) *-> (overload 1)*
 
-**int** map_new(**int** w, **int** h, **uint32** color, **int** canalalfa) *-> (overload 2)*
+**int** map_new(**int** w, **int** h, **uint32** color, **int** transparencia) *-> (overload 2)*
 
 **int** map_new(**int** w, **int** h, **int** cpoint0_x, **int** cpoint0_y, **uint32** color) *-> (overload 3)*
 
-**int** map_new(**int** w, **int** h, **int** cpoint0_x, **int** cpoint0_y, **uint32** color, **int** canalalfa) *-> (overload 4)*
+**int** map_new(**int** w, **int** h, **int** cpoint0_x, **int** cpoint0_y, **uint32** color, **int** transparencia) *-> (overload 4)*
 
 **int** new_map(**int** w, **int** h, **int** cpoint0_x, **int** cpoint0_y, **uint32** color) *-> (alias de map_new, solo modo heredado)*
 
@@ -1500,10 +1500,10 @@ cpoint0_x y cpoint0_y
 * 0 hasta width/height - 1
   * (0 hasta ancho/alto - 1)
 
-canalalfa
+transparencia
 
-* 0 = map sin canal alfa
-* 1 = map con canal alfa
+* 0 = map sin transparencia
+* 1 = map con transparencia
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_save()](map_save)
 
@@ -1596,11 +1596,11 @@ region
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_point()](ground_put_point)
 
-**int** ground_put_point(**int** x, **int** y, **uint32** color, **int** alfa) *(solo modo moderno)*
+**int** ground_put_point(**int** x, **int** y, **uint32** color, **int** transparencia) *(solo modo moderno)*
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_circle()](ground_put_circle)
 
-**int** ground_put_circle(**int** x, **int** y, **int** radio, **uint32** color, **int** alfa, **int** relleno)
+**int** ground_put_circle(**int** x, **int** y, **int** radio, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -1610,7 +1610,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1623,7 +1623,7 @@ relleno
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_csellipse()](ground_put_csellipse)
 
-**int** ground_put_csellipse(**int** x, **int** y, **int** radio_x, **int** radio_y, **uint32** color, **int** alfa, **int** relleno)
+**int** ground_put_csellipse(**int** x, **int** y, **int** radio_x, **int** radio_y, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -1633,7 +1633,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1646,7 +1646,7 @@ relleno
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_csrect()](ground_put_csrect)
 
-**int** ground_put_csrect(**int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
+**int** ground_put_csrect(**int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -1656,7 +1656,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1669,7 +1669,7 @@ relleno
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_ellipse()](ground_put_ellipse)
 
-**int** ground_put_ellipse(**int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
+**int** ground_put_ellipse(**int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -1679,7 +1679,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1692,7 +1692,7 @@ relleno
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_line()](ground_put_line)
 
-**int** ground_put_line(**int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa)
+**int** ground_put_line(**int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** transparencia)
 
 color
 
@@ -1702,7 +1702,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1712,7 +1712,7 @@ alfa
 
 **int** ground_put_pixel(**int** x, **int** y, **uint32** color) *(solo modo heredado)*
 
-**int** ground_put_pixel(**int** x, **int** y, **uint32** color, **int** alfa, **int** sincambiar_canalalfa) *-> (overload 1, solo modo heredado)*
+**int** ground_put_pixel(**int** x, **int** y, **uint32** color, **int** transparencia, **int** sincambiar_transparencia) *-> (overload 1, solo modo heredado)*
 
 **int** put_pixel(**int** x, **int** y, **int** color) *-> (alias de ground_put_pixel, solo modo heredado)*
 
@@ -1724,7 +1724,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1732,7 +1732,7 @@ alfa
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_rect()](ground_put_rect)
 
-**int** ground_put_rect(**int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
+**int** ground_put_rect(**int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -1742,7 +1742,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1755,7 +1755,7 @@ relleno
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [ground_put_srect()](ground_put_srect)
 
-**int** ground_put_srect(**int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
+**int** ground_put_srect(**int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -1765,7 +1765,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1829,11 +1829,11 @@ ancho y alto
 
 **int** map_clear(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** w, **int** h, **uint32** color) *-> (overload 2)*
 
-**int** map_clear(**int** fpg_id, **int** gráfico, **uint32** color, **bool** sincambiar_canalalfa) *-> (overload 3)*
+**int** map_clear(**int** fpg_id, **int** gráfico, **uint32** color, **bool** sincambiar_transparencia) *-> (overload 3)*
 
-**int** map_clear(**int** fpg_id, **int** gráfico, **int** region, **uint32** color, **bool** sincambiar_canalalfa) *-> (overload 4)*
+**int** map_clear(**int** fpg_id, **int** gráfico, **int** region, **uint32** color, **bool** sincambiar_transparencia) *-> (overload 4)*
 
-**int** map_clear(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** w, **int** h, **uint32** color, **bool** sincambiar_canalalfa) *-> (overload 5)*
+**int** map_clear(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** w, **int** h, **uint32** color, **bool** sincambiar_transparencia) *-> (overload 5)*
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_convert_palette()](map_convert_palette)
 
@@ -1909,7 +1909,7 @@ Obtiene el color rbg que hay en la posición X e Y de una imagen dada.
 
 Obtiene el color rbga que hay en la posición X e Y de una imagen dada.
 
-**int** map_get_rgba(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** \*r, **int** \*g, **int** \*b, **int** \*alfa)
+**int** map_get_rgba(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** \*r, **int** \*g, **int** \*b, **int** \*transparencia)
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_xcenter()](map_get_xcenter)
 
@@ -1945,7 +1945,7 @@ Dibuja una imágen dentro de otra imágen dada en la posición X e Y que se indi
 
 Dibuja un circulo en una imagen dada.
 
-**int** map_put_circle(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** radio, **uint32** color, **int** alfa, **int** relleno)
+**int** map_put_circle(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** radio, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -1960,7 +1960,7 @@ relleno
 * 0 = no rellenar el círculo
 * 1 = rellenar el círculo
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1970,7 +1970,7 @@ alfa
 
 Dibuja una elipse en una imágen dada.
 
-**int** map_put_csellipse(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** radio_x, **int** radio_y, **uint32** color, **int** alfa, **int** relleno)
+**int** map_put_csellipse(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** radio_x, **int** radio_y, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -1985,7 +1985,7 @@ relleno
 * 0 = no rellenar el círculo
 * 1 = rellenar el círculo
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -1995,7 +1995,7 @@ alfa
 
 Dibuja un rectángulo en una imágen dada.
 
-**int** map_put_csrect(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
+**int** map_put_csrect(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -2010,7 +2010,7 @@ relleno
 * 0 = no rellenar el rectángulo
 * 1 = rellenar el rectángulo
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -2020,7 +2020,7 @@ alfa
 
 Dibuja una elipse en una imágen dada.
 
-**int** map_put_ellipse(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
+**int** map_put_ellipse(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -2035,7 +2035,7 @@ relleno
 * 0 = no rellenar el círculo
 * 1 = rellenar el círculo
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -2045,7 +2045,7 @@ alfa
 
 Dibuja una línea recta en una imagen dada.
 
-**int** map_put_line(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa)
+**int** map_put_line(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** transparencia)
 
 color
 
@@ -2055,7 +2055,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -2067,7 +2067,7 @@ Dibuja un pixel en una imágen dada.
 
 **int** map_put_pixel(**int** fpg_id, **int** gráfico, **int** x, **int** y, **uint32** color)
 
-**int** map_put_pixel(**int** fpg_id, **int** gráfico, **int** x, **int** y, **uint32** color, **int** alfa, **int** sincambiar_canalalfa) *-> (overload 1)*
+**int** map_put_pixel(**int** fpg_id, **int** gráfico, **int** x, **int** y, **uint32** color, **int** transparencia, **int** sincambiar_transparencia) *-> (overload 1)*
 
 color
 
@@ -2077,7 +2077,7 @@ color
   * *(solo modo heredado)*
 * valor retornado por la función rgb() o rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -2087,7 +2087,7 @@ alfa
 
 Dibuja un rectángulo en una imágen dada
 
-**int** map_put_rect(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
+**int** map_put_rect(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -2102,7 +2102,7 @@ relleno
 * 0 = no rellenar el rectángulo
 * 1 = rellenar el rectángulo
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits (solo modo heredado)
 * 0 hasta 255 en 16/32bits
@@ -2111,7 +2111,7 @@ alfa
 
 Dibuja un rectángulo en una imagen dada.
 
-**int** map_put_srect(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
+**int** map_put_srect(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** transparencia, **int** relleno)
 
 color
 
@@ -2126,7 +2126,7 @@ relleno
 * 0 = no rellenar el rectángulo
 * 1 = rellenar el rectángulo
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
   * *(solo modo heredado)*
@@ -2311,7 +2311,7 @@ r g b
 
 Encuentra si existe un color rgba en una paleta dada.
 
-**int** get_rgba(**uint32** color, **int** \*r, **int** \*g, **int** \*b, **int** \*alfa) *-> (nota: solo trabaja en 16/32bits)*
+**int** get_rgba(**uint32** color, **int** \*r, **int** \*g, **int** \*b, **int** \*transparencia) *-> (nota: solo trabaja en 16/32bits)*
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_find_color()](palette_find_color)
 
@@ -2389,11 +2389,11 @@ colores
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [rgba()](rgba)
 
-**uint32**  rgba(**int** r, **int** g, **int** b, **int** alfa) *-> (nota: solo trabaja en 16/32bits)*
+**uint32**  rgba(**int** r, **int** g, **int** b, **int** transparencia) *-> (nota: solo trabaja en 16/32bits)*
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [rgbx()](rgbx)
 
-**uint32**  rgbx(**int** r, **int** g, **int** b) *-> (con canal alfa = 255, nota: solo trabaja en 16/32bits)*
+**uint32**  rgbx(**int** r, **int** g, **int** b) *-> (con transparencia = 255, nota: solo trabaja en 16/32bits)*
 
 ## ![icono](imagenes/iconos/32/primitiva-flaticon.png) Funciones de primitivas gráficas
 
@@ -2533,9 +2533,9 @@ llame a esto antes de cualquier función draw_set_xxx()
 
 Mueve o modifica los valores una primitiva gráfica dada existente.
 
-**int** draw_move(**int** draw_id, **uint32** color, **int** alfa **int** x0, **int** y0, **int** x1, **int** y1)
+**int** draw_move(**int** draw_id, **uint32** color, **int** transparencia **int** x0, **int** y0, **int** x1, **int** y1)
 
-**int** move_draw(**int** draw_id, **uint32** color, **int** alfa **int** x0, **int** y0, **int** x1, **int** y1) *-> (alias de draw_move(), solo en modo heredado)*
+**int** move_draw(**int** draw_id, **uint32** color, **int** transparencia **int** x0, **int** y0, **int** x1, **int** y1) *-> (alias de draw_move(), solo en modo heredado)*
 
 color
 
@@ -2545,7 +2545,7 @@ color
   * (solo en modo heredado)
 * valor retornado por la función rgb o funciones rgba() en 32bits
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
 * 0 hasta 255 en 16/32bits
@@ -2554,9 +2554,9 @@ alfa
 
 Crea una nueva primitiva gráfica en una región dada.
 
-**int** draw_new(**int** tipo, **uint32** color, **int** alfa, **int** region **int** x0, **int** y0, **int** x1, **int** y1)
+**int** draw_new(**int** tipo, **uint32** color, **int** transparencia, **int** region **int** x0, **int** y0, **int** x1, **int** y1)
 
-**int** draw(**int** tipo, **uint32** color, **int** alfa, **int** region **int** x0, **int** y0, **int** x1, **int** y1) *-> (alias de draw_new(), solo en modo heredado)*
+**int** draw(**int** tipo, **uint32** color, **int** transparencia, **int** region **int** x0, **int** y0, **int** x1, **int** y1) *-> (alias de draw_new(), solo en modo heredado)*
 
 tipo
 
@@ -2574,7 +2574,7 @@ color
   * (solo en modo heredado)
 * 0 hasta 16777215 en 32bits or values returned by rgb function
 
-alfa
+transparencia
 
 * 0 hasta 15 en 8bits
 * 0 hasta 255 en 16/32bits
@@ -2587,14 +2587,14 @@ region
 
 Define el valor de transparencia de una primitiva gráfica dada.
 
-**int** draw_set_alpha(**int** draw_id, **int** alfa)
+**int** draw_set_alpha(**int** draw_id, **int** transparencia)
 
 draw_id
 
 * all_drawing (-1)
 * o valor retornado por la función draw()
 
-alfa
+transparencia
 
 * 0 hasta 15  en 8 bits
 * 0 hasta 255 en 16/32 bits
@@ -3329,7 +3329,7 @@ Retorna los archivos map cargados.
 
 ### ![icono](imagenes/iconos/16/informacion-flaticon.png) [graphiclib_get_regionsdefined()](graphiclib_get_regionsdefined)
 
-Retorna las regiones definidas
+Retorna las regiones definidas.
 
 **int** graphiclib_get_regionsdefined()
 
@@ -3611,19 +3611,19 @@ end
 
 ### ![icono](imagenes/iconos/16/teclado-flaticon.png) [key_disable_shortcut()](key_disable_shortcut)
 
-Atajo de desactivación de teclas
+Atajo de desactivación de teclas.
 
 **int** key_disable_shortcut(**int** atajo)
 
 ### ![icono](imagenes/iconos/16/teclado-flaticon.png) [key_enable_shortcut()](key_enable_shortcut)
 
-Atajo de activación de teclas
+Atajo de activación de teclas.
 
 **int** key_enable_shortcut(**int** atajo)
 
 ### ![icono](imagenes/iconos/16/teclado-flaticon.png) [keydown()](keydown)
 
-Pulsación de tecla
+Pulsación de tecla.
 
 **int** keydown(**int** códigotecla)
 
@@ -3637,19 +3637,19 @@ códigotecla
 
 ### ![icono](imagenes/iconos/16/raton-flaticon.png) [mouseos_hide()](mouseos_hide)
 
-Esconde el ratón
+Esconde el ratón.
 
 **int** mouseos_hide()
 
 ### ![icono](imagenes/iconos/16/raton-flaticon.png) [mouseos_is_visible()](mouseos_is_visible)
 
-Comprueba el ratón está visible
+Comprueba el ratón está visible.
 
 **int** mouseos_is_visible()
 
 ### ![icono](imagenes/iconos/16/raton-flaticon.png) [mouseos_show()](mouseos_show)
 
-Muestra el ratón
+Muestra el ratón.
 
 **int** mouseos_show()
 
@@ -3657,7 +3657,7 @@ Muestra el ratón
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_axis_exists()](joy_axis_exists)
 
-Comprueba si un eje existe
+Comprueba si un eje existe.
 
 **int** joy_axis_exists(**int** joy, **int** eje)
 
@@ -3672,7 +3672,7 @@ eje
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_button()](joy_get_button)
 
-Retorna si se ha pulsado un botón concreto
+Retorna si se ha pulsado un botón concreto.
 
 **int** joy_get_button(**int** botón)
 
@@ -3682,13 +3682,13 @@ Retorna si se ha pulsado un botón concreto
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_forcefeedback()](joy_get_forcefeedback)
 
-Obtiene alimentación forzada. Usado para la vibración del mando (si la tiene)
+Obtiene alimentación forzada. Usado para la vibración del mando (si la tiene).
 
 **int** joy_get_forcefeedback(**int** joy)
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_hat()](joy_get_hat)
 
-Retorna si se ha pulsado una dirección de las palancas del mando
+Retorna si se ha pulsado una dirección de las palancas del mando.
 
 **int** joy_get_hat(**int** joy, **int** hat)
 
@@ -3701,37 +3701,37 @@ hat
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_model()](joy_get_model)
 
-Obtiene el modelo de mando o joystick
+Obtiene el modelo de mando o joystick.
 
 **string**  joy_get_model(**int** joy)
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_name()](joy_get_name)
 
-Obstiene el nombre del mando o joystick
+Obstiene el nombre del mando o joystick.
 
 **string**  joy_get_name(**int** joy)
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_numaxes()](joy_get_numaxes)
 
-Obtiene el número de ejes del mando o joystick
+Obtiene el número de ejes del mando o joystick.
 
 **int** joy_get_numaxes(**int** joy)
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_numbuttons()](joy_get_numbuttons)
 
-Obtiene el número de botones del mando o joystick
+Obtiene el número de botones del mando o joystick.
 
 **int** joy_get_numbuttons(**int** joy)
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_numhats()](joy_get_numhats)
 
-Obtiene el número de palancas del mando o joystick
+Obtiene el número de palancas del mando o joystick.
 
 **int** joy_get_numhats(**int** joy)
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_position()](joy_get_position)
 
-Obtiene la posición del eje del mando o joystick
+Obtiene la posición del eje del mando o joystick.
 
 **int** joy_get_position(**int** eje)
 
@@ -3752,12 +3752,12 @@ ejes
 
 ### ![icono](imagenes/iconos/16/informacion-flaticon.png) [inputlib_get_mouseavailable()](inputlib_get_mouseavailable)
 
-Obtiene si hay un ratón disponible
+Obtiene si hay un ratón disponible.
 
 **int** inputlib_get_mouseavailable()
 
 ### ![icono](imagenes/iconos/16/informacion-flaticon.png) [inputlib_get_joysconnected()](inputlib_get_joysconnected)
 
-Obtiene cuántos mandos o joysticks están conectados
+Obtiene cuántos mandos o joysticks están conectados.
 
 **int** inputlib_get_joysconnected()
