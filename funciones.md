@@ -3683,7 +3683,7 @@ Esconde el ratón.
 
 ### ![icono](imagenes/iconos/16/raton-flaticon.png) [mouseos_is_visible()](mouseos_is_visible)
 
-Comprueba el ratón está visible.
+Comprueba si el ratón está visible.
 
 **int** mouseos_is_visible()
 
@@ -3747,7 +3747,7 @@ Obtiene el modelo de mando o joystick.
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_name()](joy_get_name)
 
-Obstiene el nombre del mando o joystick.
+Obtiene el nombre del mando o joystick.
 
 **string**  joy_get_name(**int** joy)
 
