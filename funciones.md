@@ -2824,7 +2824,7 @@ region
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [advance()](advance)
 
-Avanza una distancia hacia un proceso dado o hacia el ángulo actual en el que se encuentre el proceso actual que llama a esta función.
+Avanza el proceso en su ángulo (el que indique la variable local angle) tantos puntos como indique la expresión (distancia) pasada como parámetro.
 
 **int** advance(**int** distancia)
 
