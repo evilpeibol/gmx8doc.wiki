@@ -3176,7 +3176,7 @@ Retorna las regiones definidas
 * mouse_status_off (0)
 * mouse_status_on (1)
 
-## ![icono](imagenes/iconos/32/gamepad-flaticon.png) Constantes de joystic (gamepad)
+## ![icono](imagenes/iconos/32/gamepad-flaticon.png) Constantes de joystick (o gamepad)
 
 * joy_button1 (0)
 * joy_button2 (1)
@@ -3362,7 +3362,7 @@ Muestra el ratón
 
 **int** mouseos_show()
 
-## ![icono](imagenes/iconos/32/gamepad-flaticon.png) Gestión de joystic (o gamepad)
+## ![icono](imagenes/iconos/32/gamepad-flaticon.png) Gestión de joystick (o gamepad)
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_axis_exists()](joy_axis_exists)
 
@@ -3410,7 +3410,7 @@ hat
 
 ### ![icono](imagenes/iconos/16/gamepad-flaticon.png) [joy_get_model()](joy_get_model)
 
-Obtiene el modelo de mando o joystic
+Obtiene el modelo de mando o joystick
 
 **string**  joy_get_model(**int** joy)
 
