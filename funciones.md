@@ -605,17 +605,25 @@ modo
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [mkdir()](mkdir)
 
+Crea una nueva carpeta.
+
 **int** mkdir(**string** nombre)
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [remove()](remove)
+
+Elimina un archivo dado.
 
 **int** remove(**string** nombre)
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [rmdir()](rmdir)
 
+Elimina una carpeta dada.
+
 **int** rmdir(**string** nombre)
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [setdrive()](setdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
+
+Define la unidad de disco actual de trabajo. Puede ser un disco duro, un pendrive, ...
 
 **int** setdrive(**int** letra_unidad)
 
@@ -633,6 +641,8 @@ letra_unidad
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [disk_free()](disk_free)
 
+Obtiene la cantidad de espacio libre en una unidad de disco dada. Puede ser un disco duro, un pendrive, ...
+
 **int** disk_free(**int** letra_unidad) (solo trabaja en windows)
 
 letra_unidad
@@ -644,6 +654,10 @@ letra_unidad
 * (3)
   * c
 * ...
+
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [disk_size()](disk_size)
+
+Obtiene el tamaño total de una unidad de disco dada. Puede ser un disco duro, un pendrive, ...
 
 **int** disk_size(**int** letra_unidad) (solo trabaja en windows)
 
@@ -661,11 +675,15 @@ letra_unidad
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_compress()](file_compress)
 
+Comprime el archivo dado.
+
 **int** file_compress(**string** nombre_archivo)
 
 **int** compress_file(**string** nombre_archivo) -> (alias de file_compress)
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_decode()](file_decode)
+
+Decodifica el archivo dado.
 
 **int** file_decode(**string** nombre_archivo, **string** clave)
 
@@ -673,15 +691,21 @@ letra_unidad
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_encode()](file_encode)
 
+Codifica el archivo dado.
+
 **int** file_encode(**string** nombre_archivo, **string** clave)
 
 **int** encode_file(**string** nombre_archivo, **string** clave) *-> (alias de file_encode)*
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_exists()](file_exists)
 
+Comprueba si un archivo dado existe o no.
+
 **int** file_exists(**string** nombre_archivo)
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_uncompress()](file_uncompress)
+
+Descomprime el archivo dado.
 
 **int** file_uncompress(**string** nombre_archivo)
 
@@ -690,6 +714,8 @@ letra_unidad
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de información de archivos y directorios
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [get_dirinfo](get_dirinfo)
+
+Obtiene información de una carpeta dada. Se debe indicar qué información quiere obtener en los atributos: si está oculta (_hidden), si de sistema (_system), ...
 
 **int** get_dirinfo(**string** mascara_directorio, **int** atributos)
 
@@ -710,6 +736,8 @@ atributos
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [get_fileinfo()](get_fileinfo)
 
+Obtiene información de un archivo dado.
+
 **int** get_fileinfo(**string** nombre_archivo)
 
 Llame a esta función para actualizar la estructura dirinfo
@@ -718,11 +746,15 @@ Llame a esta función para actualizar la estructura dirinfo
 
 ### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_end()](fli_end)
 
+Termina la animación fli.
+
 **int** fli_end() *(solo modo heredado)*
 
 **int** end_fli() *-> (alias de fli_end, solo modo heredado)*
 
 ### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_frame()](fli_frame)
+
+Establece número de frame actual de la animación fli.
 
 **int** fli_frame() (solo modo heredado)
 
@@ -730,11 +762,15 @@ Llame a esta función para actualizar la estructura dirinfo
 
 ### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_reset()](fli_frame)
 
+Reinicia una animación fli.
+
 **int** fli_reset() *(solo modo heredado)*
 
 **int** reset_fli() *-> (alias de fli_reset, solo modo heredado)*
 
 ### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_start()](fli_start)
+
+Inicia una animación fli.
 
 **int** fli_start(**string** nombre_archivo, **int** x, **int** y) *(solo modo heredado)*
 
@@ -1182,21 +1218,31 @@ comportamiento
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_add_map()](fpg_add_map)
 
+Copia un archivo map origen de un archivo fpg origen en un archivo map destino de un archivo fpg destino.
+
 **int** fpg_add_map(**int** fpg_id_destino, **int** graph_destino, **int** fpg_id_origen, **int** graph_origen)
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_clone()](fpg_clone)
+
+Clona un archivo fpg dado que está cargado en la memoria.
 
 **int** fpg_clone(**int** fpg_id)
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_exists()](fpg_exists)
 
+Comprueba si existe o no en la memoria un archivo fpg dado.
+
 **int** fpg_exists(**int** fpg_id)
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_get_memoryusage()](fpg_get_memoryusage)
 
+Obtiene la cantidad de memoria que ocupa un archivo fpg dado.
+
 **int** fpg_get_memoryusage(**int** fpg_id)
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_get_nummaps()](fpg_get_nummaps)
+
+Obtiene el número de archivos map existentes dentro de un archivo fpg dado.
 
 **int** fpg_get_nummaps(**int** fpg_id)
 
@@ -1205,13 +1251,19 @@ para obtener solo el número de fpg maps cargados con load_fpg use la expresión
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_is_empty()](fpg_is_empty)
 
+Comprueba si un archivo fpg dado está vacío o no.
+
 **int** ![fpg](imagenes/iconos/16/fpg_editor.png) fpg_is_empty(**int** fpg_id)
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_is_full()](fpg_is_full)
 
+Comprueba si un archivo fpg dado está completo o no (si se puede añadir o no más información o ha llegado a su límite)
+
 **int** fpg_is_full(**int** fpg_id)
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_load()](fpg_load)
+
+Carga en memoria un archivo fpg dado.
 
 **int** fpg_load(**string** nombre_archivo)
 
@@ -1221,11 +1273,15 @@ para obtener solo el número de fpg maps cargados con load_fpg use la expresión
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_load_map()](fpg_load_map)
 
+Añade un archivo map dado a un archivo fpg dado.
+
 **int** fpg_load_map(**string** nombre_archivo, **int** fpg_id, **int** gráfico)
 
 **int** fpg_load_map(**string** nombre_archivo, **string** contraseña, **int** fpg_id, **int** gráfico) **-> (overload 1)**
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_new()](fpg_new)
+
+Crea un nuevo archivo map dentro de un archivo fpg dado.
 
 **int** fpg_new()
 
@@ -1256,6 +1312,8 @@ canalalfa
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_save()](fpg_save)
 
+Guarda un archivo fpg dado.
+
 **int** fpg_save(**int** fpg_id, **string** nombre_archivo)
 
 **int** fpg_save(**int** fpg_id, **string** nombre_archivo, **int** compresión, **string** contraseña) **-> (overload 1)**
@@ -1266,6 +1324,8 @@ compresión
 * 1 = salvar con compresión
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_unload()](fpg_unload)
+
+Libera de la memoria un archivo fpg dado.
 
 **int** fpg_unload(**int** fpg_id)
 
@@ -1278,6 +1338,8 @@ fpg_id
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_unload_map()](fpg_unload_map)
 
+Libera de la memoria un archivo map dado existente dentro de un fpg dado.
+
 **int** fpg_unload_map(**int** fpg_id, **int** gráfico)
 
 ## ![icono](imagenes/iconos/32/imagen-flaticon.png) Funciones para el manejo de imágenes
@@ -1286,10 +1348,14 @@ MAP ![icono](imagenes/iconos/16/imagen-flaticon.png) / BMP ![icono](imagenes/ico
 
 ### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [image_load()](image_load)
 
+Carga en la memoria un archivo de imagen dado.
+
 **int** image_load(**string** nombre_archivo)
 **int** image_load(**string** nombre_archivo, **string** contraseña) *-> (overload 1)*
 
 ### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [image_save()](image_save)
+
+Guarda una imagen dada como un archivo.
 
 **int** image_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo, **int** formato_imagen)
 
@@ -1313,6 +1379,8 @@ compresión
 
 ### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [image_unload()](image_unload)
 
+Descarga de la memoria una imágen dada.
+
 **int** image_unload(**int** imagen_id)
 
 imagen_id
@@ -1323,6 +1391,8 @@ imagen_id
 ## ![icono](imagenes/iconos/32/map_editor.png) Funciones para el manejo de archivos map (y pcx)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [graphic_info()](graphic_info)
+
+Obtiene información de la imágen dada. Se puede obtener el ancho, el alto, el centro horizontal, el centro vertical, el número de puntos de control y el valor de transparencia.
 
 **int** graphic_info(**int** fpg_id, **int** gráfico, **int** info) *-> (nuevos parámetros info)*
 
@@ -1338,6 +1408,8 @@ info
 
 ### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [load_pcx()](load_pcx)
 
+Carga en memoria un archivo pcx dado.
+
 **int** load_pcx(**string** nombre_archivo) *(solo modo heredado)*
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_clone()](map_clone)
@@ -1346,37 +1418,55 @@ info
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_exists()](map_exists)
 
+Obtiene si un gráfico dado existe o no.
+
 **int** map_exists(**int** fpg_id, **int** gráfico)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_get_desc()](map_get_desc)
+
+Obtiene la descripción que tiene una imagen dentro del archivo fpg que la contiene.
 
 **string**  map_get_desc(**int** fpg_id, **int** gráfico)
 
 ### [map_get_height()](map_get_height)
 
+Obtiene la altura en pixels que tiene una imagen dada.
+
 **int** map_get_height(**int** fpg_id, **int** gráfico)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_get_memoryusage()](map_get_memoryusage)
+
+Obtiene la cantidad de memoria que usa la imagen dada.
 
 **int** map_get_memoryusage(**int** fpg_id, **int** gráfico)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_get_name()](map_get_name)
 
+Obtiene el nombre que tiene una imagen dentro del archivo fpg que la contiene.
+
 **string**  map_get_name(**int** fpg_id, **int** gráfico)
 
 ### [map_get_numcpoints()](map_get_numcpoints)
+
+Obtiene el número de puntos de control que tiene una imagen dentro del archivo fpg que la contiene.
 
 **int** map_get_numcpoints(**int** fpg_id, **int** gráfico)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_get_width()](map_get_width)
 
+Obtiene la altura en pixels de una imagen dada.
+
 **int** map_get_width(**int** fpg_id, **int** gráfico)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_has_alphachannel()](map_has_alphachannel)
 
+Obtiene si una imagen tiene transparencia o no.
+
 **int** map_has_alphachannel(**int** fpg_id, **int** gráfico)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_load()](map_load)
+
+Carga un nuevo archivo map
 
 **int** map_load(**string** nombre_archivo)
 
@@ -1385,6 +1475,8 @@ info
 **int** load_map(**string** nombre_archivo) -> (alias de map_load, solo modo heredado)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_new()](map_new)
+
+Crea una nueva imagen.
 
 **int** map_new(**int** w, **int** h)
 
@@ -1415,6 +1507,8 @@ canalalfa
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_save()](map_save)
 
+Guarda una imágen como archivo de imágen.
+
 **int** map_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo)
 
 **int** map_save(**int** fpg_id, **int** gráfico, **string** nombre_archivo, **int** compresión, **string** contraseña) *-> (overload 1)*
@@ -1428,13 +1522,19 @@ compresión
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_set_desc()](map_set_desc)
 
+Define la descripción que tiene una imagen dentro del archivo fpg que la contiene.
+
 **int** map_set_desc(**int** fpg_id, **int** gráfico, **string** desc)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_set_name()](map_set_name)
 
+Define el nombre que tiene una imagen dentro del archivo fpg que la contiene.
+
 **int** map_set_name(**int** fpg_id, **int** gráfico, **string** nombre)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_unload()](map_unload)
+
+Libera de la memoria un archivo map
 
 **int** map_unload(**int** map_id)
 
@@ -1447,9 +1547,13 @@ map_id
 
 ### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [save_pcx()](save_pcx)
 
+Guarda un archivo pcx.
+
 **int** save_pcx(**int** fpg_id, **int** gráfico, **string** nombre_archivo) *(solo modo heredado)*
 
 ### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [unload_pcx()](unload_pcx)
+
+Libera de la memoria un archivo pcx.
 
 **int** unload_pcx(**int** pcx_id)
 
@@ -1707,6 +1811,8 @@ region
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_block_copy()](map_block_copy)
 
+Copia la porción de una imagen dada como origen, en la posición X e Y elegida, en otra imagen dada como destino.
+
 **int** map_block_copy(**int** fpg_id, **int** gráfico_destino, **int** destino_x, **int** destino_y, **int** gráfico_origen, **int** origen_x, **int** origen_y, **int** ancho, **int** alto)
 
 **int** map_block_copy(**int** fpg_id_destino, **int** gráfico_destino, **int** destino_x, **int** destino_y, **int** fpg_id_origen, **int** gráfico_origen, **int** origen_x, **int** origen_y, **int** ancho, **int** alto) *-> (overload 1)*
@@ -1731,11 +1837,15 @@ ancho y alto
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_convert_palette()](map_convert_palette)
 
+Convierte una paleta de color existente dentro del gráfico dado a otra paleta de color.
+
 **int** map_convert_palette(**int** fpg_id, **int** gráfico, **int** \*paleta_datos) *-> (nota: solo trabaja en 8bits, solo modo heredado)*
 
 **int** convert_palette(**int** fpg_id, **int** gráfico, **int** \*paleta_datos) *-> (alias de map_convert_palette, nota: solo trabaja en 8bits, solo modo heredado)
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_cpoint_exists()](map_cpoint_exists)
+
+Comprueba la existencia o no de un punto de control dado en una imagen dada.
 
 **int** map_cpoint_exists(**int** fpg_id, **int** gráfico, **int** cpoint)
 
@@ -1745,6 +1855,8 @@ cpoint
 * o map_get_numcpoints(fpg, graph, point) - 1
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_delete_cpoint()](map_delete_cpoint)
+
+Elimina el punto de control dado en una imagen dada.
 
 **int** map_delete_cpoint(**int** fpg_id, **int** gráfico, **int** cpoint)
 
@@ -1758,6 +1870,8 @@ cpoint
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_cpoint()](map_get_cpoint)
 
+Obtiene las posiciones X e Y del punto de control dado de una imagen dada.
+
 **int** map_get_cpoint(**int** fpg_id, **int** gráfico_id, **int** num, **int** \*x, **int** \*y)
 
 **int** get_point(**int** fpg_id, **int** gráfico_id, **int** num, **int** \*x, **int** \*y) *-> (alias de map_get_cpoint)*
@@ -1768,9 +1882,13 @@ num
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_pixel()](map_get_pixel)
 
+Obtiene el color del pixel situado en X e Y en la imágen indicada.
+
 **int** map_get_pixel(**int** fpg_id, **int** gráfico, **int** x, **int** y)
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_realcpoint()](map_get_realcpoint)
+
+Obtiene el punto de control que se está usando actualmente en un proceso.
 
 **int** map_get_realcpoint(**int** num, **int** \*x, **int** \*y)
 **int** map_get_realcpoint(**int** process_id, **int** num, **int** \*x, **int** \*y)
@@ -1783,21 +1901,31 @@ num
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_rgb()](map_get_rgb)
 
+Obtiene el color rbg que hay en la posición X e Y de una imagen dada.
+
 **int** map_get_rgb(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** \*r, **int** \*g, **int** \*b)
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_rgba()](map_get_rgba)
+
+Obtiene el color rbga que hay en la posición X e Y de una imagen dada.
 
 **int** map_get_rgba(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** \*r, **int** \*g, **int** \*b, **int** \*alfa)
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_xcenter()](map_get_xcenter)
 
+Obtiene el centro orizontal de una imagen dada.
+
 **int** map_get_xcenter(**int** fpg_id, **int** gráfico)
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_get_ycenter()](map_get_ycenter)
 
+Obtiene el centro vertical de una imagen dada.
+
 **int** map_get_ycenter(**int** fpg_id, **int** gráfico)
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_new_cpoint()](map_new_cpoint)
+
+Crea un nuevo punto de control en una imagen dada.
 
 **int** map_new_cpoint(**int** fpg_id, **int** gráfico, **int** cpoint, **int** x, **int** y)
 
@@ -1807,11 +1935,15 @@ cpoint
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put()](map_put)
 
+Dibuja una imágen dentro de otra imágen dada en la posición X e Y que se indique.
+
 **int** map_put(**int** fpg_id, **int** gráfico_destino, **int** gráfico_origen, **int** x, **int** y)
 
 **int** map_put(**int** fpg_id_destino, **int** gráfico_destino, **int** fpg_id_origen, **int** gráfico_origen, **int** x, **int** y) *-> (overload)*
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_circle()](map_put_circle)
+
+Dibuja un circulo en una imagen dada.
 
 **int** map_put_circle(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** radio, **uint32** color, **int** alfa, **int** relleno)
 
@@ -1836,6 +1968,8 @@ alfa
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_csellipse()](map_put_csellipse)
 
+Dibuja una elipse en una imágen dada.
+
 **int** map_put_csellipse(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** radio_x, **int** radio_y, **uint32** color, **int** alfa, **int** relleno)
 
 color
@@ -1858,6 +1992,8 @@ alfa
 * 0 hasta 255 en 16/32bits
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_csrect()](map_put_csrect)
+
+Dibuja un rectángulo en una imágen dada.
 
 **int** map_put_csrect(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
 
@@ -1882,6 +2018,8 @@ alfa
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_ellipse()](map_put_ellipse)
 
+Dibuja una elipse en una imágen dada.
+
 **int** map_put_ellipse(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
 
 color
@@ -1905,6 +2043,8 @@ alfa
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_line()](map_put_line)
 
+Dibuja una línea recta en una imagen dada.
+
 **int** map_put_line(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa)
 
 color
@@ -1922,6 +2062,8 @@ alfa
 * 0 hasta 255 en 16/32bits
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_pixel()](map_put_pixel)
+
+Dibuja un pixel en una imágen dada.
 
 **int** map_put_pixel(**int** fpg_id, **int** gráfico, **int** x, **int** y, **uint32** color)
 
@@ -1942,6 +2084,8 @@ alfa
 * 0 hasta 255 en 16/32bits
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_rect()](map_put_rect)
+
+Dibuja un rectángulo en una imágen dada
 
 **int** map_put_rect(**int** fpg_id, **int** gráfico, **int** x0, **int** y0, **int** x1, **int** y1, **uint32** color, **int** alfa, **int** relleno)
 
@@ -1964,6 +2108,8 @@ alfa
 * 0 hasta 255 en 16/32bits
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_put_srect()](map_put_srect)
+
+Dibuja un rectángulo en una imagen dada.
 
 **int** map_put_srect(**int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto, **uint32** color, **int** alfa, **int** relleno)
 
@@ -1992,6 +2138,8 @@ alfa
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_set_color()](map_set_color)
 
+Intercambia el color de una imagen dada por otro color. Todos los pixeles que tengan ese color serán sustituidos por el color nuevo.
+
 **int** map_set_color/colour(**int** fpg_id, **int** gráfico, **uint32** viejo_color, **uint32** nuevo_color)
 
 viejo_color
@@ -2012,6 +2160,8 @@ nuevo_color
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_set_cpoint()](map_set_cpoint)
 
+Define un punto de control de una imagen dada.
+
 **int** map_set_cpoint(**int** fpg_id, **int** gráfico, **int** cpoint, **int** x, **int** y)
 
 cpoint
@@ -2019,6 +2169,8 @@ cpoint
 * 0 hasta 999
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_xput()](map_xput)
+
+Pinta sobre una imagen dada otra imagen existente o partes de esa imagen, pudiendo emplear efectos gráficos.
 
 **int** map_xput(**int** fpg_id, **int** gráfico_destino, **int** gráfico_origen, **int** x, **int** y, **int** ángulo, **int** tamaño, **int** flags) *(solo modo heredado)*
 
@@ -2049,10 +2201,14 @@ flags
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_clear()](screen_clear)
 
+Borra lo que se ha pintado en el fondo de la pantalla.
+
 **int** screen_clear()
 **int** clear_screen() -> (alias de screen_clear, solo modo heredado)
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_copy()](screen_copy)
+
+Copia una porción de lo que se muestra en una región de la pantalla dada a un archivo dado.
 
 **int** screen_copy(**int** region, **int** fpg_id, **int** gráfico, **int** x, **int** y, **int** ancho, **int** alto)
 
@@ -2061,6 +2217,8 @@ region
 * 0 hasta 65536
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_fade()](screen_fade)
+
+Hace una transición de devanecimiento de pantalla.
 
 **int** screen_fade(**int** %r, **int** %g, **int** %b, **int** velocidad)
 
@@ -2076,9 +2234,15 @@ velocidad
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_fade_in()](screen_fade_in)
 
+Hace una transición de desvanecimiento de pantalla.
+
 **int** screen_fade_in()
 
 **int** fade_on() *-> (alias de screen_fade_in, solo modo heredado)*
+
+### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_fade_out()](screen_fade_out)
+
+Hace una transición de aclarar el desvanecimiento de pantalla.
 
 **int** screen_fade_out()
 
@@ -2086,15 +2250,21 @@ velocidad
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_get()](screen_get)
 
+Obtiene en qué pantalla está un gráfico dado.
+
 **int** screen_get(**int** fpg_id, **int** gráfico)
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_get_color()](screen_get_color)
+
+Obtiene el color de fondo de la pantalla, definido previamente con la función [screen_set_color()](screen_set_color) o su valor por defecto ya definido por el sistema.
 
 **int** screen_get_color/colour() *(solo modo heredado)*
 
 **int** screen_get_color/colour(**int** \*r, **int** \*g, **int** \*b) *-> (overload 1, solo modo heredado)*
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_get_pixel()](screen_get_pixel)
+
+Obtiene el color del pixel de las imágenes que hayan sido previamente pintadas en el fondo de la pantalla. No todas las imagenes que se muestran en la pantalla han sido pintadas en el fondo, tan solo [put_screen()](put_screen) y otras funciones se destinan a tal fin.
 
 **int** screen_get_pixel(**int** x, **int** y) *(solo modo heredado)*
 
@@ -2107,6 +2277,8 @@ velocidad
 **int** load_screen(**string** nombre_archivo) *-> (alias de screen_load, solo modo heredado)*
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [screen_set_color()](screen_set_color)
+
+Define un color de fondo para la pantalla.
 
 **int** screen_set_color/colour(**uint32** color)
 
@@ -2137,9 +2309,13 @@ r g b
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [get_rgba()](get_rgba)
 
+Encuentra si existe un color rgba en una paleta dada.
+
 **int** get_rgba(**uint32** color, **int** \*r, **int** \*g, **int** \*b, **int** \*alfa) *-> (nota: solo trabaja en 16/32bits)*
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_find_color()](palette_find_color)
+
+Encuentra si existe un color rbg concreto en una paleta dada.
 
 **int** palette_find_color/colour(**int** r, **int** g, **int** b) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
 
@@ -2157,11 +2333,15 @@ r g b
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_load()](palette_load)
 
+Carga un archivo de paleta.
+
 **int** palette_load(**string** nombre_archivo) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
 
 **int** load_pal(**string** nombre_archivo) *-> (alias de load_pal(), (nota: solo trabaja en 8bits, solo en modo heredado)*
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_roll()](palette_roll)
+
+Hace rotación de colores en una paleta dada.
 
 **int** palette_roll(**int** inicial_color, **int** ncolores, **int** incremento) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
 
@@ -2169,9 +2349,13 @@ r g b
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_save()](palette_save)
 
+Guarda una paleta como archivo.
+
 **int** palette_save(**string** nombre_archivo) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_set_color()](palette_set_color)
+
+Define el color (posición en la paleta) de una paleta dada.
 
 **int** palette_set_color/colour(**int** color, **int** r, **int** g, **int** b) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
 
@@ -2187,13 +2371,15 @@ r g b
 
 ### ![icono](imagenes/iconos/16/pal-flaticon.png) [palette_set_colors()](palette_set_colors)
 
+Define los colores de una paleta dada.
+
 **int** palette_set_colors/colours(**int** color, **int** colores, **int** \*paleta) *-> (nota: solo trabaja en 8bits, solo en modo heredado)*
 
-color
+color (posición en la paleta)
 
 * 0 hasta 255
 
-colors
+colores
 
 * 1 hasta 256
 
@@ -2213,6 +2399,8 @@ colors
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_delete()](draw_delete)
 
+Elimina una primitiva gráfica dada (o todas).
+
 **int** draw_delete(**int** draw_id)
 
 **int** delete_draw(**int** draw_id) *-> (alias de draw_delete(), solo en modo heredado)*
@@ -2223,6 +2411,8 @@ draw_id
 * o valor retornado por la función draw()
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_exists()](draw_exists)
+
+Comprueba si existe o no una primitiva gráfica dada.
 
 **int** draw_exists(**int** draw_id)
 
@@ -2242,6 +2432,8 @@ arreglo
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_alpha()](draw_get_alpha)
 
+Obtiene el valor de transparencia de una primitiva gráfica dada.
+
 **int** draw_get_alpha(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_box()](draw_get_box)
@@ -2250,45 +2442,67 @@ arreglo
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_color()](draw_get_color)
 
+Obtiene el color de una primitiva gráfica dada.
+
 **uint32**  draw_get_color(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_height()](draw_get_height)
+
+Obtiene la altura de una primitiva gráfica dada.
 
 **int** draw_get_height(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_region()](draw_get_region)
 
+Obtiene la región en la que está una primitiva gráfica dada.
+
 **int** draw_get_region(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_type()](draw_get_type)
+
+Obtiene el valor de tipo (qué tipo de figura geométrica y si tiene relleno), en una primitiva gráfica dada.
 
 **int** draw_get_type(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_visible()](draw_get_visible)
 
+Obtiene si una primitiva gráfica dada es visible o no.
+
 **int** draw_get_visible(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_width()](draw_get_width)
+
+Obtiene la anchura de una primitiva gráfica dada.
 
 **int** draw_get_width(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_x0()](draw_get_x0)
 
+Obtiene el valor x0 de una primitiva gráfica dada.
+
 **int** draw_get_x0(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_x1()](draw_get_x1)
+
+Obtiene el valor x1 de una primitiva gráfica dada.
 
 **int** draw_get_x1(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_y0()](draw_get_y0)
 
+Obtiene el valor y0 de una primitiva gráfica dada.
+
 **int** draw_get_y0(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_y1()](draw_get_y1)
 
+Obtiene el valor y1 de una primitiva gráfica dada.
+
 **int** draw_get_y1(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_get_z()](draw_get_z)
+
+Obtiene la profundidad de dibujado en pantalla de una primitiva gráfica dada.
 
 **int** draw_get_z(**int** draw_id)
 
@@ -2298,9 +2512,13 @@ arreglo
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_is_locked()](draw_is_locked)
 
+Obtiene si una primitiva gráfica dada ha sido bloqueada.
+
 **int** draw_is_locked(**int** draw_id)
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_lock()](draw_lock)
+
+Bloquea una primitiva gráfica para que no pueda ser modificada o movida.
 
 **int** draw_lock(**int** draw_id)
 
@@ -2312,6 +2530,8 @@ draw_id
 llame a esto antes de cualquier función draw_set_xxx()
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_move()](draw_move)
+
+Mueve o modifica los valores una primitiva gráfica dada existente.
 
 **int** draw_move(**int** draw_id, **uint32** color, **int** alfa **int** x0, **int** y0, **int** x1, **int** y1)
 
@@ -2331,6 +2551,8 @@ alfa
 * 0 hasta 255 en 16/32bits
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_new()](draw_new)
+
+Crea una nueva primitiva gráfica en una región dada.
 
 **int** draw_new(**int** tipo, **uint32** color, **int** alfa, **int** region **int** x0, **int** y0, **int** x1, **int** y1)
 
@@ -2363,6 +2585,8 @@ region
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_alpha()](draw_set_alpha)
 
+Define el valor de transparencia de una primitiva gráfica dada.
+
 **int** draw_set_alpha(**int** draw_id, **int** alfa)
 
 draw_id
@@ -2392,6 +2616,8 @@ color
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_target()](draw_set_target)
 
+Pinta una primitiva gráfica concreta en un archivo de imagen dado.
+
 **int** draw_set_target(**int** draw_id, **int** archivo_destino, **int** gráfico_destino)
 
 draw_id
@@ -2400,6 +2626,8 @@ draw_id
 * o valor retornado por la función draw()
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_region()](draw_set_region)
+
+Coloca una primitiva gráfica concreta en una región concreta.
 
 **int** draw_set_region(**int** draw_id, **int** region)
 
@@ -2413,6 +2641,8 @@ region
 * 0 hasta 65536
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_visible()](draw_set_visible)
+
+Hace visible una primitiva gráfica dada.
 
 **int** draw_set_visible(**int** draw_id, **int** visible)
 
@@ -2428,6 +2658,8 @@ visible
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_z()](draw_set_z)
 
+Define la profundidad de dibujado de una primitiva gráfica dada.
+
 **int** draw_set_z(**int** draw_id, **int** z)
 
 draw_id
@@ -2441,6 +2673,8 @@ z
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_unlock()](draw_unlock)
 
+Desbloquea una primitiva gráfica dada.
+
 **int** draw_unlock(**int** draw_id)
 
 draw_id
@@ -2453,6 +2687,8 @@ llama a esto si no quieres bloquear
 ## ![icono](imagenes/iconos/32/region-flaticon.png) Funciones de regiones
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_define()](region_define)
+
+Define una nueva región en la pantalla.
 
 **int** region_define(**int** region, **int** x, **int** y, **int** w, **int** h)
 
@@ -2468,33 +2704,49 @@ region
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_height()](region_get_height)
 
+Obtiene la altura de una región dada.
+
 **int** region_get_height(**int** region)
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_width()](region_get_width)
+
+Obtiene la anchura de una región dada.
 
 **int** region_get_width(**int** region)
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_x0()](region_get_x0)
 
+Obtiene la posición x0 de una región dada.
+
 **int** region_get_x0(**int** region)
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_x1()](region_get_x1)
+
+Obtiene la posición x1 de una región dada.
 
 **int** region_get_x1(**int** region)
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_y0()](region_get_y0)
 
+Obtiene la posición y0 de una región dada.
+
 **int** region_get_y0(**int** region)
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_get_y1()](region_get_y1)
+
+Obtiene la posición y1 de una región dada.
 
 **int** region_get_y1(**int** region)
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_is_defined()](region_is_defined)
 
+Obtiene si una región dada ha sido definida o no.
+
 **int** region_is_defined(**int** region)
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_is_out()](region_is_out)
+
+Obtiene si un proceso ha salido de una región dada.
 
 **int** region_is_out(**int** process_id, **int** region)
 
@@ -2508,6 +2760,8 @@ region
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_is_xout()](region_is_xout)
 
+Obtiene si un proceso ha salido del eje X de una región dada.
+
 **real32**  region_is_xout(**int** process_id, **int** region)
 
 **real32**  region_is_xout(**int** process_id, **int** x, **int** y, **int** width, **int** height) *-> (overload 1)*
@@ -2517,6 +2771,8 @@ region
 * 0 hasta 65536
 
 ### ![icono](imagenes/iconos/16/region-flaticon.png) [region_undefine()](region_undefine)
+
+Elimina una región existente.
 
 **int** region_undefine(**int** region)
 
@@ -2528,15 +2784,19 @@ region
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [advance()](advance)
 
-**int** advance(**int** distance)
+Avanza una distancia hacia un proceso dado.
 
-**int** advance(**real32** distance) *-> (overload 1)*
+**int** advance(**int** distancia)
 
-**int** advance(**int** process_id, **int**   distance) *-> (overload 2)*
+**int** advance(**real32** distancia) *-> (overload 1)*
 
-**int** advance(**int** process_id, **real32** distance) *-> (overload 3)*
+**int** advance(**int** process_id, **int**   distancia) *-> (overload 2)*
+
+**int** advance(**int** process_id, **real32** distancia) *-> (overload 3)*
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [collision()](collision)
+
+Obtiene si hay colisión de tipo pixel entre dos procesos. Para colisiones de tipo caja usar la función [overlap()](overlap)
 
 **int** collision(**int** process_id)
 
@@ -2564,17 +2824,23 @@ límite
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [get_angle()](get_angle)
 
+Obtiene el ángulo entre dos procesos.
+
 **int** get_angle(**int** process_id)
 
 **int** get_angle(**int** process_id1, **int** process_id2) *-> (overload 1)*
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [get_dist()](get_dist)
 
+Obtiene la distancia entre dos procesos. Todos los procesos tienen sus propios valores X e Y. La función obtiene la distancia que hay entre entre esos valores.
+
 **int** get_dist(**int** process_id)
 
 **int** get_dist(**int** process_id1, **int** process_id2) *-> (overload 1)*
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [overlap()](overlap)
+
+Detecta si hay una colisión de tipo caja. Para colisiones de tipo pixel usar la función [collision()](collision)
 
 **int** overlap(**int** process_id)
 
@@ -2590,6 +2856,8 @@ límite
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [xadvance()](xadvance)
 
+Avanza una distancia hacia el ángulo dado.
+
 **int** xadvance(**int**   ángulo, **int** distancia)
 
 **int** xadvance(**real32** ángulo, **real32** distancia) *-> (overload 1)*
@@ -2601,6 +2869,8 @@ límite
 ## ![icono](imagenes/iconos/32/pantalla_completa-flaticon.png) Funciones de inicialización
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_change()](mode_change)
+
+Cambia el modo de pantalla
 
 **int** mode_change(**int** flagsmode)
 
@@ -2634,6 +2904,8 @@ tasarefresco
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_exists()](mode_exists)
 
+Obtiene si el modo de pantalla existe. No todas las tarjetas gráficas (o pantallas permiten) los mismos modos de pantalla.
+
 **int** mode_exists(**int** ancho, **int** alto) *-> (solo modo moderno)*
 
 **int** mode_exists(**int** ancho, **int** alto, **int** tasarefresco) *-> (overload, solo modo moderno)*
@@ -2660,13 +2932,19 @@ frame_rate
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_bpp()](mode_get_bpp)
 
+Obtiene los pixels por pulgada del modo de pantalla
+
 **int** mode_get_bpp() *(solo en modo heredado)*
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_bufferbehaviour()](mode_get_bufferbehaviour)
 
+Obtiene el comportamiento prefijado en el buffer de modo de pantalla
+
 **int** mode_get_bufferbehaviour()
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_filter()](mode_get_filter)
+
+Obtiene el filtro usado en el modo de pantalla
 
 **int** mode_get_filter(**int** tipodefiltro)
 
@@ -2678,21 +2956,31 @@ tipodefiltro
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_height()](mode_get_height)
 
+Obtiene la altura del modo de pantalla
+
 **int** mode_get_height()
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_rate()](mode_get_rate)
+
+Obtiene la tasa de refresco del modo de pantalla
 
 **int** mode_get_rate()
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_realheight()](mode_get_realheight)
 
+Obtiene el valor real de la altura en el modo de pantalla
+
 **int** mode_get_realheight()
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_realwidth()](mode_get_realwidth)
 
+Obtiene el valor real de la anchura del modo de pantalla
+
 **int** mode_get_realwidth()
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_renderer()](mode_get_renderer)
+
+Obtiene el tipo de renderizador usado en el modo de pantalla
 
 **int** mode_get_renderer(**int** renderizador_tipo)
 
@@ -2703,21 +2991,29 @@ renderizador_tipo
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_type()](mode_get_type)
 
+Obtiene (en los valores del modo de pantalla) el tipo
+
 **int** mode_get_type()
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_vsync()](mode_get_vsync)
 
 **int** mode_get_vsync()
 
+Obtiene los valores que tiene fijados la sincronización vertical
+
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_get_width()](mode_get_width)
 
 **int** mode_get_width()
+
+Obtiene el modo de pantalla
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_is_emulated()](mode_is_emulated)
 
 **int** mode_is_emulated()
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_set()](mode_set)
+
+Define el modo de pantalla
 
 **int** mode_set(**int** ancho, **int** alto)
 
@@ -3236,24 +3532,19 @@ Retorna las regiones definidas
 
 ## ![icono](imagenes/iconos/32/input-flaticon.png) Variables de entrada
 
-* **int** ascii (= 0)
-* **int** scan_code (= 0)
-* **int** shift_status (= 0)
-* **int** mouse_status (= 1)
-
-valores
-
-* mouse_status_off (0)
-* mouse_status_on (1)
-
-**int** joy_filter (= 10)
-**int** joy_status (= 1)
-
-valores
-
-* joy_status_off (0)
-* joy_status_on  (1)
-* joy_status_forced (2)
+* ![icono](imagenes/iconos/16/teclado-flaticon.png) **int** ascii (= 0)
+* ![icono](imagenes/iconos/16/teclado-flaticon.png) **int** scan_code (= 0)
+* ![icono](imagenes/iconos/16/teclado-flaticon.png) **int** shift_status (= 0)
+* ![icono](imagenes/iconos/16/raton-flaticon.png) **int** mouse_status (= 1)
+  * valores
+    * mouse_status_off (0)
+    * mouse_status_on (1)
+* ![icono](imagenes/iconos/16/gamepad-flaticon.png) **int** joy_filter (= 10)
+* ![icono](imagenes/iconos/16/gamepad-flaticon.png) **int** joy_status (= 1)
+  * valores
+    * joy_status_off (0)
+    * joy_status_on (1)
+    * joy_status_forced (2)
 
 ### ![icono](imagenes/iconos/16/raton-flaticon.png) struct mouse
 
