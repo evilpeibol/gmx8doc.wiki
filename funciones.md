@@ -679,9 +679,9 @@ letra_unidad
   * c
 * ...
 
-## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de información de disco
+## ![icono](imagenes/iconos/32/disk-flaticon.png) Funciones de información de disco
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [disk_free()](disk_free)
+### ![icono](imagenes/iconos/16/disk-flaticon.png) [disk_free()](disk_free)
 
 Obtiene la cantidad de espacio libre en una unidad de disco dada. Puede ser un disco duro, un pendrive, ...
 
@@ -697,7 +697,7 @@ letra_unidad
   * c
 * ...
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [disk_size()](disk_size)
+### ![icono](imagenes/iconos/16/disk-flaticon.png) [disk_size()](disk_size)
 
 Obtiene el tamaño total de una unidad de disco dada. Puede ser un disco duro, un pendrive, ...
 
