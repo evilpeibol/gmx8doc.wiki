@@ -627,7 +627,7 @@ Abre el directorio dado.
 
 **int** chdir(**string** nombre)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [getdrive()](getdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
+### ![icono](imagenes/iconos/16/disk-flaticon.png) [getdrive()](getdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
 
 **int** getdrive()
 
