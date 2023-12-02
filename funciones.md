@@ -2864,7 +2864,7 @@ límite
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [get_angle()](get_angle)
 
-Obtiene el ángulo entre dos procesos.
+Obtiene el ángulo hacia otro proceso.
 
 **int** get_angle(**int** process_id)
 
@@ -2872,7 +2872,7 @@ Obtiene el ángulo entre dos procesos.
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [get_dist()](get_dist)
 
-Obtiene la distancia entre dos procesos. Todos los procesos tienen sus propios valores X e Y. La función obtiene la distancia que hay entre entre esos valores.
+Devuelve la distancia desde el proceso actual (el que llamó a esta función) hasta el proceso cuyo código identificador se le pasa como parámetro.
 
 **int** get_dist(**int** process_id)
 
