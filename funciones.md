@@ -2836,7 +2836,7 @@ Avanza una distancia hacia un proceso dado o hacia el ángulo actual en el que s
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [collision()](collision)
 
-Obtiene si hay colisión de tipo pixel entre dos procesos. Para colisiones de tipo caja usar la función [overlap()](overlap)
+Obtiene si hay una colisión de imágenes de tipo pixel entre dos procesos. Para colisiones de tipo caja usar la función [overlap()](overlap)
 
 **int** collision(**int** process_id)
 
@@ -2880,7 +2880,7 @@ Devuelve la distancia desde el proceso actual (el que llamó a esta función) ha
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [overlap()](overlap)
 
-Detecta si hay una colisión de tipo caja. Para colisiones de tipo pixel usar la función [collision()](collision)
+Detecta si hay una colisión de tipo caja entre imágenes. Para colisiones de tipo pixel usar la función [collision()](collision)
 
 **int** overlap(**int** process_id)
 
@@ -2896,7 +2896,7 @@ Detecta si hay una colisión de tipo caja. Para colisiones de tipo pixel usar la
 
 ### ![icono](imagenes/iconos/16/interaccion-flaticon.png) [xadvance()](xadvance)
 
-Avanza una distancia hacia el ángulo dado.
+Avanza el proceso en el ángulo indicado tantos puntos como indique la distancia indicada como parámetro.
 
 **int** xadvance(**int**   ángulo, **int** distancia)
 
@@ -2910,7 +2910,7 @@ Avanza una distancia hacia el ángulo dado.
 
 ### ![icono](imagenes/iconos/16/pantalla_completa-flaticon.png) [mode_change()](mode_change)
 
-Cambia el modo de pantalla
+Cambia el modo de pantalla.
 
 **int** mode_change(**int** flagsmode)
 
