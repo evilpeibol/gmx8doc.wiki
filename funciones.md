@@ -796,7 +796,7 @@ Termina la animación fli.
 
 ### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_frame()](fli_frame)
 
-Establece número de frame actual de la animación fli.
+Obtiene el número de frame actual de la animación fli.
 
 **int** fli_frame() (solo modo heredado)
 
