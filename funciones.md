@@ -778,17 +778,15 @@ atributos
 
 ### ![icono](imagenes/iconos/16/archivo-flaticon.png) [get_fileinfo()](get_fileinfo)
 
-Obtiene información de un archivo dado.
+Obtiene información de un archivo dado. Llame a esta función para actualizar la estructura dirinfo.
 
 **int** get_fileinfo(**string** nombre_archivo)
-
-Llame a esta función para actualizar la estructura dirinfo
 
 ## ![icono](imagenes/iconos/32/flic-flaticon.png) Funciones para animaciones FLIC
 
 ### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_end()](fli_end)
 
-Termina la animación fli.
+Finaliza una animación FLI/FLC visualizada en pantalla y libera la memoria del ordenador que estaba ocupando.
 
 **int** fli_end() *(solo modo heredado)*
 
@@ -796,7 +794,7 @@ Termina la animación fli.
 
 ### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_frame()](fli_frame)
 
-Obtiene el número de frame actual de la animación fli.
+Muestra la siguiente imagen de una animación FLI/FLC iniciada con la función [start_fli()](start_fli).
 
 **int** fli_frame() (solo modo heredado)
 
@@ -804,7 +802,7 @@ Obtiene el número de frame actual de la animación fli.
 
 ### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_reset()](fli_frame)
 
-Reinicia una animación fli.
+Rebobina hasta el principio una animación FLI/FLC que se inició con la función [start_fli()](start_fli).
 
 **int** fli_reset() *(solo modo heredado)*
 
@@ -812,7 +810,7 @@ Reinicia una animación fli.
 
 ### ![icono](imagenes/iconos/16/flic-flaticon.png) [fli_start()](fli_start)
 
-Inicia una animación fli.
+Inicia una animación FLI/FLC contenida en el archivo especificado, en las coordenadas (x, y) (se debe especificar la coordenada superior izquierda de la ventana de visualización).
 
 **int** fli_start(**string** nombre_archivo, **int** x, **int** y) *(solo modo heredado)*
 
