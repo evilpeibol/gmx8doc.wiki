@@ -665,7 +665,7 @@ Elimina una carpeta dada.
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [setdrive()](setdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
 
-Define la unidad de disco actual de trabajo. Puede ser un disco duro, un pendrive, ...
+Define la unidad de disco actual de trabajo. Puede ser un disco duro, un pendrive, ... Solo trabaja en windows.
 
 **int** setdrive(**int** letra_unidad)
 
