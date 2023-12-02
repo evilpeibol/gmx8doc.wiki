@@ -446,7 +446,7 @@ Retorna la cantidad total de memoria que posee el sistema.
 
 ### ![icono](imagenes/iconos/32/carpeta-flaticon.png) Variables para el manejo de archivos
 
-**int** unit_size  = 4
+![icono](imagenes/iconos/16/carpeta-flaticon.png) **int** unit_size  = 4
 
 * byte_unit (1)
 * int_unit (4)
