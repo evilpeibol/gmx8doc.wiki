@@ -64,7 +64,7 @@ Los datos están dispuestos por su valor numérico y su explicación.
 
 ### ![icono](imagenes/iconos/16/algoritmo-flaticon.png) [qsort()](qsort)
 
-Ordena o desordena una estructura de datos
+Ordena o desordena una estructura de datos.
 
 **int** qsort(**int** nombre_estructura, **int** nombre_campo, **int** modo)
 
@@ -98,7 +98,7 @@ Los datos están dispuestos por su nombre y su valor numérico equivalente.
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [db_open()](db_open)
 
-Abre o crea una base de datos
+Abre o crea una base de datos.
 
 **int** db_open(**string** db_nombre, **int** db_administrador, **int** modo)
 
@@ -117,7 +117,7 @@ modo
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [db_query()](db_query)
 
-Consulta la existencia de una cadena de texto en la base de datos
+Consulta la existencia de una cadena de texto en la base de datos dada.
 
 **int** db_query(**int** db_id, **string** consulta, **int** evaluación)
 
@@ -134,7 +134,7 @@ evaluación
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [db_close()](db_close)
 
-Cierra una o varias bases de datos abiertas
+Cierra la base de datos dada (o todas).
 
 **int** db_close(**int** db_id)
 
@@ -148,7 +148,7 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_new()](dbtable_new)
 
-Crea una nueva tabla en una base de datos abierta
+Crea una nueva tabla en una base de datos dada.
 
 **int** dbtable_new(**int** db_id, **string** nombre_tabla)
 
@@ -158,7 +158,7 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_add_field()](dbtable_add_field)
 
-Añade un nuevo campo a una tabla  existente
+Añade un nuevo campo a una tabla  existente.
 
 **int** dbtable_add_field(**int** db_id, **string** nombre_tabla, **string** nombre_campo, **string** campo_tipo, **string** valor_por_defecto, **int** no_nulo)
 
@@ -175,7 +175,7 @@ no_nulo
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_insert_record()](dbtable_insert_record)
 
-Añade un nuevo registro en una tabla de una base de datos abierta
+Añade un nuevo registro en una tabla de una base de datos dada.
 
 **int** dbtable_insert_record(**int** db_id, **string** nombre_tabla, **string** campos, **string** valores_de_campos)
 
@@ -197,7 +197,7 @@ valores_de_campos
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_delete_record()](dbtable_delete_record)
 
-Borra un registro de una tabla en una base de datos abierta
+Borra un registro de una tabla en una base de datos dada.
 
 **int** dbtable_delete_record(**int** db_id, **string** nombre_tabla, **uint32** regsitro)
 
@@ -213,7 +213,7 @@ registro
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_get_numrecords()](dbtable_get_numrecords)
 
-Retorna el número de registros existentes en una tabla de una base de datos abierta
+Retorna el número de registros existentes en una tabla de una base de datos dada.
 
 **int** dbtable_get_numrecords(**int** db_id, **string** nombre_tabla)
 
@@ -231,7 +231,7 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_import()](dbtable_import)
 
-Importar una tabla a una base de datos abierta
+Importa una tabla a una base de datos dada.
 
 **int** dbtable_import(**int** db_id, **string** nombre_tabla, **string** nombre_archivo, **string** símbolo_separador)
 
@@ -241,7 +241,7 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_export()](dbtable_export)
 
-Exporta una tabla de una base de datos abierta
+Exporta una tabla de una base de datos dada.
 
 **int** dbtable_export(**int** db_id, **string** nombre_tabla, **string** nombre_campo, **string** símbolo_separador)
 
@@ -251,7 +251,7 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbtable_delete()](dbtable_delete)
 
-Elimina una tabla de una base de datos abierta
+Elimina una tabla de la base de datos dada.
 
 **int** dbtable_delete(**int** db_id, **string** nombre_tabla)
 
@@ -263,7 +263,7 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbquery_evaluate()](db_query_evaluate)
 
-Evalua el estado de una consulta realizada.
+Evalúa el estado de la consulta dada.
 
 **int** dbquery_evaluate(**int** consulta_id)
 
@@ -275,7 +275,7 @@ db_id
 
 ### ![icono](imagenes/iconos/16/db-flaticon.png) [dbquery_get_numfields()](dbquery_get_numfields)
 
-Retorna el número de campos de una tabla en una base de datos abierta
+Retorna el número de campos de una tabla de la base de datos dada.
 
 **int** dbquery_get_numfields(**int** consulta_id)
 
@@ -326,23 +326,31 @@ Lista de funciones para el manejo de la memoria dinámica.
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [encode()](encode)
 
+Codifica la información dada.
+
 **int** encode(**void** \*información, **int** tamaño, **string** clave)
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [free()](free)
+
+Libera un bloque de memoria dinámica que ha sido reservado anteriormente con la función [malloc()](malloc)
 
 **int** free(**void** \*manejador_de_memoria)
 
 manejador_de_memoria
 
 * all_free (0)
-  * Todo libre
+  * Libera todo
 * manejador_de_memoria retornado por la función malloc()
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [malloc()](malloc)
 
+Retorna el [offset](offset) del bloque de memoria solicitado, o 0 si la memoria disponible no es sufuciente.
+
 **void** \*malloc(**int** elementos)
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_new()](memory_new)
+
+Reserva un bloque de memoria nuevo con el tamaño dado.
 
 **void** \*memory_new(**int** tamaño)
 
@@ -352,11 +360,11 @@ manejador_de_memoria
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_compare()](memory_compare)
 
-**int** memory_compare(**void** *objetivo, **void** \*origen, **uint** tamaño)
+**int** memory_compare(**void** \*objetivo, **void** \*origen, **uint** tamaño)
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_copy()](memory_copy)
 
-**int** memory_copy(**void** *destino, **void** \*origen, **uint** tamaño)
+**int** memory_copy(**void** \*destino, **void** \*origen, **uint** tamaño)
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_copyto()](memory_copyto)
 
@@ -398,6 +406,8 @@ manejador_de_memoria
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_delete()](memory_delete)
 
+Elimina los datos de la memoria dada.
+
 **int** memory_delete(**void** \*manejador_de_memoria)
 
 manejador_de_memoria
@@ -408,7 +418,11 @@ manejador_de_memoria
 
 **int** memory_free()
 
+Retorna la cantidad de memoria disponible.
+
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_system()](memory_system)
+
+Retorna la cantidad total de memoria que posee el sistema.
 
 **int** memory_system()
 
@@ -437,14 +451,14 @@ manejador_de_memoria
 * byte_unit (1)
 * int_unit (4)
 
-### struct dirinfo
+### ![icono](imagenes/iconos/16/carpeta-flaticon.png) struct dirinfo
 
 * **int** files (= 0)
 * **string** **name (= nulo)
 
 end
 
-### struct fileinfo
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) struct fileinfo
 
 * **string** fullpath[1024] (= NULL)
 * drive (= 0)
@@ -464,7 +478,9 @@ end
 
 ## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de gestión de archivos
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fclose()](fclose)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [fclose()](fclose)
+
+Cierra (libera de la memoria) el archivo dado.
 
 **int** fclose(**int** id_archivo)
 
@@ -473,23 +489,33 @@ id_archivo
 * all file (0)
 * id_archivo retornado por la función fopen()
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [feof()](feof)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [feof()](feof)
+
+Retorna si una operación de lectura ha intentado leer más allá del final del archivo dado.
 
 **int** feof(**int** id_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [flenght()](flenght)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [flenght()](flenght)
+
+Obtiene el tamaño del archivo.
 
 **int** flength(**int** id_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [filelenght()](filelenght)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [filelenght()](filelenght)
+
+Obtiene el tamaño del archivo.
 
 **int** filelength(**int** id_archivo) *-> (alias de flength)*
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [flush()](flush)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [flush()](flush)
+
+Retorna el número de archivos abiertos.
 
 **int** flush()
 
-## ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fopen()](fopen)
+## ![icono](imagenes/iconos/16/archivo-flaticon.png) [fopen()](fopen)
+
+Abre un archivo dado para poder leer o escribir en él, dependiendo del modo elegido en la función.
 
 **int** fopen(**string** nombre_archivo, **string** modo)
 
@@ -530,11 +556,15 @@ modo_de_apertura
 * "b"
   * Abrir en modo binario (activado por defecto)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fread()](fread)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [fread()](fread)
+
+Lee datos de un archivo abierto con la función [fopen()](fopen). Retorna 0, si se produjo un error, o no se leyeron todos los datos pedidos; 1, si se pudieron leer todos los datos.
 
 **int** fread(**void** \*data, **int** tamaño, **int** id_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fseek()](fseek)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [fseek()](fseek)
+
+Sitúa el puntero de lectura/escritura de un archivo dado en la posición indicada.
 
 **int** fseek(**int** id_archivo, **int** posición, **int** modo)
 
@@ -547,41 +577,45 @@ modo
 * seek_end (2)
   * Buscar final
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [ftell()](ftell)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [ftell()](ftell)
+
+Retorna la posición del puntero de lectura/escritura de un archivo dado.
 
 **int** ftell(**int** id_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fwrite()](fwrite)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [fwrite()](fwrite)
+
+Esta función permite escribir datos en un archivo abierto con la función [fopen()](fopen), a partir de la posición indicada por el puntero de lectura/escritura. Retorna 0, si se produjo un error, o no se escribieron todos los datos; 1, si se pudieron escribir todos los datos.
 
 **int** fwrite(**void** \*datos, **int** tamaño, **int** id_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fgetc()](fgetc)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [fgetc()](fgetc)
 
 **int** fgetc(**int** id_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fgethandle()](fgethandle)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [fgethandle()](fgethandle)
 
 **int** fgethandle(**int** id_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fgets()](fgets)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [fgets()](fgets)
 
 **string** fgets(**string** texto, **int** id_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fputc()](fputc)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [fputc()](fputc)
 
 **int** fputc(**int** carácter, **int** id_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [fputs()](fputs)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [fputs()](fputs)
 
 **string** fputs(**string** texto, **int** id_archivo)
 
-## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones de apertura y guardado de archivos
+## ![icono](imagenes/iconos/32/archivo-flaticon.png) Funciones de apertura y guardado de archivos
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [load()](load)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [load()](load)
 
 **int** load(**string** nombre_archivo, **void**  \*datos)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [save()](save)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [save()](save)
 
 **int** save(**string** nombre_archivo, **void** \*datos, **int** tamañoof(tamaño))
 
@@ -589,17 +623,25 @@ modo
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [chdir()](chdir)
 
+Abre el directorio dado.
+
 **int** chdir(**string** nombre)
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [getdrive()](getdrive) ![Icono](imagenes/iconos/16/windows-flaticon.png)
 
 **int** getdrive()
 
+Abre la unidad de disco dada (puede ser pendrive, ...).
+
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [getcwd()](getcwd)
+
+Obtiene el nombre del directorio la ruta dada.
 
 **string** getcwd(**string** ruta)
 
 ### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [getwpath()](getwpath)
+
+Obtiene el nombre del directorio de trabajo actual.
 
 **string** getwpath()
 
@@ -609,7 +651,7 @@ Crea una nueva carpeta.
 
 **int** mkdir(**string** nombre)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [remove()](remove)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [remove()](remove)
 
 Elimina un archivo dado.
 
@@ -671,9 +713,9 @@ letra_unidad
   * c
 * ...
 
-## ![icono](imagenes/iconos/32/carpeta-flaticon.png) Funciones para tratamiento de archivos
+## ![icono](imagenes/iconos/32/archivo-flaticon.png) Funciones para tratamiento de archivos
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_compress()](file_compress)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [file_compress()](file_compress)
 
 Comprime el archivo dado.
 
@@ -681,7 +723,7 @@ Comprime el archivo dado.
 
 **int** compress_file(**string** nombre_archivo) -> (alias de file_compress)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_decode()](file_decode)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [file_decode()](file_decode)
 
 Decodifica el archivo dado.
 
@@ -689,7 +731,7 @@ Decodifica el archivo dado.
 
 **int** decode_file(**string** nombre_archivo, **string** clave) *-> (alias de file_decode)*
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_encode()](file_encode)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [file_encode()](file_encode)
 
 Codifica el archivo dado.
 
@@ -697,13 +739,13 @@ Codifica el archivo dado.
 
 **int** encode_file(**string** nombre_archivo, **string** clave) *-> (alias de file_encode)*
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_exists()](file_exists)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [file_exists()](file_exists)
 
 Comprueba si un archivo dado existe o no.
 
 **int** file_exists(**string** nombre_archivo)
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [file_uncompress()](file_uncompress)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [file_uncompress()](file_uncompress)
 
 Descomprime el archivo dado.
 
@@ -734,7 +776,7 @@ atributos
 * _subdir (16)
   * Subdirectorio
 
-### ![icono](imagenes/iconos/16/carpeta-flaticon.png) [get_fileinfo()](get_fileinfo)
+### ![icono](imagenes/iconos/16/archivo-flaticon.png) [get_fileinfo()](get_fileinfo)
 
 Obtiene información de un archivo dado.
 
@@ -1051,7 +1093,7 @@ Inicia una animación fli.
 
 Define nombres alternativos de tipos existentes.
 
-### type fx_advancedtype_tint
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type fx_advancedtype_tint
 
 * **int** mode = fx_advanced_tint;
 * **uint32** color = 0;
@@ -1059,7 +1101,7 @@ Define nombres alternativos de tipos existentes.
 
 end
 
-### type render_surface
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_surface
 
 * **int** asset_mode = asset_mode_map;
 * **int** file = 0;
@@ -1068,20 +1110,20 @@ end
   
 end
 
-### type render_entity_asset
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_entity_asset
 
 * **render_surface** source;
 * **render_surface** target;
 
 end
 
-### type render_primitive_asset
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_primitive_asset
 
 * **render_surface** target;
 
 end
 
-### type render_visibility
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_visibility
 
 * **int** ctype = c_screen;
 * **int** cnumber = 0;
@@ -1090,7 +1132,7 @@ end
 
 end
 
-### type render_entity_transform_config
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_entity_transform_config
 
 * **int** anchor = transform_anchor_cpoint0;
 * **int** flags = transform_flags_normal;
@@ -1101,7 +1143,7 @@ end
 
 end
 
-### type render_entity_transform
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_entity_transform
 
 * **render_entity_transform_config** config;
 * **region3d** block; *(iregion3d en modo heredado)*
@@ -1112,13 +1154,13 @@ end
 
 end
 
-### type render_primitive_transform
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_primitive_transform
 
 * **vec3** position = 0, 0, 0; *(ivec3 en modo heredado)*
 
 end
 
-### type render_fx
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_fx
 
 * **int** mode = fx_solid;
 * **void** *fxref = null;
@@ -1127,7 +1169,7 @@ end
 
 end
 
-### type render_entity
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_entity
 
 * **render_entity_asset** asset;
 * **render_visibility** visibility;
@@ -1136,7 +1178,7 @@ end
 
 end
 
-### type render_primitive
+### ![icono](imagenes/iconos/16/2d-flaticon.png) type render_primitive
 
 * **render_primitive_asset** asset;
 * **render_visibility** visibility;
@@ -1157,7 +1199,7 @@ end
 * **int** draw_z *(solo modo heredado, alias de draws.transform.position.z)*
 * render_primitive draws *(draws.transform.position.z está definido como -255 por defecto)*
 
-### struct video_modes[64]
+### ![icono](imagenes/iconos/16/2d-flaticon.png) struct video_modes[64]
 
 * **int** wide (= 0)
   * *(solo modo heredado)*
@@ -1167,31 +1209,31 @@ end
 
 end
 
-### struct video_bits[3]
+### ![icono](imagenes/iconos/16/2d-flaticon.png) struct video_bits[3]
 
 * Nota:(solo modo heredado)
 * **int** bpp (= 0)
 
 end
 
-### struct video_rates[32]
+### ![icono](imagenes/iconos/16/2d-flaticon.png) struct video_rates[32]
 
 * **int** rate (= 0)
 
 end
 
-### render_entity render
+### ![icono](imagenes/iconos/16/2d-flaticon.png) render_entity render
 
 * local
   * **fx.mode**: en 8bits solo trabaja desde fx_solid hasta fx_alphacomposite_xor
   * **fx.alpha**: solo trabaja en 16/32bits
   * **fx.filter**: solo trabaja en 32bits modo moderno por el momento.
 
-### **int** ctype (= 0)
+### ![icono](imagenes/iconos/16/2d-flaticon.png) **int** ctype (= 0)
 
 -> (campo de "render.visibility", local)
 
-### **int** cnumber (= 0)
+### ![icono](imagenes/iconos/16/2d-flaticon.png) **int** cnumber (= 0)
 
 -> (campo de "render.visibility", local)
 
