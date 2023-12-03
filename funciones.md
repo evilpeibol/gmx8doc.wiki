@@ -3917,4 +3917,4 @@ mode7
 
 **int** screen_to_mode7(**int** mode7, **int** screenx, **int**   screeny, **int** \*mode7x, **int** \*mode7y)
 
-**int** screen_to_mode7(**int** mode7, **real32** screenx, **real32** screeny, **real32** *mode7x, **real32** \*mode7y) *-> overload 1 (modern mode only)*
+**int** screen_to_mode7(**int** mode7, **real32** screenx, **real32** screeny, **real32** *mode7x, **real32** \*mode7y) *-> overload 1 (solo modo moderno)*
