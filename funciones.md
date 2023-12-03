@@ -3803,3 +3803,118 @@ Obtiene si hay un ratón disponible.
 Obtiene cuántos mandos o joysticks están conectados.
 
 **int** inputlib_get_joysconnected()
+
+---
+
+## Aquí irán: Matemáticas
+
+Se introducirá la información correspondiente al módulo math de matemáticas.
+
+...
+
+...
+
+...
+
+...
+
+...
+
+---
+
+## ![icono](imagenes/iconos/32/mode7-evilpeibol.png) Mode7
+
+## ![icono](imagenes/iconos/32/mode7-evilpeibol.png) Constantes de mode7
+
+* all_mode7 (-1)
+* c_m7 (2)
+* m7fog_none (0)
+* m7fog_linear (1)
+* m7fog_quad (2)
+* m7fog_cubic (3)
+* m7fog_quart (4)
+* m7fog_quint (5)
+* m7fog_sine (6)
+* m7fog_exp (7)
+* m7fog_circ (8)
+
+## ![icono](imagenes/iconos/32/mode7-evilpeibol.png) Variables de mode7
+
+* int m7_height (= 0) -> (local, alias of height)
+* int m7_angle (= 0) -> (local)
+* int m7_fog (= 1) -> (local)
+
+### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) struct m7[10]
+
+* **int** camera (= 0)
+* **int** height (= 32)
+* **int** distance (= 64)
+* **int** horizon (= 0)
+* **int** focus (= 256)
+* **int** z (= 256)
+* **uint32** color (= 0)
+* **int** visible (= 1)
+* **int** fog (= 0, work only on 16/32 bits)
+* **uint32** fogcolor (= 0)
+* **real32** fogdensity (= 0.5)
+* **int** filter (= 0) (modern mode only)
+
+end
+
+## ![icono](imagenes/iconos/32/mode7-evilpeibol.png) Funciones de Mode7
+
+### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [mode7_get_scalefactor()](mode7_get_scalefactor)
+
+**int** mode7_get_scalefactor(**int** mode7, **int** x, **int** y, **int** altura, **int** resolución)
+
+### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [mode7_set_target()](mode7_set_target)
+
+**int** mode7_set_target(**int** mode7, **int** destino_archivo, **int** destino_imagen, **int** región)
+
+mode7
+
+* all_mode7 (-1)
+* o 0 hasta 9
+
+región
+
+* -1 = automatico (destino_imagen como región)
+* o 0 hasta 65336
+
+### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [mode7_start()](mode7_start)
+
+**int** mode7_start(**int** mode7, **int** fpg_id, **int** graph_id, **int** graph_back_id, **int** región, **int** horizon)
+
+**int** start_mode7(**int** mode7, **int** fpg_id, **int** graph_id, **int** graph_back_id, **int** región, **int** horizon) *-> (alias de mode7_start, solo modo heredado)*
+
+mode7
+
+* 0 hasta 9
+
+region
+
+* -1 = automatico (screen resolution como región)
+* o 0 hasta 65336
+
+### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [mode7_stop()](mode7_stop)
+
+**int** mode7_stop(**int** mode7)
+
+**int** stop_mode7(**int** mode7) *-> (alias de stop_mode7, solo modo heredado)*
+
+mode7
+
+* all_mode7 (-1)
+* o 0 hasta 9
+
+### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [mode7_to_screen()](mode7_to_screen)
+
+**int** mode7_to_screen(**int** mode7, **int**   x, **int**   y, **int** altura, **int** \*screenx, **int** \*screeny)
+
+**int** mode7_to_screen(**int** mode7, **real32** x, **real32** y, **int** altura, **real32** \*screenx, **real32** \*screeny) *-> overload 1 (solo modo moderno)*
+
+### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [screen_to_mode7()](screen_to_mode7)
+
+**int** screen_to_mode7(**int** mode7, **int** screenx, **int**   screeny, **int** \*mode7x, **int** \*mode7y)
+
+**int** screen_to_mode7(**int** mode7, **real32** screenx, **real32** screeny, **real32** *mode7x, **real32** \*mode7y) -> overload 1 (modern mode only)
