@@ -1307,9 +1307,9 @@ Carga en memoria un archivo fpg dado.
 
 **int** fpg_load(**string** nombre_archivo)
 
-**int** fpg_load(**string** nombre_archivo, **string** contraseña) **-> (overload 1)**
+**int** fpg_load(**string** nombre_archivo, **string** contraseña) *-> (overload 1)*
 
-**int** load_fpg(**string** nombre_archivo) **-> (alias de fpg_load, solo modo heredado)**
+**int** load_fpg(**string** nombre_archivo) *-> (alias de fpg_load, solo modo heredado)*
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_load_map()](fpg_load_map)
 
@@ -1317,27 +1317,27 @@ Añade un archivo map dado a un archivo fpg dado.
 
 **int** fpg_load_map(**string** nombre_archivo, **int** fpg_id, **int** gráfico)
 
-**int** fpg_load_map(**string** nombre_archivo, **string** contraseña, **int** fpg_id, **int** gráfico) **-> (overload 1)**
+**int** fpg_load_map(**string** nombre_archivo, **string** contraseña, **int** fpg_id, **int** gráfico) *-> (overload 1)*
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_new()](fpg_new)
 
-Crea un nuevo archivo map dentro de un archivo fpg dado.
+Crea un nuevo fpg.
 
 **int** fpg_new()
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_new_map()](fpg_new_map)
 
-Crea un nuevo map indicado dentro un archivo fpg dado.
+Crea un nuevo map dentro un archivo fpg dado.
 
 **int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto)
 
-**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **uint32** color) **-> (overload 1)**
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **uint32** color) *-> (overload 1)*
 
-**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **uint32** color, **int** transparencia) **-> (overload 2)**
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **uint32** color, **int** transparencia) *-> (overload 2)*
 
-**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **int** cpoint0_x, **int** cpoint0_y, **uint32** color) **-> (overload 3)**
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **int** cpoint0_x, **int** cpoint0_y, **uint32** color) *-> (overload 3)*
 
-**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **int** cpoint0_x, **int** cpoint0_y, **uint32** color, **int** alphachannel) **-> (overload 4)**
+**int** fpg_new_map(**int** fpg_id, **int** gráfico_número, **int** ancho, **int** alto, **int** cpoint0_x, **int** cpoint0_y, **uint32** color, **int** alphachannel) *-> (overload 4)*
 
 ancho y alto
 
@@ -1358,7 +1358,7 @@ Guarda un archivo fpg dado.
 
 **int** fpg_save(**int** fpg_id, **string** nombre_archivo)
 
-**int** fpg_save(**int** fpg_id, **string** nombre_archivo, **int** compresión, **string** contraseña) **-> (overload 1)**
+**int** fpg_save(**int** fpg_id, **string** nombre_archivo, **int** compresión, **string** contraseña) *-> (overload 1)*
 
 compresión
 
@@ -1367,11 +1367,11 @@ compresión
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_unload()](fpg_unload)
 
-Libera de la memoria un archivo fpg dado.
+Libera de la memoria un fpg dado.
 
 **int** fpg_unload(**int** fpg_id)
 
-**int** unload_fpg(**int** fpg_id) -> (alias de fpg_unload, solo modo heredado)
+**int** unload_fpg(**int** fpg_id) *-> (alias de fpg_unload(), solo modo heredado)*
 
 fpg_id
 
@@ -1380,7 +1380,7 @@ fpg_id
 
 ### ![fpg](imagenes/iconos/16/fpg_editor.png) [fpg_unload_map()](fpg_unload_map)
 
-Libera de la memoria un archivo map dado existente dentro de un fpg dado.
+Libera de la memoria un map dado existente dentro de un fpg dado.
 
 **int** fpg_unload_map(**int** fpg_id, **int** gráfico)
 
@@ -1472,7 +1472,7 @@ Obtiene la descripción que tiene una imagen dentro del archivo fpg que la conti
 
 ### [map_get_height()](map_get_height)
 
-Obtiene la altura en pixels que tiene una imagen dada.
+Obtiene la altura en pixels de una imagen dada.
 
 **int** map_get_height(**int** fpg_id, **int** gráfico)
 
@@ -1490,7 +1490,7 @@ Obtiene el nombre que tiene una imagen dentro del archivo fpg que la contiene.
 
 ### [map_get_numcpoints()](map_get_numcpoints)
 
-Obtiene el número de puntos de control que tiene una imagen dentro del archivo fpg que la contiene.
+Obtiene el número de puntos de control que tiene una imagen map.
 
 **int** map_get_numcpoints(**int** fpg_id, **int** gráfico)
 
@@ -1508,7 +1508,7 @@ Obtiene si una imagen tiene transparencia o no.
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_load()](map_load)
 
-Carga un nuevo archivo map
+Carga un nuevo archivo map.
 
 **int** map_load(**string** nombre_archivo)
 
@@ -1564,19 +1564,19 @@ compresión
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_set_desc()](map_set_desc)
 
-Define la descripción que tiene una imagen dentro del archivo fpg que la contiene.
+Define la descripción que tiene una imagen dentro del fpg que la contiene.
 
 **int** map_set_desc(**int** fpg_id, **int** gráfico, **string** desc)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_set_name()](map_set_name)
 
-Define el nombre que tiene una imagen dentro del archivo fpg que la contiene.
+Define el nombre que tiene una imagen dentro del fpg que la contiene.
 
 **int** map_set_name(**int** fpg_id, **int** gráfico, **string** nombre)
 
 ### ![fpg](imagenes/iconos/16/map_editor.png) [map_unload()](map_unload)
 
-Libera de la memoria un archivo map
+Libera de la memoria un archivo map.
 
 **int** map_unload(**int** map_id)
 
@@ -1589,13 +1589,13 @@ map_id
 
 ### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [save_pcx()](save_pcx)
 
-Guarda un archivo pcx.
+Guarda una imagen pcx.
 
 **int** save_pcx(**int** fpg_id, **int** gráfico, **string** nombre_archivo) *(solo modo heredado)*
 
 ### ![fpg](imagenes/iconos/16/imagen-flaticon.png) [unload_pcx()](unload_pcx)
 
-Libera de la memoria un archivo pcx.
+Libera de la memoria una imagen pcx.
 
 **int** unload_pcx(**int** pcx_id)
 
@@ -1883,7 +1883,7 @@ Convierte una paleta de color existente dentro del gráfico dado a otra paleta d
 
 **int** map_convert_palette(**int** fpg_id, **int** gráfico, **int** \*paleta_datos) *-> (nota: solo trabaja en 8bits, solo modo heredado)*
 
-**int** convert_palette(**int** fpg_id, **int** gráfico, **int** \*paleta_datos) *-> (alias de map_convert_palette, nota: solo trabaja en 8bits, solo modo heredado)
+**int** convert_palette(**int** fpg_id, **int** gráfico, **int** \*paleta_datos) *-> (alias de map_convert_palette, nota: solo trabaja en 8bits, solo modo heredado)*
 
 ### ![icono](imagenes/iconos/16/2d-flaticon.png) [map_cpoint_exists()](map_cpoint_exists)
 
@@ -3840,9 +3840,9 @@ Se introducirá la información correspondiente al módulo math de matemáticas.
 
 ## ![icono](imagenes/iconos/32/mode7-evilpeibol.png) Variables de mode7
 
-* int m7_height (= 0) -> (local, alias of height)
-* int m7_angle (= 0) -> (local)
-* int m7_fog (= 1) -> (local)
+* int m7_height (= 0) *-> (local, alias of height)*
+* int m7_angle (= 0) *-> (local)*
+* int m7_fog (= 1) *-> (local)*
 
 ### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) struct m7[10]
 
@@ -3854,10 +3854,10 @@ Se introducirá la información correspondiente al módulo math de matemáticas.
 * **int** z (= 256)
 * **uint32** color (= 0)
 * **int** visible (= 1)
-* **int** fog (= 0, work only on 16/32 bits)
+* **int** fog (= 0, solo trabaja en 16/32 bits)
 * **uint32** fogcolor (= 0)
 * **real32** fogdensity (= 0.5)
-* **int** filter (= 0) (modern mode only)
+* **int** filter (= 0) (solo modo moderno)
 
 end
 
@@ -3883,9 +3883,11 @@ región
 
 ### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [mode7_start()](mode7_start)
 
-**int** mode7_start(**int** mode7, **int** fpg_id, **int** graph_id, **int** graph_back_id, **int** región, **int** horizon)
+Inicia en una región de pantalla  un mode7.
 
-**int** start_mode7(**int** mode7, **int** fpg_id, **int** graph_id, **int** graph_back_id, **int** región, **int** horizon) *-> (alias de mode7_start, solo modo heredado)*
+**int** mode7_start(**int** mode7, **int** fpg_id, **int** graph_id, **int** graph_back_id, **int** región, **int** alturahorizonte)
+
+**int** start_mode7(**int** mode7, **int** fpg_id, **int** graph_id, **int** graph_back_id, **int** región, **int** alturahorizonte) *-> (alias de mode7_start, solo modo heredado)*
 
 mode7
 
@@ -3897,6 +3899,8 @@ region
 * o 0 hasta 65336
 
 ### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [mode7_stop()](mode7_stop)
+
+Elimina la ventana de modo 7 cuyo número (del 0 al 9) se pasa como parámetro. Este número de m7 es el que se indicó como primer parámetro en la función mode7_start()
 
 **int** mode7_stop(**int** mode7)
 
