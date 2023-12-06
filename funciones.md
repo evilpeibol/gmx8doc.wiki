@@ -3970,6 +3970,8 @@ region
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8_start()](mode8_start)
 
+Crea una ventana de visualización de un modo 8, es decir, visualiza un mapa de sectores tridimensional.
+
 **int** mode8_start(**int** process_camera_id, **int** mode8 **int** región)
 
 **int** start_mode8(**int** process_camera_id, **int** mode8, **int** region) *-> (alias de mode8_start, solo modo heredado)*
@@ -3985,6 +3987,8 @@ región
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8_stop()](mode8_stop)
 
+Elimina la ventana de modo 8 cuyo número (del 0 al 9) se pasa como parámetro.
+
 **int** mode8_stop(**int** mode8)
 
 **int** stop_mode8(**int** mode8) *-> (alias de stop_mode8, solo modo heredado)*
@@ -3999,6 +4003,8 @@ mode8
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8env_set_color()](mode8env_set_color)
 
+Modifica el color del ambiente o niebla de un modo 8.
+
 **int** mode8env_set_color(**int** r, **int** g, **int** b)
 
 **int** set_env_color(**int** r, **int** g, **int** b) *-> (alias de mode8env_set_color, solo modo heredado)*
@@ -4008,6 +4014,8 @@ r, g, b
 * 0 hasta 100 (expresado en %)
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8env_set_fog()](mode8env_set_fog)
+
+Modifica la niebla de un modo 8 iniciado con la función [start_mode8()](start_mode8).
 
 **int** mode8env_set_fog(**int** fog_start, **int** fog_end)
 
@@ -4026,6 +4034,8 @@ fog_end
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8sector_get_height()](mode8sector_get_height)
 
+Obtiene la altura de suelo y techo de un sector de un modo 8.
+
 mode8sector_get_height(**int** sector, **int** \*suelo_altura, **int** \*techo_altura)
 
 get_sector_height(**int** sector, **int** \*suelo_altura, **int** \*techo_altura) *-> (alias de mode8sector_get_height(), solo modo heredado)*
@@ -4036,6 +4046,8 @@ sector
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8sector_get_texture()](mode8sector_get_texture)
 
+Obtiene la luminosidad, y las texturas del suelo y techo de un sector de un modo 8.
+
 mode8sector_get_texture(**int** sector, **int** \*suelo_textura, **int** \*techo_textura, **int** \*luminosidad)
 
 get_sector_texture(**int** sector, **int** \*suelo_textura, **int** \*techo_textura, **int** \*luminosidad) *-> (alias de mode8sector_get_texture(), solo modo heredado)*
@@ -4045,6 +4057,8 @@ sector
 * 0 hasta max sector - 1 definido en el mundo
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8sector_set_height()](mode8sector_set_height)
+
+Modifica la altura del suelo o techo de un sector de un modo 8.
 
 mode8sector_set_height(**int** sector, **int** suelo_altura, **int** techo_altura)
 
@@ -4063,6 +4077,8 @@ techo_altura
 * 0 hasta 4096, -1 = sin cambiar la altura del techo
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8sector_set_texture()](mode8sector_set_texture)
+
+Modifica las texturas de suelo y techo de un sector de un modo 8.
 
 mode8sector_set_texture(**int** sector, **int** suelo_textura, **int** techo_textura, **int** luminosidad)
 
@@ -4089,6 +4105,8 @@ luminosidad
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8wall_get_texture()](mode8wall_get_texture)
 
+Obtiene la luminosidad y la textura de una pared de un modo 8.
+
 mode8wall_get_texture(**int** muro, **int** \*textura, **int** \*luminosidad)
 
 get_wall_texture(**int** muro, **int** \*textura, **int** \*luminosidad) *-> (alias de mode8wall_get_texture(), modo heredado)*
@@ -4098,6 +4116,8 @@ muro
 * 0 hasta max wall - 1 definido en el mundo
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8wall_set_texture()](mode8wall_set_texture)
+
+Modifica la textura de una pared de un modo 8.
 
 mode8wall_set_texture(**int** sector, **int** textura, **int** luminosidad)
 
@@ -4120,6 +4140,8 @@ luminosidad
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8world_get_point()](mode8world_get_point)
 
+Obtiene las coordenadas de un vértice de un mapa de modo 8.
+
 mode8world_get_point(**int** vértice, **int** \*x, **int** \*y)
 
 get_point_m8(**int** vértice, **int** \*x, **int** \*y) *-> (alias de mode8world_get_point(), solo modo heredado)*
@@ -4129,6 +4151,8 @@ vertex
 * 0 hasta max vertex - 1 definido en el mundo
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8world_goto_flag()](mode8world_goto_flag)
+
+Posiciona el proceso actual de un modo 8 en una bandera.
 
 mode8world_goto_flag(**int** flag)
 
@@ -4140,11 +4164,15 @@ flag
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8world_load()](mode8world_load)
 
+Carga un mapa de modo 8.
+
 mode8world_load(**string** archivo)
 
 load_wld(**string** archivo) *-> (alias de mode8world_load(), solo modo heredado)*
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8world_set_point()](mode8world_set_point)
+
+Modifica las coordenadas de un vértice de un mapa tridimensional de modo 8.
 
 mode8world_set_point(**int** vértice, **int** x, **int** y)
 
