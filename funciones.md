@@ -1050,7 +1050,7 @@ Inicia una animación FLI/FLC contenida en el archivo especificado, en las coord
   * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_blend_color (45)
   * solo trabaja en 16/32bits, solo modo moderno -por ahora
-* fx_blend_luminosity (46)
+* fx_blend_luminosidad (46)
   * solo trabaja en 16/32bits, solo modo moderno -por ahora
 * fx_invert (1001)
   * solo trabaja en 16/32bits
@@ -3840,7 +3840,7 @@ Se introducirá la información correspondiente al módulo math de matemáticas.
 
 ## ![icono](imagenes/iconos/32/mode7-evilpeibol.png) Variables de mode7
 
-* int m7_height (= 0) *-> (local, alias of height)*
+* int m7_height (= 0) *-> (local, alias de height)*
 * int m7_angle (= 0) *-> (local)*
 * int m7_fog (= 1) *-> (local)*
 
@@ -3922,3 +3922,238 @@ mode7
 **int** screen_to_mode7(**int** mode7, **int** screenx, **int**   screeny, **int** \*mode7x, **int** \*mode7y)
 
 **int** screen_to_mode7(**int** mode7, **real32** screenx, **real32** screeny, **real32** *mode7x, **real32** \*mode7y) *-> overload 1 (solo modo moderno)*
+
+## ![icono](imagenes/iconos/32/mode8-flaticon.png) Mode8
+
+## ![icono](imagenes/iconos/32/mode8-flaticon.png) Constantes de Mode8
+
+* all_mode8	(-1)
+* c_m8 (3)
+
+## ![icono](imagenes/iconos/32/mode8-flaticon.png) Variables de Mode8
+
+* **int** radius (= 0)
+* **int** m8_height	(= 0)	*-> (local, alias de height)*
+* **int** m8_radius	(= 1)	*-> (local, alias de radius)*
+* **int** m8_nextsector	(= 0)	*-> (local)*
+* **int** m8_sector	(= 1)	*-> (local)*
+* **int** m8_wall	(= 1)	*-> (local)*
+* **int** m8_step	(= 1)	*-> (local)*
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) struct m8[10]
+
+* **int** angle (= 0)
+* **int** camera (= 0)
+* **int** height (= 32)
+* **int** z (= 256)
+
+end
+
+
+## ![icono](imagenes/iconos/32/mode8-flaticon.png) Funciones de Mode8
+
+## ![icono](imagenes/iconos/32/mode8-flaticon.png) Gestión de ventanas de Mode8
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8_set_target()](mode8_set_target)
+
+**int** mode8_set_target(**int** mode8, **int** destino_archivo, **int** destino_gráfico, **int** región)
+
+mode8
+
+* all_mode8 (-1)
+* o 0 hasta 9
+
+region
+
+* -1 = automatic (target_graph como región)
+* o 0 hasta 65336
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8_start()](mode8_start)
+
+**int** mode8_start(**int** process_camera_id, **int** mode8 **int** región)
+
+**int** start_mode8(**int** process_camera_id, **int** mode8, **int** region) *-> (alias de mode8_start, solo modo heredado)*
+
+mode8
+
+* 0 hasta 9
+
+región
+
+* -1 = automatic (screen resolution como región)
+* o 0 hasta 65336
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8_stop()](mode8_stop)
+
+**int** mode8_stop(**int** mode8)
+
+**int** stop_mode8(**int** mode8) *-> (alias de stop_mode8, solo modo heredado)*
+
+mode8
+
+* all_mode8 (-1)
+* o 0 hasta 9
+
+
+## ![icono](imagenes/iconos/32/mode8-flaticon.png) Gestión del entorno de Mode8
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8env_set_color()](mode8env_set_color)
+
+**int** mode8env_set_color(**int** r, **int** g, **int** b)
+
+**int** set_env_color(**int** r, **int** g, **int** b) *-> (alias de mode8env_set_color, solo modo heredado)*
+
+r, g, b
+
+* 0 hasta 100 (expresado en %)
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8env_set_fog()](mode8env_set_fog)
+
+**int** mode8env_set_fog(**int** fog_start, **int** fog_end)
+
+**int** set_fog(**int** fog_start, **int** fog_end) *-> (alias de mode8_set_fog(), solo modo heredado)*
+
+fog_start
+
+* 0 hasta 100 (expresado en %)
+
+fog_end
+
+* 0 hasta 100 (expresado en %)
+
+
+## ![icono](imagenes/iconos/32/mode8-flaticon.png) Gestión de sectores de Mode8
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8sector_get_height()](mode8sector_get_height)
+
+mode8sector_get_height(**int** sector, **int** \*suelo_altura, **int** \*techo_altura)
+
+get_sector_height(**int** sector, **int** \*suelo_altura, **int** \*techo_altura) *-> (alias de mode8sector_get_height(), solo modo heredado)*
+
+sector
+
+* 0 hasta max sector - 1 definido en el mundo
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8sector_get_texture()](mode8sector_get_texture)
+
+mode8sector_get_texture(**int** sector, **int** \*suelo_textura, **int** \*techo_textura, **int** \*luminosidad)
+
+get_sector_texture(**int** sector, **int** \*suelo_textura, **int** \*techo_textura, **int** \*luminosidad) *-> (alias de mode8sector_get_texture(), solo modo heredado)*
+
+sector
+
+* 0 hasta max sector - 1 definido en el mundo
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8sector_set_height()](mode8sector_set_height)
+
+mode8sector_set_height(**int** sector, **int** suelo_altura, **int** techo_altura)
+
+set_sector_height(**int** sector, **int** \*suelo_altura, **int** \*techo_altura) *-> (alias de mode8sector_set_height(), solo modo heredado)*
+
+sector
+
+* 0 hasta max sector - 1 definido en el mundo
+
+suelo_altura
+
+* 0 hasta 4096, -1 = sin cambiar la altura del suelo
+
+techo_altura
+
+* 0 hasta 4096, -1 = sin cambiar la altura del techo
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8sector_set_texture()](mode8sector_set_texture)
+
+mode8sector_set_texture(**int** sector, **int** suelo_textura, **int** techo_textura, **int** luminosidad)
+
+set_sector_texture(**int** sector, **int** suelo_textura, **int** techo_textura, **int** luminosidad) *-> (alias de mode8sector_set_texture(), solo modo heredado)*
+
+sector
+
+* 0 hasta max sector - 1 definido en el mundo
+
+suelo_textura
+
+* 1 hasta max map - 1 código utilizado en fpg de mode8, -1 = sin cambiar la textura del suelo del sector
+
+techo_textura
+
+* 1 hasta max map - 1 código utilizado en fpg de mode8, -1 = sin cambiar la textura del techo del sector
+
+luminosidad
+
+* 0 hasta 15, -1 = sin cambiar la luminosidad del sector
+
+
+## ![icono](imagenes/iconos/32/mode8-flaticon.png) Gestión de muros de Mode8
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8wall_get_texture()](mode8wall_get_texture)
+
+mode8wall_get_texture(**int** muro, **int** \*textura, **int** \*luminosidad)
+
+get_wall_texture(**int** muro, **int** \*textura, **int** \*luminosidad) *-> (alias de mode8wall_get_texture(), modo heredado)*
+
+muro
+
+* 0 hasta max wall - 1 definido en el mundo
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8wall_set_texture()](mode8wall_set_texture)
+
+mode8wall_set_texture(**int** sector, **int** textura, **int** luminosidad)
+
+set_wall_texture(**int** sector, **int** textura, **int** luminosidad) *-> (alias de mode8wall_set_texture(), solo modo heredado)*
+
+muro
+
+* 0 hasta max wall - 1 definido en el mundo
+
+textura
+
+* 1 hasta max map - 1 código utilizado en fpg de mode8, -1 = sin cambiar la textura del muro del sector
+
+luminosidad
+
+* 0 hasta 15, -1 = sin cambiar la luminosidad del muro
+
+
+## ![icono](imagenes/iconos/32/mode8-flaticon.png) Gestión del mundo de Mode8
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8world_get_point()](mode8world_get_point)
+
+mode8world_get_point(**int** vértice, **int** \*x, **int** \*y)
+
+get_point_m8(**int** vértice, **int** \*x, **int** \*y) *-> (alias de mode8world_get_point(), solo modo heredado)*
+
+vertex
+
+* 0 hasta max vertex - 1 definido en el mundo
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8world_goto_flag()](mode8world_goto_flag)
+
+mode8world_goto_flag(**int** flag)
+
+go_to_flag(**int** flag) *-> (alias de mode8world_goto_flag(), solo modo heredado)*
+
+flag
+
+* 0 hasta max flag - 1 definido en el mundo
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8world_load()](mode8world_load)
+
+mode8world_load(**string** archivo)
+
+load_wld(**string** archivo) *-> (alias de mode8world_load(), solo modo heredado)*
+
+### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8world_set_point()](mode8world_set_point)
+
+mode8world_set_point(**int** vértice, **int** x, **int** y)
+
+set_point_m8(**int** vértice, **int** x, **int** y) *-> (alias de mode8world_set_point(), solo modo heredado)*
+
+vértice
+
+* 1 hasta max vertex - 1 definido en el mundo
+
+x, y
+
+* 0 hasta 30200
