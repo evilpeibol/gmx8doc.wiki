@@ -1,5 +1,6 @@
 # Lista de funciones
 
+
 El lenguaje de Gemix está diseñado de manera modular, las capacidades del lenguaje se han repartido entre unos archivos llamados [módulos o librerías](modulo), que son llamados internamente cada vez que se utiliza una [función](function) del mismo.
 
 ## ![icono](imagenes/iconos/32/gemix.png) Constantes del núcleo
