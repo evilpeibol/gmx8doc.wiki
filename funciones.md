@@ -5562,7 +5562,7 @@ volumen
 channel_id
 
 * all_channel (-1)
-* o valor retornado por song_play/song()
+* o valor retornado por song_play()/song()
 
 ### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_unmute()](songchannel_unmute)
 
