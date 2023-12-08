@@ -48,7 +48,7 @@ _gmxsystem_core (19)
 
 _gmxsystem_audio (20)
 
-_gmxsystem_graphics                    (21)
+_gmxsystem_graphics  (21)
 
 gmxcore_legacy (1)
 
@@ -70,9 +70,9 @@ Ordena o desordena una estructura de datos.
 
 modo
 
-* (0)   A-Z (menor a mayor)
-* (1)   Z-A (mayor a menor)
-* (2)   Aleatorio
+* (0) A-Z (menor a mayor)
+* (1) Z-A (mayor a menor)
+* (2) Aleatorio
 
 ## ![icono](imagenes/iconos/32/db-flaticon.png) DBMS
 
@@ -380,7 +380,7 @@ Reserva un bloque de memoria nuevo con el tamaño dado.
 
 ### ![icono](imagenes/iconos/16/memoria-flaticon.png) [memory_set()](memory_set)
 
-**int** memory_set(**bool**   \*destino, **bool** valor, **uint** tamaño)
+**int** memory_set(**bool** \*destino, **bool** valor, **uint** tamaño)
 
 **int** memory_set(**int8** \*destino, **int** valor, **uint** tamaño) _-> (overload 1)_
 
@@ -539,7 +539,7 @@ modo
   * Abrir para lectura comprimida
 * "r+"
   * Abrir para lectura/escritura
-* "r+z"   Abrir para lectura/escritura comprimida
+* "r+z" Abrir para lectura/escritura comprimida
 * "w"
   * Abrir para escritura  
 * "wz"
@@ -2583,7 +2583,7 @@ color
 
 * 0 hasta 255 en 8bits
   * (solo en modo heredado)
-* 0 hasta 65536 or valor retornado por la función rgb function en 16bits
+* 0 hasta 65536 or valor retornado por la función rgb() en 16bits
   * (solo en modo heredado)
 * valor retornado por la función rgb o funciones rgba() en 32bits
 
@@ -2612,9 +2612,9 @@ color
 
 * 0 hasta 255 en 8bits
   * (solo en modo heredado)
-* 0 hasta 65535 en 16bits or values returned by rgb function
+* 0 hasta 65535 en 16bits o valores retornado por rgb()
   * (solo en modo heredado)
-* 0 hasta 16777215 en 32bits or values returned by rgb function
+* 0 hasta 16777215 en 32bits o valores retornado por rgb()
 
 transparencia
 
@@ -2652,9 +2652,9 @@ color
 
 * 0 hasta 255 en 8bits
   * (solo en modo heredado)
-* 0 hasta 65535 en 16bits or values returned by rgb function
+* 0 hasta 65535 en 16bits o valores retornado por rgb()
   * (solo en modo heredado)
-* 0 hasta 16777215 en 32bits or values returned by rgb function
+* 0 hasta 16777215 en 32bits o valores retornado por rgb()
 
 ### ![icono](imagenes/iconos/16/primitiva-flaticon.png) [draw_set_target()](draw_set_target)
 
@@ -2832,7 +2832,7 @@ Avanza el proceso en su ángulo (el que indique la variable local angle) tantos 
 
 **int** advance(**real32** distancia) *-> (overload 1)*
 
-**int** advance(**int** process_id, **int**   distancia) *-> (overload 2)*
+**int** advance(**int** process_id, **int** distancia) *-> (overload 2)*
 
 **int** advance(**int** process_id, **real32** distancia) *-> (overload 3)*
 
@@ -2892,7 +2892,7 @@ Detecta si hay una colisión de tipo caja entre imágenes. Para colisiones de ti
 
 **int** overlap(**int** process_id, type process_overlap)
 
-**int** overlap(**int** x, **int** y, type process)             *-> (overload 2)*
+**int** overlap(**int** x, **int** y, type process) *-> (overload 2)*
 
 **int** overlap(**int** x, **int** y, **int** process_id)
 
@@ -2900,7 +2900,7 @@ Detecta si hay una colisión de tipo caja entre imágenes. Para colisiones de ti
 
 Avanza el proceso en el ángulo indicado tantos puntos como indique la distancia indicada como parámetro.
 
-**int** xadvance(**int**   ángulo, **int** distancia)
+**int** xadvance(**int** ángulo, **int** distancia)
 
 **int** xadvance(**real32** ángulo, **real32** distancia) *-> (overload 1)*
 
@@ -3913,13 +3913,13 @@ mode7
 
 ### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [mode7_to_screen()](mode7_to_screen)
 
-**int** mode7_to_screen(**int** mode7, **int**   x, **int**   y, **int** altura, **int** \*screenx, **int** \*screeny)
+**int** mode7_to_screen(**int** mode7, **int** x, **int** y, **int** altura, **int** \*screenx, **int** \*screeny)
 
 **int** mode7_to_screen(**int** mode7, **real32** x, **real32** y, **int** altura, **real32** \*screenx, **real32** \*screeny) *-> overload 1 (solo modo moderno)*
 
 ### ![icono](imagenes/iconos/16/mode7-evilpeibol.png) [screen_to_mode7()](screen_to_mode7)
 
-**int** screen_to_mode7(**int** mode7, **int** screenx, **int**   screeny, **int** \*mode7x, **int** \*mode7y)
+**int** screen_to_mode7(**int** mode7, **int** screenx, **int** screeny, **int** \*mode7x, **int** \*mode7y)
 
 **int** screen_to_mode7(**int** mode7, **real32** screenx, **real32** screeny, **real32** *mode7x, **real32** \*mode7y) *-> overload 1 (solo modo moderno)*
 
@@ -4257,7 +4257,7 @@ Determina si, dentro de un mapa de búsqueda, se puede ir en linea recta hasta u
 * **int** x1 (= 0)
 * **int** y1 (= 0)
 * **int** z (= 512)
-* **int** alpha   (= 255, solo trabaja en 16/32 bits)
+* **int** alpha (= 255, solo trabaja en 16/32 bits)
 * **int** visible (= 1)
 
 end
@@ -4309,7 +4309,7 @@ Crea una ventana de scroll, en la que se realizará una panorámica sobre un gr�
 **int** scroll_start(**int** scroll, **int** fpg_id, **int** grapg_id, **int** graph_back_id, **int** region, **int** flags)
 
 **int** scroll_start(**int** scroll, **int** fpg_id, **int** grapg_id, **int** graph_back_id,
-      int region, int flags, int scroll_mode) *-> (overload 1)*
+ int region, int flags, int scroll_mode) *-> (overload 1)*
 
 **int** start_scroll(**int** scroll, **int** fpg_id, **int** grapg_id, **int** graph_back_id, **int** region, **int** flags) *-> (alias de scroll_start(), solo modo heredado)*
 
@@ -4358,7 +4358,7 @@ scroll
 
 **int** scroll_to_screen(**int** scroll, **real32** x, **real32** y, **real32** \*screenx, **real32** \*screeny) *-> overload 1 (solo modo moderno)*
 
-**int** screen_to_scroll(**int** scroll, **int** screenx, **int**   screeny, **int** \*scrollx, **int** \*scrolly)
+**int** screen_to_scroll(**int** scroll, **int** screenx, **int** screeny, **int** \*scrollx, **int** \*scrolly)
 
 **int** screen_to_scroll(**int** scroll, **real32** screenx, **real32** screeny, **real32** \*scrollx, **real32** \*scrolly) *-> overload 1 (solo modo moderno)*
 
@@ -4479,3 +4479,1096 @@ Gestión de anfitrión/pares.
 ### ![icono](imagenes/iconos/16/socket-flaticon.png) [socket_get_errormsg()](socket_get_errormsg)
 
 **string** socket_get_errormsg()
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Sonido
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Constantes de sonido
+
+* all_sound (-1)
+* all_song (-1)
+* all_cd (-1)
+* all_channel (-1)
+* fast_mixer (1) *-> (for only setup audio structure, solo modo herado)*
+* quality_mixer (2) *-> (for only setup audio structure, solo modo herado)*
+* sound_bits_8 (8) *-> (for only setup audio structure, solo modo herado)*
+* sound_bits_16 (16) *-> (for only setup audio structure, solo modo herado)*
+* audio_driver_default (0)
+* audio_mixer_maxinterpolation (-1)
+* audio_mixer_nointerpolation (0)
+* audio_mixer_linearinterpolation (1)
+* audio_mixer_cubicinterpolation (2)
+* audio_mixer_splineinterpolation (3)
+* audio_rate_8000 (8000)
+* audio_rate_11025 (11025)
+* audio_rate_22050 (22050)
+* audio_rate_33075 (33075)
+* audio_rate_44100 (44100)
+* audio_rate_48000 (48000)
+* audio_rate_65535 (65535)
+* audio_rate_96000 (96000)
+* audio_rate_192000 (192000)
+* audio_bits_8 (8)
+* audio_bits_16 (16)
+* audio_bits_24 (24)
+* audio_bits_32 (32)
+* audio_bits_32real32 (33)
+* audio_speaker_mono (1)
+* audio_speaker_stereo (2)
+* refresh_audio_engine (0)
+* refresh_audio_volume (1)
+* cd_playonce (0)*(solo modo herado)*
+* cd_playcontinuous (1)*(solo modo herado)*
+* cd_playlooped (2)*(solo modo herado)*
+* cd_playcontinuouslooped (3)*(solo modo herado)*
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Typedefs de sonido
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Uso de sonido
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) type audio_cpu_usage
+
+* **real32** dsp
+* **real32** stream
+* **real32** geometry
+* **real32** update
+* **real32** total
+
+end
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) type audio_memory_usage (solo modo herado por el momento)
+
+* **uint32** other
+* **uint32** stringdata
+* **uint32** system
+* **uint32** plugins
+* **uint32** output
+* **uint32** channel
+* **uint32** channelgroup
+* **uint32** codec
+* **uint32** file
+* **uint32** sound
+* **uint32** secondaryram
+* **uint32** soundgroup
+* **uint32** streambuffer
+* **uint32** dspconnection
+* **uint32** dsp
+* **uint32** dspcodec
+* **uint32** profile
+* **uint32** recordbuffer
+* **uint32** reverb
+* **uint32** reverbchannelprops
+* **uint32** geometry
+* **uint32** syncpoint
+* **uint32** eventsystem
+* **uint32** musicsystem
+* **uint32** fev
+* **uint32** memoryfsb
+* **uint32** eventproject
+* **uint32** eventgroupi
+* **uint32** soundbankclass
+* **uint32** soundbanklist
+* **uint32** streaminstance
+* **uint32** sounddefclass
+* **uint32** sounddefdefclass
+* **uint32** sounddefpool
+* **uint32** reverbdef
+* **uint32** eventreverb
+* **uint32** eventinstance
+* **uint32** eventinstance_complex
+* **uint32** eventinstance_simple
+* **uint32** eventinstance_layer
+* **uint32** eventinstance_sound
+* **uint32** eventenvelope
+* **uint32** eventenvelopedef
+* **uint32** eventparameter
+* **uint32** eventcategory
+* **uint32** eventenvelopepoint
+* **uint32** eventinstancepool
+
+ end
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Variables de sonido
+
+**int** channel[352]  (= 0)**(solo modo herado)**
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) struct audio_setup
+
+* **int** driver (= 0)
+* **int** mixer (= 1)
+* **int** mixerbuffer (= 1024)
+* **int** mixerlatency (= 4)
+* **int** streambuffer (= 16384)
+* **int** rate (= 44100)
+* **int** bits (= 16)
+* **int** speaker (= 2)
+* **int** sound_channels (= 64)
+* **int** song_channels (= 1)
+* **int** cd_channels (= 1)(solo modo herado)
+* **int** master_volume (= 256)
+* **int** sound_volume (= 256)
+* **int** song_volume (= 256)
+* **int** cdaudio_volume (= 256)(solo modo herado)
+
+ end
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Antigua estructura del sistema de sonido (añadida por compatibilidad)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) struct setup (solo modo herado)
+
+* **int** card (= 0) *(obsoleto - no usado)*
+* **int** port (= 0) *(obsoleto - no usado)*
+* **int** irq (= 0) *(obsoleto - no usado)*
+* **int** dma (= 0) *(obsoleto - no usado)*
+* **int** dma2 (= 0) *(obsoleto - no usado)*
+* **int** mixer (= 1)
+* **int** rate (= 44100)
+* **int** bits (= 16)
+* **int** master (= 15)
+* **int** sound_fx (= 15)
+* **int** cd_audio (= 15)
+
+end
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Funciones de sonido
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Gestión de audio y configuración
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [audio_get_memoryusage()](audio_get_memoryusage)
+
+**uint32** audio_get_memoryusage(audio_memory_usage \*memusage)(solo modo herado por el momento)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [audio_is_muted()](audio_is_muted)
+
+**int** audio_is_muted()
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [audio_mute()](audio_mute)
+
+**int** audio_mute()
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [audio_refresh_setup()](audio_refresh_setup)
+
+**int** audio_refresh_setup() *-> (actualizar motor + volume)*
+
+**int** audio_refresh_setup(**int** refresco_tipo) *-> (overload 1)*
+
+refresco_tipo
+
+* refresh_audio_engine (0)
+* refresh_audio_volume (1)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [audio_unmute()](audio_unmute)
+
+**int** audio_unmute()
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [reset_sound()](reset_sound)
+
+**int** reset_sound()(solo modo herado)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [set_volume()](set_volume)
+
+**int** set_volume()(solo modo herado)
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Administración de recursos de sonido (pcm/wav/mp2/mp3/ogg)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [load_pcm()](load_pcm)
+
+**int** load_pcm(**string** archivonombre **int** loop)(solo modo herado)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [load_wav()](load_wav)
+
+**int** load_wav(**string** archivonombre, **int** loop)(solo modo herado)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_format()](sound_get_format)
+
+**string** sound_get_format(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_frequency()](sound_get_frequency)
+
+**int** sound_get_frequency(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_length()](sound_get_length)
+
+**int** sound_get_length(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_lengthms()](sound_get_lengthms)
+
+**int** sound_get_lengthms(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_loop()](sound_get_loop)
+
+**int** sound_get_loop(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_loopcount()](sound_get_loopcount)
+
+**int** sound_get_loopcount(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_memoryusage()](sound_get_memoryusage)
+
+**uint32** sound_get_memoryusage(**int** sound_id, audio_memory_usage \*memusage)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_name()](sound_get_name)
+
+**string** sound_get_name(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_pan()](sound_get_pan)
+
+**int** sound_get_pan(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_size()](sound_get_size)
+
+**int** sound_get_size(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_speed()](sound_get_speed)
+
+**int** sound_get_speed(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_type()](sound_get_type)
+
+**string** sound_get_type(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_get_volume()](sound_get_volume)
+
+**int** sound_get_volume(**int** sound_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_load()](sound_load)
+
+**int** sound_load(**string** archivonombre, **int** loop)
+
+**int** sound_load(**string** archivonombre)  *-> (overload 1, loop por defecto = 0)*
+
+**int** sound_load(**string** archivonombre, **int** loop, **int** loopcount) *-> (overload 2, loopcount 0 = infinito)*
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_play()](sound_play)
+
+**int** sound_play(**int** sound_id, **int** volumen, **int** velocidad)
+
+**int** sound_play(**int** sound_id) *-> (overload 1)*
+
+**int** sound_play(**int** sound_id, **int** canal) *-> (overload 2)*
+
+**int** sound_play(**int** sound_id, **int** volumen, **int** velocidad, **int** loop)  *-> (overload 3)*
+
+**int** sound_play(**int** sound_id, **int** volumen, **int** velocidad, **int** loop, **int** loopcount) *-> (overload 4)*
+
+**int** sound_play(**int** sound_id, **int** volumen, **int** velocidad, **int** loop, **int** loopcount, **int** canal) *-> (overload 5)*
+
+**int** sound(**int** sound_id, **int** volumen, **int** speed) *-> (alias de sound_play(), solo modo herado)*
+
+loop
+
+* -1 = utilizar valores establecidos por sound_load() o sound_set_loop()
+* 0 = no looping
+* 1 = looping
+
+loopcount
+
+* -1 = utilizar valores establecidos por sound_load() o sound_set_loopcount()
+* 0 = infinito looping
+* n = n looping
+
+volumen
+
+* 0 hasta 256 (256 volumen normal)
+
+velocidad
+
+* 0 hasta 1024 (256 standard speed)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_reserve_channels()](sound_reserve_channels)
+
+**int** sound_reserve_channels(**int** channels)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_set_loop()](sound_set_loop)
+
+**int** sound_set_loop(**int** sound_id, **int** loop, **int** update_channels)
+
+loop
+
+ 0 = no looping
+ 1 = looping
+
+update_channels
+
+ 0 = no update sound channels playing
+ 1 = update sound channels playing
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_set_loopcount()](sound_set_loopcount)
+
+**int** sound_set_loopcount(**int** sound_id, **int** loopcount, **int** update_channels)
+
+loopcount
+
+ 0 = infinite looping
+ n = n looping
+
+update_channels
+
+ 0 = no update sound channels playing
+ 1 = update sound channels playing
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_set_pan()](sound_set_pan)
+
+**int** sound_set_pan(**int** sound_id, **int** pan, **int** update_channels)
+
+pan
+
+ 0 hasta 512 (256 panning estándar)
+
+update_channels
+
+* 0 = no actualizar canales de sonido reproduciéndose
+* 1 = actualizar canales de sonido reproduciéndose
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_set_speed()](sound_set_speed)
+
+**int** sound_set_speed(**int** sound_id, **int** velocidad, **int** update_channels)
+
+velocidad
+
+* 0 hasta 1024 (256 velocidad estándar)
+
+update_channels
+
+* 0 = no actualizar canales de sonido reproduciéndose
+* 1 = actualizar canales de sonido reproduciéndose
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_set_volume()](sound_set_volume)
+
+**int** sound_set_volume(**int** sound_id, **int** volumen, **int** update_channels)
+
+volumen
+
+* 0 hasta 256 (256 volumen estándar)
+
+update_channels
+
+* 0 = no actualizar canales de sonido reproduciéndose
+* 1 = actualizar canales de sonido reproduciéndose
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [unload_pcm()](unload_pcm)
+
+**int** unload_pcm(**int** sound_id)(solo modo herado)
+
+sound_id
+
+* all_sound (-1)
+* o valor retornado por la función load_pcm()
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [sound_unload()](sound_unload)
+
+**int** sound_unload(**int** sound_id)
+
+sound_id
+
+* all_sound (-1)
+* o valor retornado por la función load_pcm()/load_wav()/sound_load()
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [unload_wav()](unload_wav)
+
+**int** unload_wav(**int** sound_id)(solo modo herado)
+
+sound_id
+
+* all_sound (-1)
+* o valor retornado por la función load_wav()
+
+## ![icono](imagenes/iconos/32/sound-flaticon.png) Gestión de canal de sonido
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [change_channel()](change_channel)
+
+**int** change_channel(**int** channel_id, **int** volumen, **int** pan)(solo modo herado)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_change()](soundchannel_change)
+
+**int** soundchannel_change(**int** channel_id, **int** volumen, **int** velocidad)
+
+**int** change_sound(**int** channel_id, **int** volumen, **int** velocidad) *-> (alias de soundchannel_change(), solo modo herado)*
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_fade()](soundchannel_fade)
+
+**int** soundchannel_fade(**int** channel_id, **int** fade_type, **int** ms)
+
+fade_type
+
+* 0 = fade out
+* 1 = fade in
+
+ms
+
+* 0 = fade inmediato
+* n = n ms (1000 = 1 second)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_fade_in()](soundchannel_fade_in)
+
+**int** soundchannel_fade_in(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_fade_out()](soundchannel_fade_out)
+
+**int** soundchannel_fade_out(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_frequency()](soundchannel_get_frequency)
+
+**int** soundchannel_get_frequency(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_loop()](soundchannel_get_loop)
+
+**int** soundchannel_get_loop(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_loopcount()](soundchannel_get_loopcount)
+
+**int** soundchannel_get_loopcount(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_memoryusage()](soundchannel_get_memoryusage)
+
+**uint32** soundchannel_get_memoryusage(**int** channel_id, audio_memory_usage \*memusage)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_pan()](soundchannel_get_pan)
+
+**int** soundchannel_get_pan(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_pos()](soundchannel_get_pos)
+
+**int** soundchannel_get_pos(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_sound()](soundchannel_get_sound)
+
+**int** soundchannel_get_sound(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_speed()](soundchannel_get_speed)
+
+**int** soundchannel_get_speed(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_time()](soundchannel_get_time)
+
+**int** soundchannel_get_time(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_timems()](soundchannel_get_timems)
+
+**int** soundchannel_get_timems(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_volume()](soundchannel_get_volume)
+
+**int** soundchannel_get_volume(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_is_fading()](soundchannel_is_fading)
+
+**int** soundchannel_is_fading(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_is_muted()](soundchannel_is_muted)
+
+**int** soundchannel_is_muted(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_is_paused()](soundchannel_is_paused)
+
+**int** soundchannel_is_paused(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_is_playing()](soundchannel_is_playing)
+
+**int** soundchannel_is_playing(**int** channel_id)
+
+**int** is_playing_sound(**int** channel_id) *-> (alias de soundchannel_is_playing(), solo modo herado)*
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_mute()](soundchannel_mute)
+
+**int** soundchannel_mute(**int** channel_id)
+
+channel_id
+
+* all_channel (-1)
+* o valor retornado por la función sound_play()
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_pause()](soundchannel_pause)
+
+**int** soundchannel_pause(**int** channel_id)
+
+channel_id
+
+* all_channel (-1)
+* o valor retornado por la función sound_play()
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_resume()](soundchannel_resume)
+
+**int** soundchannel_resume(**int** channel_id)
+
+channel_id
+
+ all_channel (-1)
+ o valor retornado por la función sound_play()
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_loop()](soundchannel_set_loop)
+
+**int** soundchannel_set_loop(**int** channel_id, **int** loop)
+
+loop
+
+* 0 = no looping
+* 1 = looping (predeterminado infinito o establecido por sound_set_loopcount)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_loopcount()](soundchannel_set_loopcount)
+
+**int** soundchannel_set_loopcount(**int** channel_id, **int** loopcount)
+
+loopcount
+
+* 0 = looping infinito
+* n = n looping
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_pan()](soundchannel_set_pan)
+
+**int** soundchannel_set_pan(**int** channel_id, **int** pan)
+
+pan
+
+* 0 hasta 512 (256 panning estándar)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_pos()](soundchannel_set_pos)
+
+**int** soundchannel_set_pos(**int** channel_id, **int** pos)
+
+pos
+
+* 0 hasta max value retornado por sound_get_size - 1
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_speed()](soundchannel_set_speed)
+
+**int** soundchannel_set_speed(**int** channel_id, **int** velocidad)
+
+velocidad
+
+* 0 hasta 1024 (256 velocidad estándar)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_time()](soundchannel_set_time)
+
+**int** soundchannel_set_time(**int** channel_id, **int** tiempo)
+
+tiempo
+
+* 0 hasta max value retornada por sound_get_length - 1
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_timems()](soundchannel_set_timems)
+
+**int** soundchannel_set_timems(**int** channel_id, **int** timems)
+
+timems
+
+* 0 hasta max value retornado por sound_get_lengthms - 1
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_volume()](soundchannel_set_volume)
+
+**int** soundchannel_set_volume(**int** channel_id, **int** volumen)
+
+volumen
+
+* 0 hasta 256 (256 volumen estándar)
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_stop()](soundchannel_stop)
+
+**int** soundchannel_stop(**int** channel_id)
+
+**int** stop_sound(**int** channel_id) *-> (alias de soundchannel_stop(), solo modo herado)*
+
+channel_id
+
+* all_channel (-1)
+* o valor retornado por la función sound_play()
+
+### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_unmute()](soundchannel_unmute)
+
+**int** soundchannel_unmute(**int** channel_id)
+
+channel_id
+
+* all_channel (-1)
+* o valor retornado por la función sound_play()
+
+## ![icono](imagenes/iconos/32/song-flaticon.png) Gestión de recursos de canción (wav/mp2/mp3/ogg/mod/s3m/xm/it/mid)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_channelvolume()](song_get_channelvolume)
+
+**int** song_get_channelvolume(**int** song_id, **int** channel_num)
+
+channel_num
+
+* 0 hasta valor retornado por song_get_numchannels - 1;
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_format()](song_get_format)
+
+**string** song_get_format(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_frequency()](song_get_frequency)
+
+**int** song_get_frequency(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_length()](song_get_length)
+
+**int** song_get_length(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_lengthms()](song_get_lengthms)
+
+**int** song_get_lengthms(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_loop()](song_get_loop)
+
+**int** song_get_loop(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_loopcount()](song_get_loopcount)
+
+**int** song_get_loopcount(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_memoryusage()](song_get_memoryusage)
+
+**uint32** song_get_memoryusage(**int** song_id, audio_memory_usage \*memusage)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_name()](song_get_name)
+
+**string** song_get_name(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_numchannels()](song_get_numchannels)
+
+**int** song_get_numchannels(**int** song_id)
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_numorders()](song_get_numorders)
+
+**int** song_get_numorders(**int** song_id)
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_numpatterns()](song_get_numpatterns)
+
+**int** song_get_numpatterns(**int** song_id)
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_pan()](song_get_pan)
+
+**int** song_get_pan(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_pansep()](song_get_pansep)
+
+**int** song_get_pansep(**int** song_id)
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_size()](song_get_size)
+
+**int** song_get_size(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_speed()](song_get_speed)
+
+**int** song_get_speed(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_type()](song_get_type)
+
+**string**  song_get_type(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_get_volume()](song_get_volume)
+
+**int** song_get_volume(**int** song_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_is_channelmuted()](song_is_channelmuted)
+
+**int** song_is_channelmuted(**int** song_id, **int** channel_num)
+
+channel_num
+
+* 0 hasta valor retornado por song_get_numchannels - 1;
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_load()](song_load)
+
+**int** song_load(**string** archivonombre, **int** loop)
+
+**int** song_load(**string** archivonombre)  *-> (overload 1, loop default = 0)*
+
+**int** song_load(**string** archivonombre, **int** loop, **int** loopcount) *-> (overload 2, loopcount 0 = infinito)*
+
+**int** load_song(**string** archivonombre, **int** loop) *-> (alias de song_load, solo modo herado)*
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_mutechannel()](song_mutechannel)
+
+**int** song_mutechannel(**int** song_id, **int** channel_num)
+
+song_id
+
+* all_song (-1)
+* o valor retornado por song_play()
+
+channel_num
+
+* 0 hasta valor retornado por song_get_numchannels - 1;
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_play()](song_play)
+
+**int** song_play(**int** song_id)
+
+**int** song_play(**int** song_id, **int** loop)  *-> (overload 1)
+
+**int** song_play(**int** song_id, **int** loop, **int** loopcount) -> (overload 2)*
+
+**int** song(**int** song_id)  *-> (alias de song_play(), solo modo herado)*
+
+loop
+
+* -1 = utilizar valores establecidos por song_load() o song_set_loop()
+* 0 = no looping
+* 1 = looping
+
+loopcount
+
+* -1 = utilizar valores establecidos por song_load() o song_set_loopcount()
+* 0 = looping infinito
+* n = n looping
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_set_channelvolume()](song_set_channelvolume)
+
+**int** song_set_channelvolume(**int** song_id, **int** channel_num, **int** volumen)
+
+song_id
+
+* all_song (-1)
+* o valor retornado por song_play()
+
+channel_num
+
+* 0 hasta valor retornado por song_get_numchannels - 1;
+
+volumen
+
+* 0 hasta 256 (256 volumen estándar)
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_set_loop()](song_set_loop)
+
+**int** song_set_loop(**int** song_id, **int** loop, **int** update_channels)
+
+loop
+
+* 0 = no looping
+* 1 = looping
+
+update_channels
+
+* 0 = no se reproducen canales de canciones actulizados
+* 1 = reproducir canales de canciones actulizados
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_set_loopcount()](song_set_loopcount)
+
+**int** song_set_loopcount(**int** song_id, **int** loopcount, **int** update_channels)
+
+loopcount
+
+* 0 = infinite looping
+* n = n looping
+
+update_channels
+
+* 0 = no se reproducen canales de canciones actulizados
+* 1 = reproducir canales de canciones actulizados
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_set_pan()](song_set_pan)
+
+**int** song_set_pan(**int** song_id, **int** pan, **int** update_channels)
+
+pan
+
+* 0 hasta 512 (256 panning estándar)
+
+update_channels
+
+* 0 = no se reproducen canales de canciones actulizados
+* 1 = reproducir canales de canciones actulizados
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_set_speed()](song_set_speed)
+
+**int** song_set_speed(**int** song_id, **int** velocidad, **int** update_channels)
+
+velocidad
+
+* 0 hasta 1024 (256 velocidad estándar)
+
+update_channels
+
+* 0 = no se reproducen canales de canciones actulizados
+* 1 = reproducir canales de canciones actulizados
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_set_volume()](song_set_volume)
+
+**int** song_set_volume(**int** song_id, **int** volumen, **int** update_channels)
+
+volumen
+
+* 0 hasta 256 (256 volumen estándar)
+
+update_channels
+
+* 0 = no se reproducen canales de canciones actulizados
+* 1 = reproducir canales de canciones actulizados
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_unload()](song_unload)
+
+**int** song_unload(**int** song_id)
+
+**int** unload_song(**int** song_id) *-> (alias de song_unload, solo modo herado)*
+
+song_id
+
+* all_song (-1)
+* o valor retornado por song_load()
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [song_unmutechannel()](song_unmutechannel)
+
+**int** song_unmutechannel(**int** song_id, **int** channel_num)
+
+song_id
+
+* all_song (-1)
+* o valor retornado por song_play()
+
+channel_num
+
+* 0 hasta valor retornado por song_get_numchannels - 1;
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+## ![icono](imagenes/iconos/32/song-flaticon.png) Gestión de canal de canción
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_fade()](songchannel_fade)
+
+**int** songchannel_fade(**int** channel_id, **int** fade_type, **int** ms)
+
+fade_type
+
+* 0 = fade out
+* 1 = fade in
+
+ms
+
+* 0 = fade inmediatamente
+* n = n ms (1000 = 1 segundo)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_fade_in()](songchannel_fade_in)
+
+**int** songchannel_fade_in(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_fade_out()](songchannel_fade_out)
+
+**int** songchannel_fade_out(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_frequency()](songchannel_get_frequency)
+
+**int** songchannel_get_frequency(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_loop()](songchannel_get_loop)
+
+**int** songchannel_get_loop(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_loopcount()](songchannel_get_loopcount)
+
+**int** songchannel_get_loopcount(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_memoryusage()](songchannel_get_memoryusage)
+
+**uint32** songchannel_get_memoryusage(**int** channel_id, audio_memory_usage \*memusage)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_numrows()](songchannel_get_numrows)
+
+**int** songchannel_get_numrows(**int** channel_id)
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_order()](songchannel_get_order)
+
+**int** songchannel_get_order(**int** channel_id)
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_pan()](songchannel_get_pan)
+
+**int** songchannel_get_pan(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_pattern()](songchannel_get_pattern)
+
+**int** songchannel_get_pattern(**int** channel_id)
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_pos()](songchannel_get_pos)
+
+**int** songchannel_get_pos()
+
+**int** songchannel_get_pos(**int** channel_id) *-> (overload 1)*
+
+**int** get_song_pos() *-> (alias de songchannel_get_pos(), solo modo herado)*
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_row()](songchannel_get_row)
+
+**int** songchannel_get_row()
+
+**int** songchannel_get_row(**int** channel_id) *-> (overload 1)*
+
+**int** get_song_line() *-> (alias de songchannel_get_row(), solo modo herado)*
+
+**Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_song()](songchannel_get_song)
+
+**int** songchannel_get_song(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_speed()](songchannel_get_speed)
+
+**int** songchannel_get_speed(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_time()](songchannel_get_time)
+
+**int** songchannel_get_time(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_timems()](songchannel_get_timems)
+
+**int** songchannel_get_timems(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_volume()](songchannel_get_volume)
+
+**int** songchannel_get_volume(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_is_fading()](songchannel_is_fading)
+
+**int** songchannel_is_fading(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_is_muted()](songchannel_is_muted)
+
+**int** songchannel_is_muted(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_is_paused()](songchannel_is_paused)
+
+**int** songchannel_is_paused(**int** channel_id)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_is_playing()](songchannel_is_playing)
+
+**int** songchannel_is_playing()
+
+**int** songchannel_is_playing(**int** channel_id) *-> (overload 1)*
+
+**int** is_playing_song() *-> (alias de songchannel_is_playing(), solo modo herado)*
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_mute()](songchannel_mute)
+
+**int** songchannel_mute(**int** channel_id)
+
+channel_id
+
+* all_channel (-1)
+* o valor retornado por song_play()
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_pause()](songchannel_pause)
+
+**int** songchannel_pause(**int** channel_id)
+
+channel_id
+
+* all_channel (-1)
+* o valor retornado por song_play()
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_resume()](songchannel_resume)
+
+**int** songchannel_resume(**int** channel_id)
+
+channel_id
+
+* all_channel (-1)
+* o valor retornado por song_play()
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_loop()](songchannel_set_loop)
+
+**int** songchannel_set_loop(**int** channel_id, **int** loop)
+
+loop
+
+* 0 = no looping
+* 1 = looping (por defecto infinito o definido por song_set_loopcount)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_loopcount()](songchannel_set_loopcount)
+
+**int** songchannel_set_loopcount(**int** channel_id, **int** loopcount)
+
+loopcount
+
+* 0 = looping infinito
+* n = n looping
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_pan()](songchannel_set_pan)
+
+**int** songchannel_set_pan(**int** channel_id, **int** pan)
+
+pan
+
+* 0 hasta 512 (256 panning estándar)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_pos()](songchannel_set_pos)
+
+**int** songchannel_set_pos(**int** pos)
+
+**int** songchannel_set_pos(**int** channel_id, **int** pos) *-> (overload 1)*
+
+**int** set_song_pos(**int** pos) *-> (alias de songchannel_set_pos(), solo modo herado)*
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_speed()](songchannel_set_speed)
+
+**int** songchannel_set_speed(**int** channel_id, **int** velocidad)
+
+velocidad
+
+* 0 hasta 1024 (256 velocidad estándar)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_time()](songchannel_set_time)
+
+**int** songchannel_set_time(**int** channel_id, **int** tiempo)
+
+tiempo
+
+* 0 hasta max value retornado por song_get_length - 1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_timems()](songchannel_set_timems)
+
+**int** songchannel_set_timems(**int** channel_id, **int** tiempoms)
+
+tiempoms
+
+* 0 hasta max value retornado por song_get_lengthms - 1
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_volume()](songchannel_set_volume)
+
+**int** songchannel_set_volume(**int** channel_id, **int** volumen)
+
+volumen
+
+* 0 hasta 256 (256 volumen estándar)
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_stop()](songchannel_stop)
+
+**int** songchannel_stop()
+
+**int** songchannel_stop(**int** channel_id) *-> (overload 1)*
+
+**int** stop_song() *-> (alias de songchannel_stop(), solo modo herado)*
+
+channel_id
+
+* all_channel (-1)
+* o valor retornado por song_play/song()
+
+### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_unmute()](songchannel_unmute)
+
+**int** songchannel_unmute(**int** channel_id)
+
+channel_id
+
+* all_channel (-1)
+* o valor retornado por song_play/song()
