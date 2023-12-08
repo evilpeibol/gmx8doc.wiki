@@ -4872,19 +4872,19 @@ sound_id
 * all_sound (-1)
 * o valor retornado por la función load_wav()
 
-## ![icono](imagenes/iconos/32/sound-flaticon.png) Gestión de canal de sonido
+## ![icono](imagenes/iconos/32/channel-flaticon.png) Gestión de canal de sonido
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [change_channel()](change_channel)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [change_channel()](change_channel)
 
 **int** change_channel(**int** channel_id, **int** volumen, **int** pan)(solo modo heredado)
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_change()](soundchannel_change)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_change()](soundchannel_change)
 
 **int** soundchannel_change(**int** channel_id, **int** volumen, **int** velocidad)
 
 **int** change_sound(**int** channel_id, **int** volumen, **int** velocidad) *-> (alias de soundchannel_change(), solo modo heredado)*
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_fade()](soundchannel_fade)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_fade()](soundchannel_fade)
 
 **int** soundchannel_fade(**int** channel_id, **int** fade_type, **int** ms)
 
@@ -4898,77 +4898,77 @@ ms
 * 0 = fade inmediato
 * n = n ms (1000 = 1 second)
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_fade_in()](soundchannel_fade_in)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_fade_in()](soundchannel_fade_in)
 
 **int** soundchannel_fade_in(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_fade_out()](soundchannel_fade_out)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_fade_out()](soundchannel_fade_out)
 
 **int** soundchannel_fade_out(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_frequency()](soundchannel_get_frequency)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_get_frequency()](soundchannel_get_frequency)
 
 **int** soundchannel_get_frequency(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [soundchannel_get_loop()](soundchannel_get_loop)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [soundchannel_get_loop()](soundchannel_get_loop)
 
 **int** soundchannel_get_loop(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [soundchannel_get_loopcount()](soundchannel_get_loopcount)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [soundchannel_get_loopcount()](soundchannel_get_loopcount)
 
 **int** soundchannel_get_loopcount(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/memoria-flaticon.png) [soundchannel_get_memoryusage()](soundchannel_get_memoryusage)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/memoria-flaticon.png) [soundchannel_get_memoryusage()](soundchannel_get_memoryusage)
 
 **uint32** soundchannel_get_memoryusage(**int** channel_id, audio_memory_usage \*memusage)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_pan()](soundchannel_get_pan)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_get_pan()](soundchannel_get_pan)
 
 **int** soundchannel_get_pan(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_pos()](soundchannel_get_pos)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_get_pos()](soundchannel_get_pos)
 
 **int** soundchannel_get_pos(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_sound()](soundchannel_get_sound)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_get_sound()](soundchannel_get_sound)
 
 **int** soundchannel_get_sound(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_speed()](soundchannel_get_speed)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_get_speed()](soundchannel_get_speed)
 
 **int** soundchannel_get_speed(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_time()](soundchannel_get_time)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_get_time()](soundchannel_get_time)
 
 **int** soundchannel_get_time(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_get_timems()](soundchannel_get_timems)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_get_timems()](soundchannel_get_timems)
 
 **int** soundchannel_get_timems(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [soundchannel_get_volume()](soundchannel_get_volume)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [soundchannel_get_volume()](soundchannel_get_volume)
 
 **int** soundchannel_get_volume(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_is_fading()](soundchannel_is_fading)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_is_fading()](soundchannel_is_fading)
 
 **int** soundchannel_is_fading(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_is_muted()](soundchannel_is_muted)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_is_muted()](soundchannel_is_muted)
 
 **int** soundchannel_is_muted(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/pause-flaticon.png) [soundchannel_is_paused()](soundchannel_is_paused)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/pause-flaticon.png) [soundchannel_is_paused()](soundchannel_is_paused)
 
 **int** soundchannel_is_paused(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/play-flaticon.png) [soundchannel_is_playing()](soundchannel_is_playing)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/play-flaticon.png) [soundchannel_is_playing()](soundchannel_is_playing)
 
 **int** soundchannel_is_playing(**int** channel_id)
 
 **int** is_playing_sound(**int** channel_id) *-> (alias de soundchannel_is_playing(), solo modo heredado)*
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_mute()](soundchannel_mute)
+### ![icono](imagenes/iconos/16/channel-flaticon.png)  [soundchannel_mute()](soundchannel_mute)
 
 **int** soundchannel_mute(**int** channel_id)
 
@@ -4977,7 +4977,7 @@ channel_id
 * all_channel (-1)
 * o valor retornado por la función sound_play()
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/pause-flaticon.png) [soundchannel_pause()](soundchannel_pause)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/pause-flaticon.png) [soundchannel_pause()](soundchannel_pause)
 
 **int** soundchannel_pause(**int** channel_id)
 
@@ -4986,7 +4986,7 @@ channel_id
 * all_channel (-1)
 * o valor retornado por la función sound_play()
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_resume()](soundchannel_resume)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_resume()](soundchannel_resume)
 
 **int** soundchannel_resume(**int** channel_id)
 
@@ -4995,7 +4995,7 @@ channel_id
  all_channel (-1)
  o valor retornado por la función sound_play()
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [soundchannel_set_loop()](soundchannel_set_loop)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [soundchannel_set_loop()](soundchannel_set_loop)
 
 **int** soundchannel_set_loop(**int** channel_id, **int** loop)
 
@@ -5004,7 +5004,7 @@ loop
 * 0 = no looping
 * 1 = looping (predeterminado infinito o establecido por sound_set_loopcount)
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [soundchannel_set_loopcount()](soundchannel_set_loopcount)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [soundchannel_set_loopcount()](soundchannel_set_loopcount)
 
 **int** soundchannel_set_loopcount(**int** channel_id, **int** loopcount)
 
@@ -5013,7 +5013,7 @@ loopcount
 * 0 = looping infinito
 * n = n looping
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_pan()](soundchannel_set_pan)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_set_pan()](soundchannel_set_pan)
 
 **int** soundchannel_set_pan(**int** channel_id, **int** pan)
 
@@ -5021,7 +5021,7 @@ pan
 
 * 0 hasta 512 (256 panning estándar)
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_pos()](soundchannel_set_pos)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_set_pos()](soundchannel_set_pos)
 
 **int** soundchannel_set_pos(**int** channel_id, **int** pos)
 
@@ -5029,7 +5029,7 @@ pos
 
 * 0 hasta max value retornado por sound_get_size - 1
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_speed()](soundchannel_set_speed)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_set_speed()](soundchannel_set_speed)
 
 **int** soundchannel_set_speed(**int** channel_id, **int** velocidad)
 
@@ -5037,7 +5037,7 @@ velocidad
 
 * 0 hasta 1024 (256 velocidad estándar)
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_time()](soundchannel_set_time)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_set_time()](soundchannel_set_time)
 
 **int** soundchannel_set_time(**int** channel_id, **int** tiempo)
 
@@ -5045,7 +5045,7 @@ tiempo
 
 * 0 hasta max value retornada por sound_get_length - 1
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_set_timems()](soundchannel_set_timems)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_set_timems()](soundchannel_set_timems)
 
 **int** soundchannel_set_timems(**int** channel_id, **int** timems)
 
@@ -5053,7 +5053,7 @@ timems
 
 * 0 hasta max value retornado por sound_get_lengthms - 1
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [soundchannel_set_volume()](soundchannel_set_volume)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [soundchannel_set_volume()](soundchannel_set_volume)
 
 **int** soundchannel_set_volume(**int** channel_id, **int** volumen)
 
@@ -5061,7 +5061,7 @@ volumen
 
 * 0 hasta 256 (256 volumen estándar)
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) ![icono](imagenes/iconos/16/stop-flaticon.png) [soundchannel_stop()](soundchannel_stop)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/stop-flaticon.png) [soundchannel_stop()](soundchannel_stop)
 
 **int** soundchannel_stop(**int** channel_id)
 
@@ -5072,7 +5072,7 @@ channel_id
 * all_channel (-1)
 * o valor retornado por la función sound_play()
 
-### ![icono](imagenes/iconos/16/sound-flaticon.png) [soundchannel_unmute()](soundchannel_unmute)
+### ![icono](imagenes/iconos/16/channel-flaticon.png) [soundchannel_unmute()](soundchannel_unmute)
 
 **int** soundchannel_unmute(**int** channel_id)
 
@@ -5169,7 +5169,7 @@ channel_num
 
 **int** song_get_volume(**int** song_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [song_is_channelmuted()](song_is_channelmuted)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [song_is_channelmuted()](song_is_channelmuted)
 
 **int** song_is_channelmuted(**int** song_id, **int** channel_num)
 
@@ -5189,7 +5189,7 @@ channel_num
 
 **int** load_song(**string** archivonombre, **int** loop) *-> (alias de song_load, solo modo heredado)*
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [song_mutechannel()](song_mutechannel)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [song_mutechannel()](song_mutechannel)
 
 **int** song_mutechannel(**int** song_id, **int** channel_num)
 
@@ -5226,7 +5226,7 @@ loopcount
 * 0 = looping infinito
 * n = n looping
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [song_set_channelvolume()](song_set_channelvolume)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [song_set_channelvolume()](song_set_channelvolume)
 
 **int** song_set_channelvolume(**int** song_id, **int** channel_num, **int** volumen)
 
@@ -5323,7 +5323,7 @@ song_id
 * all_song (-1)
 * o valor retornado por song_load()
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [song_unmutechannel()](song_unmutechannel)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [song_unmutechannel()](song_unmutechannel)
 
 **int** song_unmutechannel(**int** song_id, **int** channel_num)
 
@@ -5340,7 +5340,7 @@ channel_num
 
 ## ![icono](imagenes/iconos/32/song-flaticon.png) Gestión de canal de canción
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_fade()](songchannel_fade)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_fade()](songchannel_fade)
 
 **int** songchannel_fade(**int** channel_id, **int** fade_type, **int** ms)
 
@@ -5358,49 +5358,49 @@ ms
 
 **int** songchannel_fade_in(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_fade_out()](songchannel_fade_out)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_fade_out()](songchannel_fade_out)
 
 **int** songchannel_fade_out(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_frequency()](songchannel_get_frequency)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_frequency()](songchannel_get_frequency)
 
 **int** songchannel_get_frequency(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [songchannel_get_loop()](songchannel_get_loop)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [songchannel_get_loop()](songchannel_get_loop)
 
 **int** songchannel_get_loop(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [songchannel_get_loopcount()](songchannel_get_loopcount)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [songchannel_get_loopcount()](songchannel_get_loopcount)
 
 **int** songchannel_get_loopcount(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/memoria-flaticon.png) [songchannel_get_memoryusage()](songchannel_get_memoryusage)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/memoria-flaticon.png) [songchannel_get_memoryusage()](songchannel_get_memoryusage)
 
 **uint32** songchannel_get_memoryusage(**int** channel_id, audio_memory_usage \*memusage)
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_numrows()](songchannel_get_numrows)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_numrows()](songchannel_get_numrows)
 
 **int** songchannel_get_numrows(**int** channel_id)
 
 **Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_order()](songchannel_get_order)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_order()](songchannel_get_order)
 
 **int** songchannel_get_order(**int** channel_id)
 
 **Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_pan()](songchannel_get_pan)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_pan()](songchannel_get_pan)
 
 **int** songchannel_get_pan(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_pattern()](songchannel_get_pattern)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_pattern()](songchannel_get_pattern)
 
 **int** songchannel_get_pattern(**int** channel_id)
 
 **Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_pos()](songchannel_get_pos)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_pos()](songchannel_get_pos)
 
 **int** songchannel_get_pos()
 
@@ -5408,7 +5408,7 @@ ms
 
 **int** get_song_pos() *-> (alias de songchannel_get_pos(), solo modo heredado)*
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_row()](songchannel_get_row)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_row()](songchannel_get_row)
 
 **int** songchannel_get_row()
 
@@ -5418,39 +5418,39 @@ ms
 
 **Nota:** trabaja solo si el formato es mod, s3m, xm, it, mid; de lo contrario retorna -1
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_song()](songchannel_get_song)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_song()](songchannel_get_song)
 
 **int** songchannel_get_song(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_speed()](songchannel_get_speed)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_speed()](songchannel_get_speed)
 
 **int** songchannel_get_speed(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_time()](songchannel_get_time)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_time()](songchannel_get_time)
 
 **int** songchannel_get_time(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_get_timems()](songchannel_get_timems)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_get_timems()](songchannel_get_timems)
 
 **int** songchannel_get_timems(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [songchannel_get_volume()](songchannel_get_volume)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [songchannel_get_volume()](songchannel_get_volume)
 
 **int** songchannel_get_volume(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_is_fading()](songchannel_is_fading)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_is_fading()](songchannel_is_fading)
 
 **int** songchannel_is_fading(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_is_muted()](songchannel_is_muted)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_is_muted()](songchannel_is_muted)
 
 **int** songchannel_is_muted(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/pause-flaticon.png) [songchannel_is_paused()](songchannel_is_paused)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/pause-flaticon.png) [songchannel_is_paused()](songchannel_is_paused)
 
 **int** songchannel_is_paused(**int** channel_id)
 
-### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/play-flaticon.png) [songchannel_is_playing()](songchannel_is_playing)
+### ![icono](imagenes/iconos/16/informacion-flaticon.png) ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/play-flaticon.png) [songchannel_is_playing()](songchannel_is_playing)
 
 **int** songchannel_is_playing()
 
@@ -5458,7 +5458,7 @@ ms
 
 **int** is_playing_song() *-> (alias de songchannel_is_playing(), solo modo heredado)*
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_mute()](songchannel_mute)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_mute()](songchannel_mute)
 
 **int** songchannel_mute(**int** channel_id)
 
@@ -5467,7 +5467,7 @@ channel_id
 * all_channel (-1)
 * o valor retornado por song_play()
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/pause-flaticon.png) [songchannel_pause()](songchannel_pause)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/pause-flaticon.png) [songchannel_pause()](songchannel_pause)
 
 **int** songchannel_pause(**int** channel_id)
 
@@ -5476,7 +5476,7 @@ channel_id
 * all_channel (-1)
 * o valor retornado por song_play()
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_resume()](songchannel_resume)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_resume()](songchannel_resume)
 
 **int** songchannel_resume(**int** channel_id)
 
@@ -5485,7 +5485,7 @@ channel_id
 * all_channel (-1)
 * o valor retornado por song_play()
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [songchannel_set_loop()](songchannel_set_loop)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [songchannel_set_loop()](songchannel_set_loop)
 
 **int** songchannel_set_loop(**int** channel_id, **int** loop)
 
@@ -5494,7 +5494,7 @@ loop
 * 0 = no looping
 * 1 = looping (por defecto infinito o definido por song_set_loopcount)
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [songchannel_set_loopcount()](songchannel_set_loopcount)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/loop-flaticon.png) [songchannel_set_loopcount()](songchannel_set_loopcount)
 
 **int** songchannel_set_loopcount(**int** channel_id, **int** loopcount)
 
@@ -5503,7 +5503,7 @@ loopcount
 * 0 = looping infinito
 * n = n looping
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_pan()](songchannel_set_pan)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_set_pan()](songchannel_set_pan)
 
 **int** songchannel_set_pan(**int** channel_id, **int** pan)
 
@@ -5511,7 +5511,7 @@ pan
 
 * 0 hasta 512 (256 panning estándar)
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_pos()](songchannel_set_pos)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_set_pos()](songchannel_set_pos)
 
 **int** songchannel_set_pos(**int** pos)
 
@@ -5519,7 +5519,7 @@ pan
 
 **int** set_song_pos(**int** pos) *-> (alias de songchannel_set_pos(), solo modo heredado)*
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_speed()](songchannel_set_speed)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_set_speed()](songchannel_set_speed)
 
 **int** songchannel_set_speed(**int** channel_id, **int** velocidad)
 
@@ -5527,7 +5527,7 @@ velocidad
 
 * 0 hasta 1024 (256 velocidad estándar)
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_time()](songchannel_set_time)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_set_time()](songchannel_set_time)
 
 **int** songchannel_set_time(**int** channel_id, **int** tiempo)
 
@@ -5535,7 +5535,7 @@ tiempo
 
 * 0 hasta max value retornado por song_get_length - 1
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_set_timems()](songchannel_set_timems)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_set_timems()](songchannel_set_timems)
 
 **int** songchannel_set_timems(**int** channel_id, **int** tiempoms)
 
@@ -5543,7 +5543,7 @@ tiempoms
 
 * 0 hasta max value retornado por song_get_lengthms - 1
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [songchannel_set_volume()](songchannel_set_volume)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/volumen-flaticon.png) [songchannel_set_volume()](songchannel_set_volume)
 
 **int** songchannel_set_volume(**int** channel_id, **int** volumen)
 
@@ -5551,7 +5551,7 @@ volumen
 
 * 0 hasta 256 (256 volumen estándar)
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/stop-flaticon.png) [songchannel_stop()](songchannel_stop)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) ![icono](imagenes/iconos/16/stop-flaticon.png) [songchannel_stop()](songchannel_stop)
 
 **int** songchannel_stop()
 
@@ -5564,7 +5564,7 @@ channel_id
 * all_channel (-1)
 * o valor retornado por song_play() o song()
 
-### ![icono](imagenes/iconos/16/song-flaticon.png) [songchannel_unmute()](songchannel_unmute)
+### ![icono](imagenes/iconos/16/song-flaticon.png) ![icono](imagenes/iconos/16/channel-flaticon.png) [songchannel_unmute()](songchannel_unmute)
 
 **int** songchannel_unmute(**int** channel_id)
 
