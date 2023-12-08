@@ -5571,4 +5571,4 @@ channel_id
 channel_id
 
 * all_channel (-1)
-* o valor retornado por song_play/song()
+* o valor retornado por song_play() o song()
