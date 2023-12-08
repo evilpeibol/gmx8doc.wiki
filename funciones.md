@@ -3927,18 +3927,18 @@ mode7
 
 ## ![icono](imagenes/iconos/32/mode8-flaticon.png) Constantes de Mode8
 
-* all_mode8	(-1)
+* all_mode8 (-1)
 * c_m8 (3)
 
 ## ![icono](imagenes/iconos/32/mode8-flaticon.png) Variables de Mode8
 
 * **int** radius (= 0)
-* **int** m8_height	(= 0)	*-> (local, alias de height)*
-* **int** m8_radius	(= 1)	*-> (local, alias de radius)*
-* **int** m8_nextsector	(= 0)	*-> (local)*
-* **int** m8_sector	(= 1)	*-> (local)*
-* **int** m8_wall	(= 1)	*-> (local)*
-* **int** m8_step	(= 1)	*-> (local)*
+* **int** m8_height (= 0) *-> (local, alias de height)*
+* **int** m8_radius (= 1) *-> (local, alias de radius)*
+* **int** m8_nextsector (= 0) *-> (local)*
+* **int** m8_sector (= 1) *-> (local)*
+* **int** m8_wall (= 1) *-> (local)*
+* **int** m8_step (= 1) *-> (local)*
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) struct m8[10]
 
@@ -3948,7 +3948,6 @@ mode7
 * **int** z (= 256)
 
 end
-
 
 ## ![icono](imagenes/iconos/32/mode8-flaticon.png) Funciones de Mode8
 
@@ -3998,7 +3997,6 @@ mode8
 * all_mode8 (-1)
 * o 0 hasta 9
 
-
 ## ![icono](imagenes/iconos/32/mode8-flaticon.png) Gestión del entorno de Mode8
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8env_set_color()](mode8env_set_color)
@@ -4028,7 +4026,6 @@ fog_start
 fog_end
 
 * 0 hasta 100 (expresado en %)
-
 
 ## ![icono](imagenes/iconos/32/mode8-flaticon.png) Gestión de sectores de Mode8
 
@@ -4100,7 +4097,6 @@ luminosidad
 
 * 0 hasta 15, -1 = sin cambiar la luminosidad del sector
 
-
 ## ![icono](imagenes/iconos/32/mode8-flaticon.png) Gestión de muros de Mode8
 
 ### ![icono](imagenes/iconos/16/mode8-flaticon.png) [mode8wall_get_texture()](mode8wall_get_texture)
@@ -4134,7 +4130,6 @@ textura
 luminosidad
 
 * 0 hasta 15, -1 = sin cambiar la luminosidad del muro
-
 
 ## ![icono](imagenes/iconos/32/mode8-flaticon.png) Gestión del mundo de Mode8
 
@@ -4190,11 +4185,10 @@ x, y
 
 ## ![icono](imagenes/iconos/32/pathfind-flaticon.png) Constantes de búsqueda de caminos 2D
 
-* pf_fast		(0)
-* pf_accurate		(1)
-* pf_fast_nodiag	(2)
-* pf_accurate_nodiag	(3)
-
+* pf_fast  (0)
+* pf_accurate  (1)
+* pf_fast_nodiag (2)
+* pf_accurate_nodiag (3)
 
 ## ![icono](imagenes/iconos/32/pathfind-flaticon.png) Funciones de búsqueda de caminos 2D
 
@@ -4204,25 +4198,24 @@ Busca una ruta desde las coordenadas actuales del proceso hasta un punto determi
 
 **int** path_find(**int** modo, **int** fpg_id, **int** graph_id, **int** factor_size, **int** proc_dst_id, **void** \*struct, **int** sizeof(struct)) *-> (overload 1)*
 
-**int** path_find(**int** modo, **int** fpg_id, **int** graph_id, **int** factor_size, **int** x, **int** y, **void** \*struct,	**int** sizeof(struct))
+**int** path_find(**int** modo, **int** fpg_id, **int** graph_id, **int** factor_size, **int** x, **int** y, **void** \*struct, **int** sizeof(struct))
 
 **int** path_find(**int** modo, **int** fpg_id, **int** graph_id, **int** factor_size, **int** proc_src_id, **int** x, **int** y, **void** \*struct, **int** sizeof(struct)) *-> (overload 2)*
 
-**int** path_find(**int** modo, **int** fpg_id, **int** graph_id, **int** factor_size, **int** src_x, **int** src_y, **int** dst_x, **int** dst_y, **void** \*struct,	**int** sizeof(struct)) *-> (overload 3)*
+**int** path_find(**int** modo, **int** fpg_id, **int** graph_id, **int** factor_size, **int** src_x, **int** src_y, **int** dst_x, **int** dst_y, **void** \*struct, **int** sizeof(struct)) *-> (overload 3)*
 
 modo
 
-* pf_fast		(0)
-* pf_accurate		(1)
-* pf_fast_nodiag	(2)
-* pf_accurate_nodiag	(3)
+* pf_fast  (0)
+* pf_accurate  (1)
+* pf_fast_nodiag (2)
+* pf_accurate_nodiag (3)
 
 ### ![icono](imagenes/iconos/16/pathfind-flaticon.png) [path_free()](path_free)
 
 Determina si, dentro de un mapa de búsqueda, unas coordenadas están situadas en una zona acesible. Retorna: true (1), si un punto está libre (no es un obstáculo) en un mapa de búsqueda, o false (0) en caso contrario.
 
 **int** path_free(**int** fpg_id, **int** graph_id, **int** factor_size, **int** x, **int** y)
-
 
 ### ![icono](imagenes/iconos/16/pathfind-flaticon.png) [path_line()](path_line)
 
@@ -4240,34 +4233,34 @@ Determina si, dentro de un mapa de búsqueda, se puede ir en linea recta hasta u
 
 ## ![icono](imagenes/iconos/32/scroll2d-evilpeibol.png) Constantes de scroll2d
 
-* all_scroll	 (-1)
-* c_scroll	(1)
-* scroll_normal	(0)
-* scroll_layers	(1)
-* scroll_normal_key	(2)
-* scroll_layers_key	(3)
+* all_scroll  (-1)
+* c_scroll (1)
+* scroll_normal (0)
+* scroll_layers (1)
+* scroll_normal_key (2)
+* scroll_layers_key (3)
 
 ## ![icono](imagenes/iconos/32/scroll2d-evilpeibol.png) Variables de scroll2d
 
 ### ![icono](imagenes/iconos/16/scroll2d-evilpeibol.png) struct scroll[10]
 
-* **int** camera	(= 0)
-* **int** ratio	(= 200)
+* **int** camera (= 0)
+* **int** ratio (= 200)
 * **int** file (= 0)
 * **int** graph1 (= 0)
 * **int** graph2 (= 0)
-* **int** region1	(= -1)
-* **int** region2	(= -1)
-* **int** speed	(= 0)
-* **int** x0	(= 0)
-* **int** y0	(= 0)
-* **int** x1	(= 0)
-* **int** y1	(= 0)
-* **int** z	(= 512)
+* **int** region1 (= -1)
+* **int** region2 (= -1)
+* **int** speed (= 0)
+* **int** x0 (= 0)
+* **int** y0 (= 0)
+* **int** x1 (= 0)
+* **int** y1 (= 0)
+* **int** z (= 512)
 * **int** alpha   (= 255, solo trabaja en 16/32 bits)
 * **int** visible (= 1)
 
-end	
+end
 
 ## ![icono](imagenes/iconos/32/scroll2d-evilpeibol.png) Funciones de scroll2d
 
@@ -4308,7 +4301,7 @@ region
 
 * -1 = automatico (destino_graph como region)
 * o 0 hasta 65336
- 
+
 ### ![icono](imagenes/iconos/16/scroll2d-evilpeibol.png) [scroll_start()](scroll_start)
 
 Crea una ventana de scroll, en la que se realizará una panorámica sobre un gráfico de fondo (el decorado del juego). Es decir, utilizando como fondo del juego un gráfico más grande que la ventana de visualización, se podrá mostrar una parte del mismo e ir desplazándolo en cualquier dirección.
@@ -4316,15 +4309,15 @@ Crea una ventana de scroll, en la que se realizará una panorámica sobre un gr�
 **int** scroll_start(**int** scroll, **int** fpg_id, **int** grapg_id, **int** graph_back_id, **int** region, **int** flags)
 
 **int** scroll_start(**int** scroll, **int** fpg_id, **int** grapg_id, **int** graph_back_id,
-			   int region, int flags, int scroll_mode) *-> (overload 1)*
-			   
+      int region, int flags, int scroll_mode) *-> (overload 1)*
+
 **int** start_scroll(**int** scroll, **int** fpg_id, **int** grapg_id, **int** graph_back_id, **int** region, **int** flags) *-> (alias de scroll_start(), solo modo heredado)*
 
 **int** start_scroll(**int** scroll, **int** fpg_id, **int** grapg_id, **int** graph_back_id, **int** region, **int** flags, **int** scroll_mode) *-> (overload 1, alias de scroll_start(), solo modo heredado)
 
 scroll
 
-* all_scroll	(-1)
+* all_scroll (-1)
 * o 0 hasta 9
 
 region
@@ -4333,10 +4326,11 @@ region
 * o 0 hasta 65336
 
 flags combinación de los siguientes valores:
-  * 1 = tile horizontal del primer plano
-  * 2 = tile vertical del primer plano 
-  * 4 = tile horizontal del segundo plano
-  * 8 = tile vertical del segundo plano
+
+* 1 = tile horizontal del primer plano
+* 2 = tile vertical del primer plano
+* 4 = tile horizontal del segundo plano
+* 8 = tile vertical del segundo plano
 
 scroll_mode
 
@@ -4355,7 +4349,7 @@ Elimina la ventana de scroll cuyo número (del 0 al 9) se pasa como parámetro. 
 
 scroll
 
-* all_scroll	(-1)
+* all_scroll (-1)
 * o 0 hasta 9
 
 ### ![icono](imagenes/iconos/16/scroll2d-evilpeibol.png) [scroll_to_screen()](scroll_to_screen)
